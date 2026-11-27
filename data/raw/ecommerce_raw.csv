@@ -1,0 +1,1809 @@
+Order ID,Order Date,Customer ID,Customer Name,Product,Category,Region,Sales,Quantity,Discount,Profit,Payment Method,Order Status
+ORD-1001,2025-11-10,C-102,Diya Joshi,Laptop,Electronics,South,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1001,2025-11-10,C-102,Diya Joshi,Bedsheet Set,Home and Kitchen,South,3312.45,3,0.15,584.55,UPI,Delivered
+ORD-1001,2025-11-10,C-102,Diya Joshi,Laptop,Electronics,South,43999.2,1,0.2,-5499.9,UPI,Delivered
+ORD-1002,2025-04-12,C-136,Ananya Gupta,Exam Guide,Books,North,2396.0,4,0.0,527.12,Credit Card,Delivered
+ORD-1003,2025-12-16,C-196,Ananya Gupta,Office Chair,Furniture,West,6999.0,1,0.0,839.88,Credit Card,Delivered
+ORD-1004,2025-07-06,C-125,Pooja Singh,Notebook Pack,Books,West,179.1,1,0.1,39.8,Cash on Delivery,Cancelled
+ORD-1005,2025-05-17,C-235,Aditya Singh,Bluetooth Speaker,Electronics,East,7497.0,3,0.0,1874.25,Net Banking,Delivered
+ORD-1005,2025-05-17,C-235,Aditya Singh,Bookshelf,Furniture,East,17996.0,4,0.0,2519.44,Net Banking,Delivered
+ORD-1006,2025-11-12,C-137,Vikram Iyer,Exam Guide,Books,North,599.0,1,0.0,131.78,UPI,Delivered
+ORD-1006,2025-11-12,C-137,Vikram Iyer,Face Wash,Beauty,North,538.2,2,0.1,209.3,UPI,Delivered
+ORD-1007,2025-03-06,C-246,Rahul Gupta,Pressure Cooker,Home and Kitchen,South,7916.4,4,0.1,1055.52,UPI,Delivered
+ORD-1008,2025-10-06,C-119,Sneha Nair,Perfume,Beauty,West,1499.0,1,0.0,599.6,Credit Card,Delivered
+ORD-1008,2025-10-06,C-119,Sneha Nair,Laptop,Electronics,West,43999.2,1,0.2,-5499.9,Credit Card,Delivered
+ORD-1008,2025-10-06,C-119,Sneha Nair,Silk Saree,Fashion,West,9498.1,2,0.05,2699.46,Credit Card,Delivered
+ORD-1009,2025-09-27,C-148,Rohan Kulkarni,Smartphone,Electronics,South,17099.1,1,0.1,379.98,UPI,Returned
+ORD-1009,2025-09-27,C-148,Rohan Kulkarni,Smartphone,electronics,South,18999.0,1,0.0,2279.88,UPI,Returned
+ORD-1009,2025-09-27,C-148,Rohan Kulkarni,Cotton Kurta,Fashion,South,3236.4,4,0.1,1078.8,UPI,Returned
+ORD-1010,2025-12-09,C-211,Ananya Patil,Laptop,Electronics,South,43999.2,1,0.2,-5499.9,Credit Card,Delivered
+ORD-1010,2025-12-09,C-211,Ananya Patil,Face Wash,Beauty,South,538.2,2,0.1,209.3,Credit Card,Delivered
+ORD-1010,2025-12-09,C-211,Ananya Patil,Pressure Cooker,Home and Kitchen,South,7916.4,4,0.1,1055.52,Credit Card,Delivered
+ORD-1011,2025-06-26,C-231,Rahul Patil,Exam Guide,Books,North,1198.0,2,0.0,263.56,UPI,Delivered
+ORD-1012,2025-04-15,C-169,Arjun Nair,Wireless Mouse,Electronics,North,1598.0,2,0.0,479.4,Debit Card,Delivered
+ORD-1012,2025-04-15,C-169,Arjun Nair,Exam Guide,Books,North,1198.0,2,0.0,263.56,Debit Card,Delivered
+ORD-1012,2025-04-15,C-169,Arjun Nair,Office Chair,Furniture,North,6999.0,1,0.0,839.88,Debit Card,Delivered
+ORD-1013,2025-05-05,C-187,Isha Iyer,Wireless Mouse,Electronics,West,799.0,1,0.0,239.7,UPI,Delivered
+ORD-1014,2025-09-02,C-178,Rohan Kulkarni,Denim Jeans,Fashion,West,5756.8,4,0.2,1295.28,UPI,Delivered
+ORD-1014,2025-09-02,C-178,Rohan Kulkarni,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1014,2025-09-02,C-178,Rohan Kulkarni,Wireless Mouse,Electronics,West,2277.15,3,0.05,599.25,UPI,Delivered
+ORD-1015,2025-01-22,C-186,Rahul Gupta,Novel,Books,North,319.2,1,0.2,19.95,UPI,Delivered
+ORD-1015,2025-01-22,C-186,Rahul Gupta,Wireless Mouse,Electronics,North,2556.8,4,0.2,319.6,UPI,Delivered
+ORD-1015,2025-01-22,C-186,Rahul Gupta,Bookshelf,Furniture,North,7648.3,2,0.15,-89.98,UPI,Delivered
+ORD-1016,2025-09-20,C-221,Aarav Patil,Denim Jeans,Fashion,East,6836.2,4,0.05,2374.68,Net Banking,Delivered
+ORD-1016,2025-09-20,C-221,Aarav Patil,Silk Saree,Fashion,East,14997.0,3,0.0,4799.04,Net Banking,Delivered
+ORD-1016,2025-09-20,C-221,Aarav Patil,Laptop,Electronics,East,52249.05,1,0.05,2749.95,Net Banking,Delivered
+ORD-1017,2025-06-28,C-191,Aarav Patil,Running Shoes,Fashion,North,5398.2,2,0.1,1499.5,UPI,Delivered
+ORD-1018,2025-05-10,C-219,Tanvi Nair,Running Shoes,Fashion,South,7197.6,3,0.2,1349.55,Cash on Delivery,Delivered
+ORD-1018,2025-05-10,C-219,Tanvi Nair,Pressure Cooker,Home and Kitchen,South,7916.4,4,0.1,1055.52,Cash on Delivery,Delivered
+ORD-1018,2025-05-10,C-219,Tanvi Nair,Pressure Cooker,Home and Kitchen,South,3738.3,2,0.15,307.86,Cash on Delivery,Delivered
+ORD-1019,2025-03-31,C-190,Aditya Deshmukh,Bedsheet Set,Home and Kitchen,East,1104.15,1,0.15,194.85,Cash on Delivery,Delivered
+ORD-1019,2025-03-31,C-190,Aditya Deshmukh,Smartphone,Electronics,East,18999.0,1,0.0,2279.88,Cash on Delivery,Delivered
+ORD-1019,2025-03-31,C-190,Aditya Deshmukh,Bookshelf,Furniture,East,4049.1,1,0.1,179.96,Cash on Delivery,Delivered
+ORD-1020,2025-10-30,C-221,Aarav Patil,Mixer Grinder,Home and Kitchen,East,3149.1,1,0.1,349.9,Net Banking,Returned
+ORD-1021,2025-03-18,C-115,Aditya Singh,Mixer Grinder,Home and Kitchen,South,8922.45,3,0.15,524.85,Credit Card,Delivered
+ORD-1021,2025-03-18,C-115,Aditya Singh,Silk Saree,Fashion,South,3999.2,1,0.2,599.88,Credit Card,Delivered
+ORD-1022,2025-02-23,C-190,Aditya Deshmukh,Denim Jeans,Fashion,East,6476.4,4,0.1,2014.88,UPI,Delivered
+ORD-1022,2025-02-23,C-190,Aditya Deshmukh,Silk Saree,Fashion,East,12747.45,3,0.15,2549.49,UPI,Delivered
+ORD-1023,2025-04-29,C-235,Aditya Singh,Wireless Mouse,Electronics,East,759.05,1,0.05,199.75,UPI,Delivered
+ORD-1024,2025-06-14,C-241,Ananya Patil,Perfume,Beauty,East,4272.15,3,0.05,1573.95,Debit Card,Delivered
+ORD-1024,2025-06-14,C-241,Ananya Patil,Study Table,Furniture,East,7649.15,1,0.15,-449.95,Debit Card,Delivered
+ORD-1024,2025-06-14,C-241,Ananya Patil,Study Table,Furniture,East,7199.2,1,0.2,-899.9,Debit Card,Delivered
+ORD-1025,2025-09-18,C-118,Rohan Kulkarni,Laptop,Electronics,North,52249.05,1,0.05,2749.95,UPI,Delivered
+ORD-1026,2025-11-10,C-165,Kabir Singh,Denim Jeans,Fashion,West,6116.6,4,0.15,1655.08,Credit Card,Delivered
+ORD-1027,2025-02-19,C-159,Tanvi Nair,Novel,books,North,279.3,1,0.3,-19.95,Cash on Delivery,Delivered
+ORD-1027,2025-02-19,C-159,Tanvi Nair,Pressure Cooker,Home and Kitchen,North,6597.0,3,0.0,1451.34,Cash on Delivery,Delivered
+ORD-1027,2025-02-19,C-159,Tanvi Nair,Notebook Pack,Books,North,199.0,1,0.0,59.7,Cash on Delivery,Delivered
+ORD-1028,2025-03-06,C-229,Arjun Nair,Non-Stick Pan,Home and Kitchen,North,999.0,1,0.0,259.74,UPI,Returned
+ORD-1028,2025-03-06,C-229,Arjun Nair,Headphones,Electronics,North,5097.45,3,0.15,779.61,,Returned
+ORD-1028,2025-03-06,C-229,Arjun Nair,Bluetooth Speaker,electronics,North,9996.0,4,0.0,2499.0,UPI,Returned
+ORD-1029,2025-11-04,C-246,Rahul Gupta,Exam Guide,Books,South,599.0,1,0.0,131.78,Net Banking,Delivered
+ORD-1029,2025-11-04,C-246,Rahul Gupta,Laptop,Electronics,South,46749.15,1,0.15,-2749.95,Net Banking,Delivered
+ORD-1029,2025-11-04,C-246,Rahul Gupta,Bedsheet Set,Home and Kitchen,South,1299.0,1,0.0,389.7,Net Banking,Delivered
+ORD-1030,2025-10-17,C-228,Meera Kulkarni,Bookshelf,Furniture,North,13497.0,3,0.0,1889.58,UPI,Delivered
+ORD-1031,2025-09-11,C-192,Diya Joshi,Laptop,Electronics,West,54999.0,1,0.0,5499.9,UPI,Cancelled
+ORD-1031,2025-09-11,C-192,Diya Joshi,Bluetooth Speaker,Electronics,West,9496.2,4,0.05,1999.2,UPI,Cancelled
+ORD-1032,2025-10-31,C-139,Arjun Nair,Study Table,Furniture,South,8099.1,1,0.1,0.0,Credit Card,Delivered
+ORD-1032,2025-10-31,C-139,Arjun Nair,Mixer Grinder,home and kitchen,South,4898.6,2,0.3,-699.8,Credit Card,Delivered
+ORD-1033,2025-03-08,C-198,Meera Kulkarni,Smartphone,Electronics,North,18999.0,1,0.0,2279.88,Credit Card,Delivered
+ORD-1033,2025-03-08,C-198,Meera Kulkarni,Wireless Mouse,Electronics,North,1518.1,2,0.05,399.5,Credit Card,Delivered
+ORD-1033,2025-03-08,C-198,Meera Kulkarni,Mixer Grinder,Home and Kitchen,North,9972.15,3,0.05,1574.55,Credit Card,Delivered
+ORD-1034,2025-06-25,C-227,Vikram Iyer,Bluetooth Speaker,Electronics,South,4748.1,2,0.05,999.6,Credit Card,Delivered
+ORD-1035,2025-04-10,C-115,Aditya Singh,Bedsheet Set,Home and Kitchen,South,3897.0,3,0.0,1169.1,Credit Card,Delivered
+ORD-1035,2025-04-10,C-115,Aditya Singh,Hair Oil,Beauty,South,709.65,3,0.05,276.39,Credit Card,Delivered
+ORD-1036,2025-09-14,C-179,Sneha Nair,Novel,Books,East,1436.4,4,0.1,239.4,Credit Card,Delivered
+ORD-1036,2025-09-14,C-179,Sneha Nair,Mixer Grinder,Home and Kitchen,East,13996.0,4,0.0,2799.2,Credit Card,Delivered
+ORD-1037,2025-11-13,C-158,Nikhil Kulkarni,Notebook Pack,Books,East,199.0,1,0.0,59.7,UPI,Delivered
+ORD-1037,2025-11-13,C-158,Nikhil Kulkarni,Running Shoes,Fashion,East,2999.0,1,0.0,1049.65,UPI,Delivered
+ORD-1038,2025-10-19,C-236,Aarav Gupta,Denim Jeans,Fashion,North,1619.1,1,0.1,503.72,Net Banking,Cancelled
+ORD-1039,2025-02-23,C-177,Diya Iyer,Hair Oil,Beauty,South,448.2,2,0.1,159.36,Cash on Delivery,Shipped
+ORD-1039,2025-02-23,C-177,Diya Iyer,Perfume,Beauty,South,2698.2,2,0.1,899.4,Cash on Delivery,Shipped
+ORD-1040,2025-01-05,C-202,Isha Joshi,Smartphone,Electronics,West,13299.3,1,0.3,-3419.82,Credit Card,Delivered
+ORD-1041,2025-08-20,C-226,Ananya Gupta,Cotton Kurta,Fashion,East,3596.0,4,0.0,1438.4,Net Banking,Shipped
+ORD-1041,2025-08-20,C-226,Ananya Gupta,Hair Oil,Beauty,East,236.55,1,0.05,92.13,Net Banking,Shipped
+ORD-1042,2025-03-09,C-166,Ananya Gupta,Wireless Mouse,Electronics,East,759.05,1,0.05,199.75,UPI,Cancelled
+ORD-1042,2025-03-09,C-166,Ananya Gupta,Mixer Grinder,Home and Kitchen,East,10497.0,3,0.0,2099.4,UPI,Cancelled
+ORD-1042,2025-03-09,C-166,Ananya Gupta,Smartphone,Electronics,East,15199.2,1,0.2,-1519.92,UPI,Cancelled
+ORD-1043,2025-09-18,C-184,Arjun Sharma,Laptop,Electronics,North,49499.1,1,0.1,0.0,Debit Card,Delivered
+ORD-1043,2025-09-18,C-184,Arjun Sharma,Running Shoes,Fashion,North,11396.2,4,0.05,3598.8,Debit Card,Delivered
+ORD-1044,2025-10-26,C-227,Vikram Iyer,Non-Stick Pan,Home and Kitchen,South,999.0,1,0.0,259.74,Cash on Delivery,Delivered
+ORD-1044,2025-10-26,C-227,Vikram Iyer,Silk Saree,Fashion,South,19996.0,4,0.0,6398.72,Cash on Delivery,Delivered
+ORD-1045,2025-06-20,C-180,Kabir Deshmukh,Cotton Kurta,Fashion,West,1798.0,2,0.0,719.2,Cash on Delivery,Delivered
+ORD-1045,2025-06-20,C-180,Kabir Deshmukh,Office Chair,Furniture,West,6649.05,1,0.05,489.93,Cash on Delivery,Delivered
+ORD-1046,2025-05-14,C-122,Vikram Joshi,Hair Oil,Beauty,South,522.9,3,0.3,89.64,UPI,Delivered
+ORD-1046,2025-05-14,C-122,Vikram Joshi,Non-Stick Pan,Home and Kitchen,South,1698.3,2,0.15,219.78,UPI,Delivered
+ORD-1047,2025-11-30,C-178,Rohan Kulkarni,Novel,Books,West,339.15,1,0.15,39.9,Cash on Delivery,Delivered
+ORD-1047,2025-11-30,C-178,Rohan Kulkarni,Denim Jeans,Fashion,West,4857.3,3,0.1,1511.16,Cash on Delivery,Delivered
+ORD-1047,2025-11-30,C-178,Rohan Kulkarni,Office Chair,Furniture,West,6999.0,1,0.0,839.88,Cash on Delivery,Delivered
+ORD-1048,2025-10-17,C-248,Nikhil Kulkarni,Wireless Mouse,Electronics,East,2277.15,3,0.05,599.25,Debit Card,Delivered
+ORD-1049,2025-12-27,C-217,Isha Iyer,Hair Oil,Beauty,West,672.3,3,0.1,239.04,Credit Card,Shipped
+ORD-1050,2025-11-04,C-113,Nikhil Reddy,Cotton Kurta,Fashion,West,3596.0,4,0.0,1438.4,Cash on Delivery,Delivered
+ORD-1051,2025-10-01,C-108,Meera Kulkarni,Perfume,Beauty,West,2998.0,2,0.0,1199.2,Debit Card,Delivered
+ORD-1052,2025-04-14,C-221,Aarav Patil,Cotton Kurta,Fashion,,1798.0,2,0.0,719.2,Debit Card,Cancelled
+ORD-1052,2025-04-14,C-221,Aarav Patil,Denim Jeans,Fashion,East,4857.3,3,0.1,1511.16,Debit Card,Cancelled
+ORD-1053,2025-04-15,C-235,Aditya Singh,Silk Saree,Fashion,East,14247.15,3,0.05,4049.19,Cash on Delivery,Delivered
+ORD-1053,2025-04-15,C-235,Aditya Singh,Smartphone,Electronics,East,15199.2,1,0.2,-1519.92,Cash on Delivery,Delivered
+ORD-1053,2025-04-15,C-235,Aditya Singh,Laptop,Electronics,East,54999.0,1,0.0,5499.9,Cash on Delivery,Delivered
+ORD-1054,2025-10-13,C-113,Nikhil Reddy,Running Shoes,Fashion,West,8097.3,3,0.1,2249.25,Net Banking,Shipped
+ORD-1054,2025-10-13,C-113,Nikhil Reddy,Office Chair,Furniture,West,5949.15,1,0.15,-209.97,Net Banking,Shipped
+ORD-1055,2025-09-03,C-110,Pooja Deshmukh,Wireless Mouse,Electronics,South,1598.0,2,0.0,479.4,Cash on Delivery,Delivered
+ORD-1055,2025-09-03,C-110,Pooja Deshmukh,Smartphone,Electronics,South,18049.05,1,0.05,1329.93,Cash on Delivery,Delivered
+ORD-1056,2025-09-17,C-103,Rohan Reddy,Perfume,Beauty,West,4497.0,3,0.0,1798.8,UPI,Delivered
+ORD-1056,2025-09-17,C-103,Rohan Reddy,Exam Guide,Books,West,1198.0,2,0.0,263.56,UPI,Delivered
+ORD-1056,2025-09-17,C-103,Rohan Reddy,Novel,Books,West,678.3,2,0.15,79.8,UPI,Delivered
+ORD-1057,2025-09-01,C-180,Kabir Deshmukh,Cotton Kurta,fashion,West,719.2,1,0.2,179.8,Debit Card,Delivered
+ORD-1057,2025-09-01,C-180,Kabir Deshmukh,Cotton Kurta,Fashion,West,764.15,1,0.15,224.75,Debit Card,Delivered
+ORD-1057,2025-09-01,C-180,Kabir Deshmukh,Hair Oil,Beauty,West,709.65,3,0.05,276.39,Debit Card,Delivered
+ORD-1058,2025-12-30,C-166,Ananya Gupta,Perfume,Beauty,East,2698.2,2,0.1,899.4,Debit Card,Delivered
+ORD-1058,2025-12-30,C-166,Ananya Gupta,Wireless Mouse,Electronics,East,1118.6,2,0.3,0.0,Debit Card,Delivered
+ORD-1058,2025-12-30,C-166,Ananya Gupta,Denim Jeans,Fashion,East,7196.0,4,0.0,2734.48,Debit Card,Delivered
+ORD-1059,2025-12-18,C-165,Kabir Singh,Bluetooth Speaker,Electronics,West,8996.4,4,0.1,1499.4,UPI,Delivered
+ORD-1060,2025-05-16,C-169,Arjun Nair,Bluetooth Speaker,Electronics,North,9996.0,4,0.0,2499.0,UPI,Delivered
+ORD-1060,2025-05-16,C-169,Arjun Nair,Denim Jeans,Fashion,North,3418.1,2,0.05,1187.34,UPI,Delivered
+ORD-1061,2025-01-01,C-160,Aditya Deshmukh,Cotton Kurta,Fashion,North,1798.0,2,0.0,719.2,UPI,Cancelled
+ORD-1062,2025-07-04,C-174,Tanvi Sharma,Running Shoes,Fashion,South,8547.15,3,0.05,2699.1,Net Banking,Cancelled
+ORD-1062,2025-07-04,C-174,Tanvi Sharma,Pressure Cooker,Home and Kitchen,South,4398.0,2,0.0,967.56,Net Banking,Cancelled
+ORD-1063,2025-12-09,C-135,Kabir Singh,Laptop,Electronics,South,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1063,2025-12-09,C-135,Kabir Singh,Wireless Mouse,Electronics,South,3196.0,4,0.0,958.8,UPI,Delivered
+ORD-1063,2025-12-09,C-135,Kabir Singh,Headphones,Electronics,South,1999.0,1,0.0,559.72,UPI,Delivered
+ORD-1064,2025-09-12,C-172,Isha Joshi,Exam Guide,Books,South,479.2,1,0.2,11.98,Credit Card,Delivered
+ORD-1065,2025-09-12,C-169,Arjun Nair,Bluetooth Speaker,Electronics,North,9496.2,4,0.05,1999.2,Net Banking,Cancelled
+ORD-1066,2025-09-06,C-237,Diya Iyer,Denim Jeans,Fashion,Central,6476.4,4,0.1,2014.88,UPI,Delivered
+ORD-1066,2025-09-06,C-237,Diya Iyer,Smartphone,Electronics,Central,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1066,2025-09-06,C-237,Diya Iyer,Smartphone,Electronics,Central,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1067,2025-05-29,C-158,Nikhil Kulkarni,Face Wash,beauty,East,897.0,3,0.0,403.65,UPI,Delivered
+ORD-1068,2025-11-26,C-123,Meera Reddy,Pressure Cooker,Home and Kitchen,Central,1979.1,1,0.1,263.88,UPI,Delivered
+ORD-1068,2025-11-26,C-123,Meera Reddy,Office Chair,Furniture,Central,6999.0,1,0.0,839.88,UPI,Delivered
+ORD-1069,2025-12-29,C-101,Aarav Patil,Notebook Pack,Books,West,358.2,2,0.1,79.6,Credit Card,Delivered
+ORD-1069,2025-12-29,C-101,Aarav Patil,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,Credit Card,Delivered
+ORD-1070,2025-09-03,C-120,Kabir Deshmukh,Wireless Mouse,Electronics,West,2397.0,3,0.0,719.1,Debit Card,Delivered
+ORD-1071,2025-11-22,C-226,Ananya Gupta,Silk Saree,Fashion,East,12747.45,3,0.15,2549.49,Credit Card,Delivered
+ORD-1072,2025-08-24,C-141,Rahul Patil,Silk Saree,Fashion,South,4249.15,1,0.15,849.83,,Delivered
+ORD-1072,2025-08-24,C-141,Rahul Patil,Mixer Grinder,Home and Kitchen,South,6998.0,2,0.0,1399.6,Cash on Delivery,Delivered
+ORD-1072,2025-08-24,C-141,Rahul Patil,Exam Guide,Books,South,1078.2,2,0.1,143.76,Cash on Delivery,Delivered
+ORD-1073,2025-03-08,C-154,Arjun Sharma,Notebook Pack,Books,West,796.0,4,0.0,238.8,UPI,Delivered
+ORD-1073,2025-03-08,C-154,Arjun Sharma,Silk Saree,Fashion,West,11997.6,3,0.2,1799.64,UPI,Delivered
+ORD-1073,2025-03-08,C-154,Arjun Sharma,Running Shoes,Fashion,West,7647.45,3,0.15,1799.4,UPI,Delivered
+ORD-1074,2025-10-16,C-181,Ananya Patil,Notebook Pack,Books,West,676.6,4,0.15,119.4,Credit Card,Delivered
+ORD-1074,2025-10-16,C-181,Ananya Patil,Wireless Mouse,Electronics,West,679.15,1,0.15,119.85,Credit Card,Delivered
+ORD-1074,2025-10-16,C-181,Ananya Patil,Bluetooth Speaker,Electronics,West,9496.2,4,0.05,,Credit Card,Delivered
+ORD-1075,2025-10-13,C-240,Kabir Deshmukh,Bedsheet Set,Home and Kitchen,North,3702.15,3,0.05,974.25,UPI,Delivered
+ORD-1075,2025-10-13,C-240,Kabir Deshmukh,Bedsheet Set,Home and Kitchen,North,4936.2,4,0.05,1299.0,UPI,Delivered
+ORD-1075,2025-10-13,C-240,Kabir Deshmukh,Bluetooth Speaker,Electronics,North,4748.1,2,0.05,999.6,UPI,Delivered
+ORD-1076,2025-03-01,C-150,Kabir Deshmukh,Bookshelf,Furniture,North,4499.0,1,0.0,629.86,Debit Card,Delivered
+ORD-1077,2025-10-22,C-188,Nikhil Kulkarni,Smartphone,Electronics,South,18049.05,1,0.05,1329.93,UPI,Delivered
+ORD-1077,2025-10-22,C-188,Nikhil Kulkarni,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1077,2025-10-22,C-188,Nikhil Kulkarni,Cotton Kurta,Fashion,South,3236.4,4,0.1,1078.8,UPI,Delivered
+ORD-1078,2025-07-29,C-233,Nikhil Reddy,Face Wash,Beauty,East,956.8,4,0.2,299.0,UPI,Delivered
+ORD-1079,2025-12-26,C-193,Rohan Reddy,Headphones,Electronics,South,3598.2,2,0.1,719.64,Cash on Delivery,Delivered
+ORD-1079,2025-12-26,C-193,Rohan Reddy,Headphones,Electronics,South,7196.4,4,0.1,1439.28,Cash on Delivery,Delivered
+ORD-1079,2025-12-26,C-193,Rohan Reddy,Bedsheet Set,Home and Kitchen,South,1299.0,1,0.0,389.7,Cash on Delivery,Delivered
+ORD-1080,2025-03-13,C-117,Diya Iyer,Silk Saree,Fashion,East,9498.1,2,0.05,2699.46,Credit Card,Delivered
+ORD-1080,2025-03-13,C-117,Diya Iyer,Face Wash,Beauty,East,1196.0,4,0.0,538.2,Credit Card,Delivered
+ORD-1080,2025-03-13,C-117,Diya Iyer,Study Table,furniture,East,7199.2,1,0.2,-899.9,Credit Card,Delivered
+ORD-1081,2025-02-14,C-119,Sneha Nair,Cotton Kurta,Fashion,West,899.0,1,0.0,359.6,UPI,Cancelled
+ORD-1081,2025-02-14,C-119,Sneha Nair,Hair Oil,Beauty,West,199.2,1,0.2,54.78,UPI,Cancelled
+ORD-1082,2025-05-26,C-228,Meera Kulkarni,Bluetooth Speaker,Electronics,North,1999.2,1,0.2,124.95,Credit Card,Delivered
+ORD-1083,2025-10-29,C-242,Vikram Joshi,Bedsheet Set,Home and Kitchen,East,5196.0,4,0.0,1558.8,Credit Card,Delivered
+ORD-1083,2025-10-29,C-242,Vikram Joshi,Smartphone,Electronics,East,13299.3,1,0.3,-3419.82,Credit Card,Delivered
+ORD-1084,2025-07-24,C-226,Ananya Gupta,Wireless Mouse,Electronics,East,1598.0,2,0.0,479.4,UPI,Delivered
+ORD-1084,2025-07-24,C-226,Ananya Gupta,Wireless Mouse,Electronics,East,3196.0,4,0.0,958.8,UPI,Delivered
+ORD-1084,2025-07-24,C-226,Ananya Gupta,Pressure Cooker,Home and Kitchen,East,4178.1,2,0.05,747.66,UPI,Delivered
+ORD-1085,2025-08-11,C-200,Pooja Deshmukh,Hair Oil,Beauty,Central,498.0,2,0.0,209.16,Cash on Delivery,Delivered
+ORD-1086,2025-12-05,C-203,Nikhil Reddy,Hair Oil,Beauty,South,634.95,3,0.15,201.69,UPI,Delivered
+ORD-1086,2025-12-05,C-203,Nikhil Reddy,Perfume,Beauty,South,1199.2,1,0.2,299.8,UPI,Delivered
+ORD-1087,2025-07-07,C-144,Tanvi Sharma,Silk Saree,Fashion,South,4749.05,1,0.05,1349.73,UPI,Shipped
+ORD-1087,2025-07-07,C-144,Tanvi Sharma,Smartphone,Electronics,South,17099.1,1,0.1,379.98,UPI,Shipped
+ORD-1088,2025-06-18,C-123,Meera Reddy,Denim Jeans,Fashion,Central,3238.2,2,0.1,1007.44,Cash on Delivery,Delivered
+ORD-1088,2025-06-18,C-123,Meera Reddy,Denim Jeans,Fashion,Central,5397.0,3,0.0,2050.86,Cash on Delivery,Delivered
+ORD-1089,2025-03-20,C-243,Meera Reddy,Cotton Kurta,Fashion,Central,1528.3,2,0.15,449.5,Debit Card,Cancelled
+ORD-1089,2025-03-20,C-243,Meera Reddy,Bookshelf,Furniture,Central,8098.2,2,0.1,359.92,Debit Card,Cancelled
+ORD-1090,2025-05-12,C-180,Kabir Deshmukh,Denim Jeans,Fashion,West,6116.6,4,0.15,1655.08,Cash on Delivery,Delivered
+ORD-1090,2025-05-12,C-180,Kabir Deshmukh,Denim Jeans,Fashion,West,5127.15,3,0.05,1781.01,Cash on Delivery,Delivered
+ORD-1090,2025-05-12,C-180,Kabir Deshmukh,Non-Stick Pan,Home and Kitchen,West,1898.1,2,0.05,419.58,Cash on Delivery,Delivered
+ORD-1091,2025-07-08,C-152,Vikram Joshi,Bedsheet Set,Home and Kitchen,North,3897.0,3,0.0,1169.1,UPI,Delivered
+ORD-1092,2025-05-21,C-200,Pooja Deshmukh,Headphones,Electronics,Central,7996.0,4,0.0,2238.88,UPI,Delivered
+ORD-1092,2025-05-21,C-200,Pooja Deshmukh,Laptop,Electronics,Central,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1092,2025-05-21,C-200,Pooja Deshmukh,Running Shoes,Fashion,Central,7197.6,3,0.2,1349.55,UPI,Delivered
+ORD-1093,2025-03-31,C-245,Pooja Singh,Bedsheet Set,Home and Kitchen,South,2338.2,2,0.1,519.6,Debit Card,Returned
+ORD-1093,2025-03-31,C-245,Pooja Singh,Denim Jeans,Fashion,South,6836.2,4,0.05,2374.68,Debit Card,Returned
+ORD-1094,2025-10-04,C-182,Vikram Joshi,Mixer Grinder,Home and Kitchen,South,5598.4,2,0.2,-0.0,UPI,Cancelled
+ORD-1095,2025-11-17,C-150,Kabir Deshmukh,Non-Stick Pan,Home and Kitchen,North,1998.0,2,0.0,519.48,Credit Card,Delivered
+ORD-1096,2025-12-03,C-244,Arjun Sharma,Perfume,beauty,East,5096.6,4,0.15,1499.0,Cash on Delivery,Shipped
+ORD-1096,2025-12-03,C-244,Arjun Sharma,Denim Jeans,Fashion,East,3598.0,2,0.0,1367.24,Cash on Delivery,Shipped
+ORD-1096,2025-12-03,C-244,Arjun Sharma,Bedsheet Set,Home and Kitchen,East,2598.0,2,0.0,779.4,Cash on Delivery,Shipped
+ORD-1097,2025-08-31,C-155,Pooja Singh,Exam Guide,Books,West,599.0,1,0.0,131.78,UPI,Delivered
+ORD-1097,2025-08-31,C-155,Pooja Singh,Running Shoes,Fashion,West,9596.8,4,0.2,1799.4,UPI,Delivered
+ORD-1098,2025-03-04,C-205,Aditya Singh,Office Chair,Furniture,West,6999.0,1,0.0,839.88,UPI,Delivered
+ORD-1098,2025-03-04,C-205,Aditya Singh,Cotton Kurta,Fashion,West,1438.4,2,0.2,359.6,UPI,Delivered
+ORD-1098,2025-03-04,C-205,Aditya Singh,Study Table,Furniture,West,8999.0,1,0.0,899.9,UPI,Delivered
+ORD-1099,2025-03-04,C-189,Tanvi Nair,Mixer Grinder,Home and Kitchen,North,2799.2,1,0.2,-0.0,UPI,Cancelled
+ORD-1099,2025-03-04,C-189,Tanvi Nair,Wireless Mouse,Electronics,North,1438.2,2,0.1,319.6,UPI,Cancelled
+ORD-1099,2025-03-04,C-189,Tanvi Nair,Running Shoes,Fashion,North,8097.3,3,0.1,2249.25,UPI,Cancelled
+ORD-1100,2025-12-29,C-104,Sneha Sharma,Face Wash,Beauty,West,1196.0,4,0.0,538.2,Credit Card,Delivered
+ORD-1100,2025-12-29,C-104,Sneha Sharma,Cotton Kurta,Fashion,West,1798.0,2,0.0,719.2,Credit Card,Delivered
+ORD-1100,2025-12-29,C-104,Sneha Sharma,Non-Stick Pan,Home and Kitchen,West,1698.3,2,0.15,219.78,Credit Card,Delivered
+ORD-1101,2025-11-12,C-236,Aarav Gupta,Perfume,Beauty,North,5696.2,4,0.05,2098.6,UPI,Delivered
+ORD-1101,2025-11-12,C-236,Aarav Gupta,Novel,Books,North,319.2,1,0.2,19.95,UPI,Delivered
+ORD-1101,2025-11-12,C-236,Aarav Gupta,Bluetooth Speaker,Electronics,North,2249.1,1,0.1,374.85,UPI,Delivered
+ORD-1102,2025-01-29,C-177,Diya Iyer,Face Wash,Beauty,South,269.1,1,0.1,104.65,UPI,Delivered
+ORD-1103,2025-11-10,C-152,Vikram Joshi,Exam Guide,Books,North,1527.45,3,0.15,125.79,UPI,Cancelled
+ORD-1104,2025-02-10,C-164,Sneha Sharma,Face Wash,beauty,West,762.45,3,0.15,269.1,Debit Card,Delivered
+ORD-1104,2025-02-10,C-164,Sneha Sharma,Running Shoes,Fashion,West,5998.0,2,0.0,2099.3,Debit Card,Delivered
+ORD-1105,2025-04-03,C-198,Meera Kulkarni,Wireless Mouse,Electronics,North,639.2,1,0.2,79.9,UPI,Delivered
+ORD-1105,2025-04-03,C-198,Meera Kulkarni,Denim Jeans,Fashion,North,7196.0,4,0.0,2734.48,UPI,Delivered
+ORD-1105,2025-04-03,C-198,Meera Kulkarni,Pressure Cooker,Home and Kitchen,North,4178.1,2,0.05,747.66,UPI,Delivered
+ORD-1106,2025-11-23,C-243,Meera Reddy,Smartphone,Electronics,Central,18999.0,1,0.0,2279.88,Cash on Delivery,Delivered
+ORD-1106,2025-11-23,C-243,Meera Reddy,Hair Oil,Beauty,Central,224.1,1,0.1,79.68,Cash on Delivery,Delivered
+ORD-1106,2025-11-23,C-243,Meera Reddy,Exam Guide,Books,Central,1198.0,2,0.0,263.56,Cash on Delivery,Delivered
+ORD-1107,2025-01-22,C-207,Diya Iyer,Running Shoes,Fashion,South,4798.4,2,0.2,899.7,Credit Card,Delivered
+ORD-1107,2025-01-22,C-207,Diya Iyer,Non-Stick Pan,Home and Kitchen,South,999.0,1,0.0,259.74,Credit Card,Delivered
+ORD-1108,2025-08-08,C-158,Nikhil Kulkarni,Laptop,Electronics,East,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1108,2025-08-08,C-158,Nikhil Kulkarni,Smartphone,Electronics,East,17099.1,1,0.1,379.98,UPI,Delivered
+ORD-1109,2025-03-18,C-235,Aditya Singh,Study Table,Furniture,East,8999.0,1,0.0,899.9,Cash on Delivery,Delivered
+ORD-1109,2025-03-18,C-235,Aditya Singh,Smartphone,Electronics,East,18999.0,1,0.0,2279.88,Cash on Delivery,Delivered
+ORD-1109,2025-03-18,C-235,Aditya Singh,Bedsheet Set,Home and Kitchen,East,1299.0,1,0.0,389.7,Cash on Delivery,Delivered
+ORD-1110,2025-04-02,C-133,Rohan Reddy,Novel,Books,South,379.05,1,0.05,79.8,Credit Card,Delivered
+ORD-1111,2025-01-24,C-149,Sneha Nair,Laptop,Electronics,West,43999.2,1,0.2,-5499.9,UPI,Delivered
+ORD-1111,2025-01-24,C-149,Sneha Nair,Bookshelf,Furniture,West,4499.0,1,0.0,629.86,UPI,Delivered
+ORD-1111,2025-01-24,C-149,Sneha Nair,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1112,2025-11-17,C-193,Rohan Reddy,Study Table,Furniture,South,8999.0,1,0.0,899.9,Debit Card,Delivered
+ORD-1112,2025-11-17,C-193,Rohan Reddy,Cotton Kurta,Fashion,South,1258.6,2,0.3,179.8,Debit Card,Delivered
+ORD-1112,2025-11-17,C-193,Rohan Reddy,Non-Stick Pan,Home and Kitchen,South,3996.0,4,0.0,,Debit Card,Delivered
+ORD-1113,2025-12-24,C-149,Sneha Nair,Silk Saree,Fashion,West,8998.2,2,0.1,2199.56,Credit Card,Shipped
+ORD-1113,2025-12-24,C-149,Sneha Nair,Laptop,Electronics,West,54999.0,1,0.0,5499.9,Credit Card,Shipped
+ORD-1114,2025-02-15,C-149,Sneha Nair,Running Shoes,Fashion,West,5398.2,2,0.1,1499.5,Cash on Delivery,Delivered
+ORD-1114,2025-02-15,C-149,Sneha Nair,Study Table,Furniture,West,7199.2,1,0.2,-899.9,Cash on Delivery,Delivered
+ORD-1115,2025-06-17,C-216,Rahul Gupta,Running Shoes,Fashion,West,8097.3,3,0.1,2249.25,Credit Card,Delivered
+ORD-1116,2025-05-19,C-246,Rahul Gupta,Smartphone,Electronics,South,18049.05,1,0.05,1329.93,UPI,Delivered
+ORD-1116,2025-05-19,C-246,Rahul Gupta,Laptop,Electronics,South,49499.1,1,0.1,0.0,UPI,Delivered
+ORD-1117,2025-10-23,C-180,Kabir Deshmukh,Pressure Cooker,Home and Kitchen,West,6597.0,3,0.0,1451.34,Net Banking,Returned
+ORD-1118,2025-12-14,C-228,Meera Kulkarni,Laptop,Electronics,North,49499.1,1,0.1,0.0,Cash on Delivery,Delivered
+ORD-1118,2025-12-14,C-228,Meera Kulkarni,Pressure Cooker,Home and Kitchen,North,1869.15,1,0.15,153.93,Cash on Delivery,Delivered
+ORD-1119,2025-11-17,C-104,Sneha Sharma,Face Wash,Beauty,West,956.8,4,0.2,299.0,Credit Card,Delivered
+ORD-1119,2025-11-17,C-104,Sneha Sharma,Running Shoes,Fashion,West,11996.0,4,0.0,4198.6,Credit Card,Delivered
+ORD-1120,2025-03-13,C-185,Pooja Singh,Study Table,Furniture,North,6299.3,1,0.3,-1799.8,Net Banking,Delivered
+ORD-1121,2025-11-18,C-228,Meera Kulkarni,Cotton Kurta,Fashion,North,764.15,1,0.15,224.75,Credit Card,Cancelled
+ORD-1122,2025-07-24,C-137,Vikram Iyer,Silk Saree,Fashion,North,9498.1,2,0.05,2699.46,Cash on Delivery,Delivered
+ORD-1122,2025-07-24,C-137,Vikram Iyer,Headphones,Electronics,North,6396.8,4,0.2,639.68,Cash on Delivery,Delivered
+ORD-1123,2025-05-05,C-206,Aarav Gupta,Bedsheet Set,Home and Kitchen,West,2338.2,2,0.1,519.6,Cash on Delivery,Delivered
+ORD-1124,2025-03-14,C-194,Sneha Sharma,Smartphone,Electronics,South,17099.1,1,0.1,379.98,UPI,Delivered
+ORD-1124,2025-03-14,C-194,Sneha Sharma,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1124,2025-03-14,C-194,Sneha Sharma,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1125,2025-12-14,C-152,Vikram Joshi,Headphones,Electronics,North,4797.6,3,0.2,479.76,UPI,Delivered
+ORD-1125,2025-12-14,C-152,Vikram Joshi,Bedsheet Set,home and kitchen,North,2468.1,2,0.05,649.5,UPI,Delivered
+ORD-1126,2025-01-16,C-165,Kabir Singh,Headphones,Electronics,West,1999.0,1,0.0,559.72,Credit Card,Shipped
+ORD-1126,2025-01-16,C-165,Kabir Singh,Notebook Pack,Books,West,318.4,2,0.2,39.8,Credit Card,Shipped
+ORD-1127,2025-11-13,C-107,Vikram Iyer,Headphones,Electronics,West,4797.6,3,0.2,479.76,UPI,Delivered
+ORD-1128,2025-08-24,C-181,Ananya Patil,Office Chair,Furniture,West,6999.0,1,0.0,839.88,UPI,Delivered
+ORD-1128,2025-08-24,C-181,Ananya Patil,Smartphone,Electronics,West,13299.3,1,0.3,-3419.82,UPI,Delivered
+ORD-1128,2025-08-24,C-181,Ananya Patil,Bluetooth Speaker,Electronics,West,6372.45,3,0.15,749.7,UPI,Delivered
+ORD-1129,2025-11-11,C-231,Rahul Patil,Headphones,Electronics,North,7196.4,4,0.1,1439.28,Cash on Delivery,Cancelled
+ORD-1129,2025-11-11,C-231,Rahul Patil,Non-Stick Pan,Home and Kitchen,North,2797.2,4,0.3,-159.84,Cash on Delivery,Cancelled
+ORD-1130,2025-10-09,C-235,Aditya Singh,Running Shoes,Fashion,East,2999.0,1,0.0,1049.65,Credit Card,Delivered
+ORD-1130,2025-10-09,C-235,Aditya Singh,Bluetooth Speaker,Electronics,East,7122.15,3,0.05,1499.4,Credit Card,Delivered
+ORD-1130,2025-10-09,C-235,Aditya Singh,Bookshelf,Furniture,East,17996.0,4,0.0,2519.44,Credit Card,Delivered
+ORD-1131,2025-03-12,C-192,Diya Joshi,Cotton Kurta,Fashion,West,1887.9,3,0.3,269.7,UPI,Shipped
+ORD-1131,2025-03-12,C-192,Diya Joshi,Headphones,Electronics,West,5997.0,3,0.0,1679.16,UPI,Shipped
+ORD-1131,2025-03-12,C-192,Diya Joshi,Wireless Mouse,Electronics,West,719.1,1,0.1,159.8,UPI,Shipped
+ORD-1132,2025-12-03,C-130,Aditya Deshmukh,Face Wash,Beauty,West,956.8,4,0.2,299.0,Credit Card,Delivered
+ORD-1132,2025-12-03,C-130,Aditya Deshmukh,Study Table,Furniture,West,8999.0,1,0.0,899.9,Credit Card,Delivered
+ORD-1132,2025-12-03,C-130,Aditya Deshmukh,Smartphone,Electronics,West,18049.05,1,0.05,1329.93,Credit Card,Delivered
+ORD-1133,2025-12-14,C-134,Sneha Sharma,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1134,2025-09-24,C-127,Isha Iyer,Perfume,Beauty,South,1199.2,1,0.2,299.8,Credit Card,Delivered
+ORD-1134,2025-09-24,C-127,Isha Iyer,Headphones,Electronics,South,1899.05,1,0.05,459.77,Credit Card,Delivered
+ORD-1134,2025-09-24,C-127,Isha Iyer,Cotton Kurta,Fashion,South,2562.15,3,0.05,943.95,Credit Card,Delivered
+ORD-1135,2025-12-30,C-115,Aditya Singh,Laptop,electronics,South,54999.0,1,0.0,5499.9,Credit Card,Delivered
+ORD-1135,2025-12-30,C-115,Aditya Singh,Bedsheet Set,Home and Kitchen,South,2727.9,3,0.3,0.0,Credit Card,Delivered
+ORD-1136,2025-07-19,C-108,Meera Kulkarni,Novel,Books,West,1017.45,3,0.15,119.7,Cash on Delivery,Delivered
+ORD-1136,2025-07-19,C-108,Meera Kulkarni,Denim Jeans,Fashion,West,2878.4,2,0.2,647.64,Cash on Delivery,Delivered
+ORD-1136,2025-07-19,C-108,Meera Kulkarni,Bedsheet Set,Home and Kitchen,West,2338.2,2,0.1,519.6,Cash on Delivery,Delivered
+ORD-1137,2025-09-30,C-153,Meera Reddy,Hair Oil,Beauty,West,423.3,2,0.15,134.46,Cash on Delivery,Delivered
+ORD-1137,2025-09-30,C-153,Meera Reddy,Denim Jeans,Fashion,West,4587.45,3,0.15,1241.31,Cash on Delivery,Delivered
+ORD-1138,2025-03-01,C-133,Rohan Reddy,Notebook Pack,Books,South,597.0,3,0.0,179.1,UPI,Delivered
+ORD-1139,2025-12-17,C-141,Rahul Patil,Mixer Grinder,Home and Kitchen,South,2974.15,1,0.15,174.95,UPI,Delivered
+ORD-1139,2025-12-17,C-141,Rahul Patil,Perfume,Beauty,South,5696.2,4,0.05,2098.6,UPI,Delivered
+ORD-1140,2025-07-22,C-127,Isha Iyer,Bluetooth Speaker,Electronics,South,6372.45,3,0.15,749.7,UPI,Delivered
+ORD-1141,2025-01-31,C-183,Meera Reddy,Perfume,Beauty,West,1199.2,1,0.2,299.8,Credit Card,Delivered
+ORD-1141,2025-01-31,C-183,Meera Reddy,Smartphone,Electronics,West,18049.05,1,0.05,1329.93,Credit Card,Delivered
+ORD-1142,2025-03-20,C-135,Kabir Singh,Face Wash,Beauty,South,598.0,2,0.0,269.1,UPI,Delivered
+ORD-1142,2025-03-20,C-135,Kabir Singh,Wireless Mouse,Electronics,South,1598.0,2,0.0,479.4,UPI,Delivered
+ORD-1143,2025-06-08,C-236,Aarav Gupta,Denim Jeans,Fashion,North,4317.6,3,0.2,971.46,Net Banking,Returned
+ORD-1144,2025-12-31,C-171,Rahul Patil,Hair Oil,Beauty,North,498.0,2,0.0,209.16,Cash on Delivery,Cancelled
+ORD-1144,2025-12-31,C-171,Rahul Patil,Smartphone,Electronics,North,18049.05,1,0.05,1329.93,Cash on Delivery,Cancelled
+ORD-1145,2025-06-24,C-172,Isha Joshi,Headphones,Electronics,South,5097.45,3,0.15,779.61,Credit Card,Delivered
+ORD-1145,2025-06-24,C-172,Isha Joshi,Novel,Books,South,1276.8,4,0.2,79.8,Credit Card,Delivered
+ORD-1146,2025-11-26,C-250,Aditya Deshmukh,Mixer Grinder,Home and Kitchen,North,10497.0,3,0.0,2099.4,UPI,Delivered
+ORD-1146,2025-11-26,C-250,Aditya Deshmukh,Non-Stick Pan,Home and Kitchen,North,2997.0,3,0.0,779.22,UPI,Delivered
+ORD-1146,2025-11-26,C-250,Aditya Deshmukh,Bluetooth Speaker,Electronics,North,5247.9,3,0.3,-374.85,UPI,Delivered
+ORD-1147,2025-06-22,C-109,Arjun Nair,Wireless Mouse,Electronics,North,799.0,1,0.0,239.7,Net Banking,Delivered
+ORD-1147,2025-06-22,C-109,Arjun Nair,Notebook Pack,Books,North,716.4,4,0.1,159.2,Net Banking,Delivered
+ORD-1147,2025-06-22,C-109,Arjun Nair,Face Wash,Beauty,North,598.0,2,0.0,269.1,Net Banking,Delivered
+ORD-1148,2025-12-20,C-136,Ananya Gupta,Smartphone,Electronics,North,16149.15,1,0.15,-569.97,UPI,Delivered
+ORD-1148,2025-12-20,C-136,Ananya Gupta,Hair Oil,Beauty,North,398.4,2,0.2,109.56,UPI,Delivered
+ORD-1148,2025-12-20,C-136,Ananya Gupta,Laptop,Electronics,North,49499.1,1,0.1,0.0,UPI,Delivered
+ORD-1149,2025-12-30,C-101,Aarav Patil,Hair Oil,Beauty,West,946.2,4,0.05,368.52,UPI,Delivered
+ORD-1149,2025-12-30,C-101,Aarav Patil,Face Wash,Beauty,West,299.0,1,0.0,134.55,UPI,Delivered
+ORD-1149,2025-12-30,C-101,Aarav Patil,Bluetooth Speaker,Electronics,West,7122.15,3,0.05,1499.4,UPI,Delivered
+ORD-1150,2025-11-19,C-162,Diya Joshi,Silk Saree,Fashion,South,11997.6,3,0.2,1799.64,Debit Card,Delivered
+ORD-1151,2025-04-19,C-161,Aarav Patil,Cotton Kurta,Fashion,West,899.0,1,0.0,359.6,Debit Card,Delivered
+ORD-1151,2025-04-19,C-161,Aarav Patil,Cotton Kurta,Fashion,West,764.15,1,0.15,224.75,Debit Card,Delivered
+ORD-1151,2025-04-19,C-161,Aarav Patil,Novel,Books,West,1197.0,3,0.0,299.25,Debit Card,Delivered
+ORD-1152,2025-05-01,C-221,Aarav Patil,Silk Saree,Fashion,East,15996.8,4,0.2,2399.52,UPI,Delivered
+ORD-1153,2025-06-21,C-134,Sneha Sharma,Hair Oil,Beauty,South,199.2,1,0.2,54.78,UPI,Delivered
+ORD-1153,2025-06-21,C-134,Sneha Sharma,Novel,Books,South,399.0,1,0.0,99.75,UPI,Delivered
+ORD-1153,2025-06-21,C-134,Sneha Sharma,Headphones,Electronics,South,7996.0,4,0.0,2238.88,UPI,Delivered
+ORD-1154,2025-09-12,C-231,Rahul Patil,Bookshelf,Furniture,North,4274.05,1,0.05,404.91,Debit Card,Delivered
+ORD-1155,2025-11-23,C-210,Kabir Deshmukh,Perfume,Beauty,Central,4497.0,3,0.0,1798.8,Credit Card,Delivered
+ORD-1156,2025-04-16,C-144,Tanvi Sharma,Denim Jeans,Fashion,South,5756.8,4,0.2,1295.28,Credit Card,Delivered
+ORD-1156,2025-04-16,C-144,Tanvi Sharma,Laptop,Electronics,South,46749.15,1,0.15,-2749.95,Credit Card,Delivered
+ORD-1157,2025-10-02,C-138,Meera Kulkarni,Office Chair,Furniture,South,5599.2,1,0.2,-559.92,UPI,Delivered
+ORD-1157,2025-10-02,C-138,Meera Kulkarni,Bookshelf,Furniture,South,8098.2,2,0.1,359.92,UPI,Delivered
+ORD-1158,2025-07-21,C-153,Meera Reddy,Exam Guide,Books,West,509.15,1,0.15,41.93,Cash on Delivery,Delivered
+ORD-1158,2025-07-21,C-153,Meera Reddy,Running Shoes,Fashion,West,7197.6,3,0.2,1349.55,Cash on Delivery,Delivered
+ORD-1159,2025-05-12,C-247,Isha Iyer,Bedsheet Set,Home and Kitchen,South,5196.0,4,0.0,1558.8,Net Banking,Delivered
+ORD-1160,2025-04-08,C-225,Kabir Singh,Smartphone,Electronics,North,18999.0,1,0.0,2279.88,Debit Card,Delivered
+ORD-1160,2025-04-08,C-225,Kabir Singh,Notebook Pack,Books,North,189.05,1,0.05,49.75,Debit Card,Delivered
+ORD-1161,2025-12-13,C-231,Rahul Patil,Novel,Books,North,957.6,3,0.2,59.85,Debit Card,Delivered
+ORD-1162,2025-04-06,C-183,Meera Reddy,Smartphone,Electronics,West,13299.3,1,0.3,-3419.82,Net Banking,Delivered
+ORD-1162,2025-04-06,C-183,Meera Reddy,Face Wash,Beauty,West,254.15,1,0.15,89.7,Net Banking,Delivered
+ORD-1163,2025-08-11,C-196,Ananya Gupta,Laptop,Electronics,West,43999.2,1,0.2,-5499.9,Credit Card,Delivered
+ORD-1164,2025-11-07,C-109,Arjun Nair,Office Chair,Furniture,North,5599.2,1,0.2,-559.92,Credit Card,Delivered
+ORD-1164,2025-11-07,C-109,Arjun Nair,Silk Saree,Fashion,North,19996.0,4,0.0,6398.72,Credit Card,Delivered
+ORD-1165,2025-02-09,C-126,Rahul Gupta,Headphones,Electronics,North,1599.2,1,0.2,159.92,UPI,Delivered
+ORD-1166,2025-08-29,C-120,Kabir Deshmukh,Non-Stick Pan,Home and Kitchen,West,1698.3,2,0.15,219.78,Net Banking,Delivered
+ORD-1166,2025-08-29,C-120,Kabir Deshmukh,Denim Jeans,Fashion,West,5127.15,3,0.05,1781.01,Net Banking,Delivered
+ORD-1167,2025-03-17,C-152,Vikram Joshi,Wireless Mouse,Electronics,North,3196.0,4,0.0,958.8,Net Banking,Delivered
+ORD-1167,2025-03-17,C-152,Vikram Joshi,Non-Stick Pan,Home and Kitchen,North,2997.0,3,0.0,779.22,Net Banking,Delivered
+ORD-1168,2025-10-25,C-229,Arjun Nair,Notebook Pack,Books,North,179.1,1,0.1,39.8,UPI,Delivered
+ORD-1168,2025-10-25,C-229,Arjun Nair,Running Shoes,Fashion,North,5398.2,2,0.1,1499.5,UPI,Delivered
+ORD-1169,2025-09-08,C-184,Arjun Sharma,Bedsheet Set,Home and Kitchen,North,3897.0,3,0.0,1169.1,Debit Card,Delivered
+ORD-1170,2025-07-10,C-203,Nikhil Reddy,Cotton Kurta,Fashion,South,3596.0,4,0.0,1438.4,UPI,Delivered
+ORD-1170,2025-07-10,C-203,Nikhil Reddy,Notebook Pack,Books,South,338.3,2,0.15,59.7,UPI,Delivered
+ORD-1170,2025-07-10,C-203,Nikhil Reddy,Denim Jeans,Fashion,South,4857.3,3,0.1,1511.16,UPI,Delivered
+ORD-1171,2025-12-08,C-175,Aditya Singh,Hair Oil,Beauty,North,224.1,1,0.1,,Credit Card,Delivered
+ORD-1171,2025-12-08,C-175,Aditya Singh,Cotton Kurta,Fashion,North,2562.15,3,0.05,943.95,Credit Card,Delivered
+ORD-1172,2025-07-19,C-239,Sneha Nair,Wireless Mouse,Electronics,West,799.0,1,0.0,239.7,Cash on Delivery,Delivered
+ORD-1172,2025-07-19,C-239,Sneha Nair,Cotton Kurta,Fashion,West,1528.3,2,0.15,449.5,Cash on Delivery,Delivered
+ORD-1173,2025-01-14,C-216,Rahul Gupta,Headphones,Electronics,West,3998.0,2,0.0,1119.44,Credit Card,Delivered
+ORD-1174,2025-09-20,C-194,Sneha Sharma,Novel,Books,South,1356.6,4,0.15,159.6,UPI,Delivered
+ORD-1175,2025-11-16,C-176,Aarav Gupta,Bluetooth Speaker,Electronics,South,6747.3,3,0.1,1124.55,Cash on Delivery,Delivered
+ORD-1175,2025-11-16,C-176,Aarav Gupta,Office Chair,Furniture,South,4899.3,1,0.3,-1259.82,Cash on Delivery,Delivered
+ORD-1175,2025-11-16,C-176,Aarav Gupta,Mixer Grinder,Home and Kitchen,South,8397.6,3,0.2,0.0,Cash on Delivery,Delivered
+ORD-1176,2025-12-09,C-149,Sneha Nair,Silk Saree,Fashion,West,6998.6,2,0.3,199.96,Credit Card,Delivered
+ORD-1177,2025-12-27,C-238,Rohan Kulkarni,Denim Jeans,Fashion,East,4857.3,3,0.1,1511.16,Net Banking,Delivered
+ORD-1177,2025-12-27,C-238,Rohan Kulkarni,Denim Jeans,Fashion,East,5127.15,3,0.05,1781.01,Net Banking,Delivered
+ORD-1177,2025-12-27,C-238,Rohan Kulkarni,Perfume,Beauty,East,2998.0,2,0.0,1199.2,Net Banking,Delivered
+ORD-1178,2025-02-27,C-165,Kabir Singh,Wireless Mouse,Electronics,West,2876.4,4,0.1,639.2,Cash on Delivery,Delivered
+ORD-1179,2025-01-10,C-247,Isha Iyer,Laptop,Electronics,South,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1180,2025-08-29,C-110,Pooja Deshmukh,Pressure Cooker,Home and Kitchen,South,2089.05,1,0.05,373.83,UPI,Cancelled
+ORD-1181,2025-01-31,C-167,Vikram Iyer,Wireless Mouse,Electronics,East,2157.3,3,0.1,479.4,Net Banking,Cancelled
+ORD-1182,2025-03-09,C-236,Aarav Gupta,Bedsheet Set,Home and Kitchen,North,4936.2,4,0.05,1299.0,UPI,Delivered
+ORD-1183,2025-05-11,C-243,Meera Reddy,Bluetooth Speaker,Electronics,Central,2124.15,1,0.15,249.9,Credit Card,Delivered
+ORD-1183,2025-05-11,C-243,Meera Reddy,Bluetooth Speaker,Electronics,Central,4498.2,2,0.1,749.7,Credit Card,Delivered
+ORD-1183,2025-05-11,C-243,Meera Reddy,Mixer Grinder,Home and Kitchen,Central,8922.45,3,0.15,524.85,Credit Card,Delivered
+ORD-1184,2025-10-11,C-217,Isha Iyer,Laptop,Electronics,West,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1184,2025-10-11,C-217,Isha Iyer,Smartphone,Electronics,West,18049.05,1,0.05,1329.93,UPI,Delivered
+ORD-1185,2025-03-20,C-169,Arjun Nair,Office Chair,Furniture,North,6999.0,1,0.0,839.88,Net Banking,Returned
+ORD-1185,2025-03-20,C-169,Arjun Nair,Study Table,Furniture,North,8999.0,1,0.0,899.9,Net Banking,Returned
+ORD-1186,2025-10-25,C-243,Meera Reddy,Non-Stick Pan,Home and Kitchen,Central,3196.8,4,0.2,239.76,Cash on Delivery,Cancelled
+ORD-1187,2025-09-10,C-112,Isha Joshi,Smartphone,Electronics,Central,16149.15,1,0.15,-569.97,Credit Card,Delivered
+ORD-1187,2025-09-10,C-112,Isha Joshi,Laptop,Electronics,Central,43999.2,1,0.2,-5499.9,Credit Card,Delivered
+ORD-1188,2025-07-20,C-210,Kabir Deshmukh,Perfume,Beauty,Central,1499.0,1,0.0,599.6,Credit Card,Delivered
+ORD-1188,2025-07-20,C-210,Kabir Deshmukh,Bluetooth Speaker,Electronics,Central,5247.9,3,0.3,-374.85,Credit Card,Delivered
+ORD-1188,2025-07-20,C-210,Kabir Deshmukh,Hair Oil,Beauty,Central,199.2,1,0.2,54.78,Credit Card,Delivered
+ORD-1189,2025-06-12,C-133,Rohan Reddy,Study Table,Furniture,South,8999.0,1,0.0,899.9,Cash on Delivery,Delivered
+ORD-1189,2025-06-12,C-133,Rohan Reddy,Bedsheet Set,Home and Kitchen,South,5196.0,4,0.0,1558.8,Cash on Delivery,Delivered
+ORD-1190,2025-02-08,C-201,Rahul Patil,Silk Saree,Fashion,Central,19996.0,4,0.0,6398.72,UPI,Delivered
+ORD-1190,2025-02-08,C-201,Rahul Patil,Cotton Kurta,Fashion,Central,3236.4,4,0.1,1078.8,UPI,Delivered
+ORD-1190,2025-02-08,C-201,Rahul Patil,Novel,Books,Central,558.6,2,0.3,-39.9,UPI,Delivered
+ORD-1191,2025-09-23,C-129,Tanvi Nair,Bluetooth Speaker,Electronics,North,2249.1,1,0.1,374.85,Cash on Delivery,Delivered
+ORD-1192,2025-01-21,C-182,Vikram Joshi,Denim Jeans,Fashion,South,5397.0,3,0.0,2050.86,UPI,Delivered
+ORD-1193,2025-01-14,C-203,Nikhil Reddy,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1193,2025-01-14,C-203,Nikhil Reddy,Cotton Kurta,Fashion,South,1528.3,2,0.15,449.5,UPI,Delivered
+ORD-1194,2025-06-11,C-160,Aditya Deshmukh,Cotton Kurta,Fashion,North,3416.2,4,0.05,1258.6,Credit Card,Delivered
+ORD-1195,2025-02-14,C-152,Vikram Joshi,Pressure Cooker,Home and Kitchen,North,2199.0,1,0.0,483.78,Net Banking,Returned
+ORD-1196,2025-11-01,C-215,Pooja Singh,Headphones,Electronics,North,3598.2,2,0.1,719.64,Debit Card,Returned
+ORD-1196,2025-11-01,C-215,Pooja Singh,Smartphone,Electronics,North,18999.0,1,0.0,2279.88,Debit Card,Returned
+ORD-1196,2025-11-01,C-215,Pooja Singh,Office Chair,Furniture,North,6649.05,1,0.05,489.93,Debit Card,Returned
+ORD-1197,2025-11-14,C-103,Rohan Reddy,Silk Saree,fashion,West,4999.0,1,0.0,1599.68,UPI,Delivered
+ORD-1198,2025-12-13,C-120,Kabir Deshmukh,Cotton Kurta,Fashion,West,809.1,1,0.1,269.7,UPI,Delivered
+ORD-1199,2025-12-22,C-240,Kabir Deshmukh,Silk Saree,Fashion,North,3999.2,1,0.2,599.88,UPI,Delivered
+ORD-1199,2025-12-22,C-240,Kabir Deshmukh,Running Shoes,Fashion,North,4198.6,2,0.3,299.9,UPI,Delivered
+ORD-1199,2025-12-22,C-240,Kabir Deshmukh,Smartphone,Electronics,North,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1200,2025-01-14,C-161,Aarav Patil,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1200,2025-01-14,C-161,Aarav Patil,Denim Jeans,Fashion,West,3058.3,2,0.15,827.54,UPI,Delivered
+ORD-1201,2025-07-18,C-153,Meera Reddy,Smartphone,Electronics,West,15199.2,1,0.2,-1519.92,UPI,Cancelled
+ORD-1202,2025-05-28,C-212,Vikram Joshi,Laptop,Electronics,North,54999.0,1,0.0,5499.9,Credit Card,Delivered
+ORD-1203,2025-11-05,C-213,Meera Reddy,Perfume,Beauty,South,4497.0,3,0.0,1798.8,Cash on Delivery,Delivered
+ORD-1204,2025-03-14,C-249,Tanvi Nair,Pressure Cooker,home and kitchen,South,3518.4,2,0.2,87.96,Credit Card,Delivered
+ORD-1204,2025-03-14,C-249,Tanvi Nair,Wireless Mouse,Electronics,South,1598.0,2,0.0,479.4,Credit Card,Delivered
+ORD-1204,2025-03-14,C-249,Tanvi Nair,Wireless Mouse,Electronics,South,1598.0,2,0.0,479.4,Credit Card,Delivered
+ORD-1205,2025-05-03,C-142,Isha Joshi,Running Shoes,Fashion,West,5998.0,2,0.0,2099.3,UPI,Delivered
+ORD-1205,2025-05-03,C-142,Isha Joshi,Bluetooth Speaker,Electronics,West,2124.15,1,0.15,249.9,UPI,Delivered
+ORD-1206,2025-12-28,C-131,Aarav Patil,Denim Jeans,Fashion,West,1529.15,1,0.15,413.77,Cash on Delivery,Delivered
+ORD-1206,2025-12-28,C-131,Aarav Patil,Notebook Pack,Books,West,378.1,2,0.05,99.5,Cash on Delivery,Delivered
+ORD-1206,2025-12-28,C-131,Aarav Patil,Perfume,Beauty,West,4497.0,3,0.0,1798.8,Cash on Delivery,Delivered
+ORD-1207,2025-12-08,C-221,Aarav Patil,Laptop,Electronics,East,49499.1,1,0.1,0.0,UPI,Shipped
+ORD-1207,2025-12-08,C-221,Aarav Patil,Laptop,Electronics,East,46749.15,1,0.15,-2749.95,UPI,Shipped
+ORD-1208,2025-09-06,C-216,Rahul Gupta,Running Shoes,Fashion,West,11396.2,4,0.05,3598.8,Cash on Delivery,Delivered
+ORD-1208,2025-09-06,C-216,Rahul Gupta,Wireless Mouse,Electronics,West,3036.2,4,0.05,799.0,Cash on Delivery,Delivered
+ORD-1208,2025-09-06,C-216,Rahul Gupta,Exam Guide,Books,West,479.2,1,0.2,11.98,Cash on Delivery,Delivered
+ORD-1209,2025-07-02,C-141,Rahul Patil,Smartphone,Electronics,South,17099.1,1,0.1,379.98,UPI,Delivered
+ORD-1210,2025-03-09,C-216,Rahul Gupta,Notebook Pack,Books,West,278.6,2,0.3,0.0,Credit Card,Delivered
+ORD-1210,2025-03-09,C-216,Rahul Gupta,Hair Oil,Beauty,West,796.8,4,0.2,219.12,Credit Card,Delivered
+ORD-1211,2025-03-05,C-239,Sneha Nair,Mixer Grinder,Home and Kitchen,West,5598.4,2,0.2,-0.0,UPI,Delivered
+ORD-1211,2025-03-05,C-239,Sneha Nair,Bluetooth Speaker,Electronics,West,6372.45,3,0.15,749.7,UPI,Delivered
+ORD-1212,2025-01-26,C-151,Ananya Patil,Running Shoes,Fashion,North,5398.2,2,0.1,1499.5,Net Banking,Delivered
+ORD-1212,2025-01-26,C-151,Ananya Patil,Bluetooth Speaker,Electronics,North,7996.8,4,0.2,499.8,Net Banking,Delivered
+ORD-1213,2025-03-24,C-140,Pooja Deshmukh,Running Shoes,Fashion,West,2999.0,1,0.0,1049.65,Credit Card,Delivered
+ORD-1214,2025-12-31,C-215,Pooja Singh,Bookshelf,Furniture,North,4499.0,1,0.0,629.86,Cash on Delivery,Delivered
+ORD-1214,2025-12-31,C-215,Pooja Singh,Study Table,Furniture,North,8999.0,1,0.0,899.9,Cash on Delivery,Delivered
+ORD-1215,2025-06-02,C-243,Meera Reddy,Novel,Books,Central,1356.6,4,0.15,159.6,Credit Card,Delivered
+ORD-1216,2025-01-29,C-138,Meera Kulkarni,Mixer Grinder,Home and Kitchen,South,4898.6,2,0.3,-699.8,UPI,Delivered
+ORD-1217,2025-10-21,C-115,Aditya Singh,Running Shoes,Fashion,South,11996.0,4,0.0,4198.6,Cash on Delivery,Delivered
+ORD-1217,2025-10-21,C-115,Aditya Singh,Smartphone,Electronics,South,18049.05,1,0.05,1329.93,Cash on Delivery,Delivered
+ORD-1217,2025-10-21,C-115,Aditya Singh,Laptop,Electronics,South,54999.0,1,0.0,5499.9,Cash on Delivery,Delivered
+ORD-1218,2025-04-26,C-158,Nikhil Kulkarni,Mixer Grinder,Home and Kitchen,East,13296.2,4,0.05,2099.4,Debit Card,Delivered
+ORD-1219,2025-08-31,C-216,Rahul Gupta,Perfume,Beauty,West,2848.1,2,0.05,1049.3,Cash on Delivery,Delivered
+ORD-1220,2025-10-08,C-109,Arjun Nair,Pressure Cooker,Home and Kitchen,North,1869.15,1,0.15,153.93,Cash on Delivery,Delivered
+ORD-1221,2025-08-03,C-119,Sneha Nair,Bedsheet Set,Home and Kitchen,West,2078.4,2,0.2,259.8,Debit Card,Cancelled
+ORD-1221,2025-08-03,C-119,Sneha Nair,Notebook Pack,Books,West,179.1,1,0.1,39.8,Debit Card,Cancelled
+ORD-1222,2025-04-06,C-106,Ananya Gupta,Smartphone,Electronics,Central,18999.0,1,0.0,2279.88,Cash on Delivery,Delivered
+ORD-1222,2025-04-06,C-106,Ananya Gupta,Face Wash,Beauty,Central,299.0,1,0.0,134.55,Cash on Delivery,Delivered
+ORD-1223,2025-11-26,C-207,Diya Iyer,Office Chair,Furniture,South,6299.1,1,0.1,139.98,UPI,Delivered
+ORD-1223,2025-11-26,C-207,Diya Iyer,Denim Jeans,fashion,South,5397.0,3,0.0,2050.86,UPI,Delivered
+ORD-1223,2025-11-26,C-207,Diya Iyer,Face Wash,Beauty,South,897.0,3,0.0,403.65,UPI,Delivered
+ORD-1224,2025-10-16,C-107,Vikram Iyer,Running Shoes,Fashion,West,11996.0,4,0.0,4198.6,Cash on Delivery,Delivered
+ORD-1225,2025-08-08,C-166,Ananya Gupta,Bookshelf,Furniture,East,17096.2,4,0.05,1619.64,Credit Card,Delivered
+ORD-1225,2025-08-08,C-166,Ananya Gupta,Wireless Mouse,Electronics,East,3196.0,4,0.0,958.8,Credit Card,Delivered
+ORD-1226,2025-03-19,C-153,Meera Reddy,Headphones,Electronics,West,7596.2,4,0.05,1839.08,Net Banking,Delivered
+ORD-1226,2025-03-19,C-153,Meera Reddy,Wireless Mouse,Electronics,West,1118.6,2,0.3,0.0,Net Banking,Delivered
+ORD-1227,2025-04-03,C-140,Pooja Deshmukh,Mixer Grinder,Home and Kitchen,West,2799.2,1,0.2,-0.0,UPI,Delivered
+ORD-1227,2025-04-03,C-140,Pooja Deshmukh,Bluetooth Speaker,Electronics,West,6747.3,3,0.1,1124.55,UPI,Delivered
+ORD-1228,2025-11-21,C-165,Kabir Singh,Wireless Mouse,Electronics,West,2037.45,3,0.15,359.55,UPI,Delivered
+ORD-1228,2025-11-21,C-165,Kabir Singh,Cotton Kurta,Fashion,West,899.0,1,0.0,359.6,UPI,Delivered
+ORD-1229,2025-11-19,C-209,Sneha Nair,Wireless Mouse,Electronics,North,2397.0,3,0.0,719.1,Net Banking,Delivered
+ORD-1230,2025-08-17,C-229,Arjun Nair,Running Shoes,Fashion,North,11996.0,4,0.0,4198.6,Credit Card,Delivered
+ORD-1230,2025-08-17,C-229,Arjun Nair,Notebook Pack,Books,North,756.2,4,0.05,199.0,Credit Card,Delivered
+ORD-1230,2025-08-17,C-229,Arjun Nair,Novel,Books,North,359.1,1,0.1,59.85,Credit Card,Delivered
+ORD-1231,2025-04-26,C-200,Pooja Deshmukh,Denim Jeans,Fashion,Central,3598.0,2,0.0,1367.24,UPI,Delivered
+ORD-1231,2025-04-26,C-200,Pooja Deshmukh,Bluetooth Speaker,Electronics,Central,9996.0,4,0.0,2499.0,UPI,Delivered
+ORD-1232,2025-11-22,C-155,Pooja Singh,Notebook Pack,Books,West,199.0,1,0.0,59.7,Credit Card,Delivered
+ORD-1232,2025-11-22,C-155,Pooja Singh,Bluetooth Speaker,Electronics,West,2124.15,1,0.15,249.9,Credit Card,Delivered
+ORD-1233,2025-12-27,C-108,Meera Kulkarni,Pressure Cooker,Home and Kitchen,West,4178.1,2,0.05,747.66,UPI,Delivered
+ORD-1234,2025-01-05,C-214,Arjun Sharma,Bluetooth Speaker,Electronics,East,6747.3,3,0.1,1124.55,Credit Card,Shipped
+ORD-1234,2025-01-05,C-214,Arjun Sharma,Pressure Cooker,Home and Kitchen,East,1869.15,1,0.15,153.93,Credit Card,Shipped
+ORD-1234,2025-01-05,C-214,Arjun Sharma,Notebook Pack,Books,East,398.0,2,0.0,119.4,Credit Card,Shipped
+ORD-1235,2025-08-20,C-221,Aarav Patil,Non-Stick Pan,Home and Kitchen,East,3796.2,4,0.05,839.16,UPI,Delivered
+ORD-1235,2025-08-20,C-221,Aarav Patil,Non-Stick Pan,Home and Kitchen,East,3996.0,4,0.0,1038.96,UPI,Delivered
+ORD-1236,2025-04-15,C-174,Tanvi Sharma,Headphones,Electronics,South,1699.15,1,0.15,259.87,Credit Card,Delivered
+ORD-1236,2025-04-15,C-174,Tanvi Sharma,Wireless Mouse,Electronics,South,679.15,1,0.15,119.85,Credit Card,Delivered
+ORD-1236,2025-04-15,C-174,Tanvi Sharma,Headphones,Electronics,South,1799.1,1,0.1,359.82,Credit Card,Delivered
+ORD-1237,2025-10-23,C-204,Tanvi Sharma,Denim Jeans,Fashion,Central,5037.2,4,0.3,575.68,Net Banking,Delivered
+ORD-1237,2025-10-23,C-204,Tanvi Sharma,Bedsheet Set,Home and Kitchen,Central,1234.05,1,0.05,324.75,Net Banking,Delivered
+ORD-1237,2025-10-23,C-204,Tanvi Sharma,Hair Oil,Beauty,Central,498.0,2,0.0,209.16,Net Banking,Delivered
+ORD-1238,2025-03-31,C-250,Aditya Deshmukh,Smartphone,Electronics,North,18049.05,1,0.05,1329.93,Credit Card,Delivered
+ORD-1238,2025-03-31,C-250,Aditya Deshmukh,Non-Stick Pan,Home and Kitchen,North,2697.3,3,0.1,479.52,Credit Card,Delivered
+ORD-1238,2025-03-31,C-250,Aditya Deshmukh,Face Wash,Beauty,North,762.45,3,0.15,269.1,Credit Card,Delivered
+ORD-1239,2025-09-14,C-243,Meera Reddy,Headphones,Electronics,Central,4797.6,3,0.2,479.76,Credit Card,Delivered
+ORD-1239,2025-09-14,C-243,Meera Reddy,Mixer Grinder,Home and Kitchen,Central,3149.1,1,0.1,349.9,Credit Card,Delivered
+ORD-1240,2025-04-09,C-103,Rohan Reddy,Mixer Grinder,Home and Kitchen,West,6648.1,2,0.05,1049.7,Net Banking,Delivered
+ORD-1240,2025-04-09,C-103,Rohan Reddy,Novel,Books,West,1077.3,3,0.1,179.55,Net Banking,Delivered
+ORD-1240,2025-04-09,C-103,Rohan Reddy,Running Shoes,Fashion,West,2999.0,1,0.0,1049.65,Net Banking,Delivered
+ORD-1241,2025-03-27,C-125,Pooja Singh,Headphones,Electronics,West,1999.0,1,0.0,559.72,Cash on Delivery,Delivered
+ORD-1241,2025-03-27,C-125,Pooja Singh,Perfume,Beauty,West,2548.3,2,0.15,749.5,Cash on Delivery,Delivered
+ORD-1242,2025-11-04,C-187,Isha Iyer,Cotton Kurta,Fashion,West,719.2,1,0.2,179.8,Credit Card,Returned
+ORD-1243,2025-11-25,C-198,Meera Kulkarni,Perfume,Beauty,North,2998.0,2,0.0,1199.2,Credit Card,Delivered
+ORD-1243,2025-11-25,C-198,Meera Kulkarni,Non-Stick Pan,Home and Kitchen,North,3196.8,4,0.2,239.76,Credit Card,Delivered
+ORD-1244,2025-05-02,C-227,Vikram Iyer,Non-Stick Pan,Home and Kitchen,South,2847.15,3,0.05,629.37,Cash on Delivery,Returned
+ORD-1245,2025-06-29,C-231,Rahul Patil,Exam Guide,Books,North,599.0,1,0.0,131.78,UPI,Delivered
+ORD-1246,2025-08-17,C-250,Aditya Deshmukh,Silk Saree,Fashion,North,11997.6,3,0.2,1799.64,UPI,Delivered
+ORD-1247,2025-03-09,C-245,Pooja Singh,Bedsheet Set,Home and Kitchen,South,3507.3,3,0.1,779.4,Cash on Delivery,Delivered
+ORD-1247,2025-03-09,C-245,Pooja Singh,Bedsheet Set,Home and Kitchen,South,909.3,1,0.3,0.0,Cash on Delivery,Delivered
+ORD-1247,2025-03-09,C-245,Pooja Singh,Pressure Cooker,Home and Kitchen,South,8356.2,4,0.05,1495.32,Cash on Delivery,Delivered
+ORD-1248,2025-01-06,C-222,Diya Joshi,Silk Saree,Fashion,West,4499.1,1,0.1,1099.78,Credit Card,Delivered
+ORD-1248,2025-01-06,C-222,Diya Joshi,Cotton Kurta,Fashion,West,3596.0,4,0.0,1438.4,Credit Card,Delivered
+ORD-1249,2025-05-19,C-241,Ananya Patil,Non-Stick Pan,Home and Kitchen,East,3996.0,4,0.0,1038.96,Credit Card,Delivered
+ORD-1250,2025-10-06,C-249,Tanvi Nair,Headphones,Electronics,South,5397.3,3,0.1,1079.46,UPI,Delivered
+ORD-1251,2025-10-21,C-138,Meera Kulkarni,Laptop,Electronics,South,49499.1,1,0.1,0.0,Credit Card,Delivered
+ORD-1251,2025-10-21,C-138,Meera Kulkarni,Office Chair,Furniture,South,6999.0,1,0.0,839.88,Credit Card,Delivered
+ORD-1252,2025-08-21,C-197,Vikram Iyer,Mixer Grinder,Home and Kitchen,South,8397.6,3,0.2,0.0,Net Banking,Delivered
+ORD-1252,2025-08-21,C-197,Vikram Iyer,Wireless Mouse,Electronics,South,3196.0,4,0.0,958.8,Net Banking,Delivered
+ORD-1252,2025-08-21,C-197,Vikram Iyer,Exam Guide,Books,South,599.0,1,0.0,131.78,Net Banking,Delivered
+ORD-1253,2025-01-02,C-191,Aarav Patil,Cotton Kurta,Fashion,North,1528.3,2,0.15,449.5,UPI,Delivered
+ORD-1253,2025-01-02,C-191,Aarav Patil,Notebook Pack,Books,North,597.0,3,0.0,179.1,UPI,Delivered
+ORD-1254,2025-05-09,C-210,Kabir Deshmukh,Study Table,Furniture,Central,8549.05,1,0.05,449.95,UPI,Delivered
+ORD-1254,2025-05-09,C-210,Kabir Deshmukh,Non-Stick Pan,Home and Kitchen,Central,2547.45,3,0.15,329.67,UPI,Delivered
+ORD-1254,2025-05-09,C-210,Kabir Deshmukh,Smartphone,Electronics,Central,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1255,2025-09-10,C-221,Aarav Patil,Notebook Pack,Books,East,756.2,4,0.05,199.0,Debit Card,Delivered
+ORD-1256,2025-10-28,C-113,Nikhil Reddy,Exam Guide,Books,West,1916.8,4,0.2,47.92,Credit Card,Delivered
+ORD-1257,2025-11-23,C-237,Diya Iyer,Pressure Cooker,Home and Kitchen,Central,3958.2,2,0.1,527.76,UPI,Returned
+ORD-1257,2025-11-23,C-237,Diya Iyer,Cotton Kurta,Fashion,Central,1798.0,2,0.0,719.2,UPI,Returned
+ORD-1257,2025-11-23,C-237,Diya Iyer,Smartphone,Electronics,Central,15199.2,1,0.2,-1519.92,UPI,Returned
+ORD-1258,2025-09-16,C-175,Aditya Singh,Smartphone,Electronics,North,15199.2,1,0.2,-1519.92,Credit Card,Delivered
+ORD-1259,2025-03-30,C-207,Diya Iyer,Novel,Books,South,638.4,2,0.2,39.9,Debit Card,Delivered
+ORD-1259,2025-03-30,C-207,Diya Iyer,Perfume,Beauty,South,5396.4,4,0.1,1798.8,Debit Card,Delivered
+ORD-1259,2025-03-30,C-207,Diya Iyer,Novel,Books,South,1516.2,4,0.05,319.2,Debit Card,Delivered
+ORD-1260,2025-11-07,C-160,Aditya Deshmukh,Running Shoes,Fashion,North,8997.0,3,0.0,3148.95,Credit Card,Returned
+ORD-1260,2025-11-07,C-160,Aditya Deshmukh,Bluetooth Speaker,Electronics,North,9496.2,4,0.05,1999.2,Credit Card,Returned
+ORD-1260,2025-11-07,C-160,Aditya Deshmukh,Denim Jeans,Fashion,North,1709.05,1,0.05,593.67,Credit Card,Returned
+ORD-1261,2025-11-05,C-159,Tanvi Nair,Running Shoes,Fashion,North,8547.15,3,0.05,2699.1,UPI,Delivered
+ORD-1261,2025-11-05,C-159,Tanvi Nair,Running Shoes,Fashion,North,5398.2,2,0.1,1499.5,UPI,Delivered
+ORD-1261,2025-11-05,C-159,Tanvi Nair,Cotton Kurta,Fashion,North,1528.3,2,0.15,449.5,UPI,Delivered
+ORD-1262,2025-10-20,C-110,Pooja Deshmukh,Wireless Mouse,Electronics,South,2397.0,3,0.0,719.1,Net Banking,Cancelled
+ORD-1262,2025-10-20,C-110,Pooja Deshmukh,Hair Oil,Beauty,South,224.1,1,0.1,79.68,Net Banking,Cancelled
+ORD-1263,2025-04-23,C-173,Nikhil Reddy,Novel,Books,West,1276.8,4,0.2,79.8,Cash on Delivery,Delivered
+ORD-1263,2025-04-23,C-173,Nikhil Reddy,Headphones,Electronics,West,7996.0,4,0.0,2238.88,Cash on Delivery,Delivered
+ORD-1264,2025-06-18,C-241,Ananya Patil,Denim Jeans,Fashion,East,6116.6,4,0.15,1655.08,Debit Card,Delivered
+ORD-1264,2025-06-18,C-241,Ananya Patil,Denim Jeans,Fashion,East,7196.0,4,0.0,2734.48,Debit Card,Delivered
+ORD-1264,2025-06-18,C-241,Ananya Patil,Smartphone,Electronics,East,13299.3,1,0.3,-3419.82,Debit Card,Delivered
+ORD-1265,2025-04-19,C-197,Vikram Iyer,Headphones,Electronics,South,2798.6,2,0.3,-79.96,UPI,Delivered
+ORD-1266,2025-01-06,C-176,Aarav Gupta,Silk Saree,Fashion,South,14997.0,3,0.0,4799.04,Credit Card,Delivered
+ORD-1266,2025-01-06,C-176,Aarav Gupta,Hair Oil,Beauty,South,996.0,4,0.0,418.32,Credit Card,Delivered
+ORD-1266,2025-01-06,C-176,Aarav Gupta,Silk Saree,Fashion,South,14997.0,3,0.0,4799.04,,Delivered
+ORD-1267,2025-05-11,C-234,Tanvi Sharma,Running Shoes,Fashion,South,10796.4,4,0.1,2999.0,Credit Card,Delivered
+ORD-1267,2025-05-11,C-234,Tanvi Sharma,Face Wash,Beauty,South,299.0,1,0.0,134.55,Credit Card,Delivered
+ORD-1268,2025-11-15,C-187,Isha Iyer,Hair Oil,Beauty,West,249.0,1,0.0,104.58,UPI,Delivered
+ORD-1268,2025-11-15,C-187,Isha Iyer,Cotton Kurta,Fashion,West,3596.0,4,0.0,1438.4,UPI,Delivered
+ORD-1268,2025-11-15,C-187,Isha Iyer,Face Wash,Beauty,West,897.0,3,0.0,403.65,UPI,Delivered
+ORD-1269,2025-11-24,C-226,Ananya Gupta,Bedsheet Set,Home and Kitchen,East,3507.3,3,0.1,779.4,Net Banking,Cancelled
+ORD-1269,2025-11-24,C-226,Ananya Gupta,Exam Guide,Books,East,1797.0,3,0.0,,Net Banking,Cancelled
+ORD-1270,2025-02-01,C-116,Aarav Gupta,Notebook Pack,Books,South,796.0,4,0.0,238.8,Cash on Delivery,Delivered
+ORD-1271,2025-11-04,C-249,Tanvi Nair,Silk Saree,Fashion,South,13497.3,3,0.1,3299.34,Cash on Delivery,Delivered
+ORD-1272,2025-04-25,C-198,Meera Kulkarni,Pressure Cooker,Home and Kitchen,North,2199.0,1,0.0,483.78,UPI,Delivered
+ORD-1272,2025-04-25,C-198,Meera Kulkarni,Mixer Grinder,Home and Kitchen,North,3149.1,1,0.1,349.9,UPI,Delivered
+ORD-1272,2025-04-25,C-198,Meera Kulkarni,Bookshelf,furniture,North,7198.4,2,0.2,-539.88,UPI,Delivered
+ORD-1273,2025-02-02,C-158,Nikhil Kulkarni,Non-Stick Pan,Home and Kitchen,East,2847.15,3,0.05,629.37,Debit Card,Shipped
+ORD-1273,2025-02-02,C-158,Nikhil Kulkarni,Bedsheet Set,Home and Kitchen,East,3637.2,4,0.3,0.0,Debit Card,Shipped
+ORD-1273,2025-02-02,C-158,Nikhil Kulkarni,Silk Saree,Fashion,East,13497.3,3,0.1,3299.34,Debit Card,Shipped
+ORD-1274,2025-02-23,C-110,Pooja Deshmukh,Laptop,Electronics,South,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1274,2025-02-23,C-110,Pooja Deshmukh,Bluetooth Speaker,Electronics,South,8996.4,4,0.1,1499.4,UPI,Delivered
+ORD-1275,2025-01-18,C-167,Vikram Iyer,Mixer Grinder,Home and Kitchen,East,5598.4,2,0.2,-0.0,Credit Card,Delivered
+ORD-1276,2025-05-06,C-202,Isha Joshi,Bookshelf,Furniture,West,12822.15,3,0.05,1214.73,UPI,Returned
+ORD-1276,2025-05-06,C-202,Isha Joshi,Headphones,Electronics,West,6796.6,4,0.15,1039.48,UPI,Returned
+ORD-1276,2025-05-06,C-202,Isha Joshi,Headphones,Electronics,West,3798.1,2,0.05,919.54,UPI,Returned
+ORD-1277,2025-11-10,C-214,Arjun Sharma,Smartphone,Electronics,East,18999.0,1,0.0,2279.88,Debit Card,Delivered
+ORD-1277,2025-11-10,C-214,Arjun Sharma,Hair Oil,Beauty,East,473.1,2,0.05,184.26,Debit Card,Delivered
+ORD-1277,2025-11-10,C-214,Arjun Sharma,Smartphone,Electronics,East,18999.0,1,0.0,2279.88,Debit Card,Delivered
+ORD-1278,2025-08-31,C-233,Nikhil Reddy,Denim Jeans,Fashion,East,3418.1,2,0.05,1187.34,UPI,Delivered
+ORD-1279,2025-11-07,C-162,Diya Joshi,Non-Stick Pan,Home and Kitchen,South,1698.3,2,0.15,219.78,Debit Card,Returned
+ORD-1280,2025-07-14,C-247,Isha Iyer,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,Credit Card,Delivered
+ORD-1280,2025-07-14,C-247,Isha Iyer,Running Shoes,Fashion,South,7197.6,3,0.2,1349.55,Credit Card,Delivered
+ORD-1281,2025-01-16,C-184,Arjun Sharma,Wireless Mouse,Electronics,North,3196.0,4,0.0,958.8,Debit Card,Delivered
+ORD-1282,2025-05-01,C-118,Rohan Kulkarni,Wireless Mouse,Electronics,North,719.1,1,0.1,159.8,UPI,Delivered
+ORD-1282,2025-05-01,C-118,Rohan Kulkarni,Cotton Kurta,Fashion,North,1798.0,2,0.0,719.2,UPI,Delivered
+ORD-1283,2025-01-11,C-183,Meera Reddy,Wireless Mouse,Electronics,West,2876.4,4,0.1,639.2,Cash on Delivery,Delivered
+ORD-1283,2025-01-11,C-183,Meera Reddy,Non-Stick Pan,Home and Kitchen,West,2997.0,3,0.0,779.22,Cash on Delivery,Delivered
+ORD-1283,2025-01-11,C-183,Meera Reddy,Bookshelf,Furniture,West,8098.2,2,0.1,359.92,Cash on Delivery,Delivered
+ORD-1284,2025-06-30,C-131,Aarav Patil,Office Chair,Furniture,West,6649.05,1,0.05,489.93,UPI,Returned
+ORD-1285,2025-09-22,C-145,Aditya Singh,Bedsheet Set,Home and Kitchen,West,3897.0,3,0.0,1169.1,UPI,Returned
+ORD-1285,2025-09-22,C-145,Aditya Singh,Pressure Cooker,Home and Kitchen,West,6267.15,3,0.05,1121.49,UPI,Returned
+ORD-1285,2025-09-22,C-145,Aditya Singh,Headphones,Electronics,West,1599.2,1,0.2,159.92,UPI,Returned
+ORD-1286,2025-01-15,C-142,Isha Joshi,Wireless Mouse,Electronics,West,2397.0,3,0.0,719.1,Cash on Delivery,Delivered
+ORD-1286,2025-01-15,C-142,Isha Joshi,Mixer Grinder,Home and Kitchen,West,9447.3,3,0.1,1049.7,Cash on Delivery,Delivered
+ORD-1286,2025-01-15,C-142,Isha Joshi,Running Shoes,Fashion,West,8097.3,3,0.1,2249.25,Cash on Delivery,Delivered
+ORD-1287,2025-04-02,C-237,Diya Iyer,Denim Jeans,Fashion,Central,3598.0,2,0.0,1367.24,Cash on Delivery,Delivered
+ORD-1287,2025-04-02,C-237,Diya Iyer,Laptop,Electronics,Central,38499.3,1,0.3,-10999.8,Cash on Delivery,Delivered
+ORD-1288,2025-04-09,C-102,Diya Joshi,Running Shoes,Fashion,South,2549.15,1,0.15,599.8,Net Banking,Delivered
+ORD-1288,2025-04-09,C-102,Diya Joshi,Office Chair,Furniture,South,5599.2,1,0.2,-559.92,Net Banking,Delivered
+ORD-1289,2025-03-10,C-115,Aditya Singh,Cotton Kurta,Fashion,South,1798.0,2,0.0,719.2,UPI,Returned
+ORD-1289,2025-03-10,C-115,Aditya Singh,Bluetooth Speaker,Electronics,South,1999.2,1,0.2,124.95,UPI,Returned
+ORD-1289,2025-03-10,C-115,Aditya Singh,Hair Oil,Beauty,South,996.0,4,0.0,418.32,UPI,Returned
+ORD-1290,2025-09-02,C-117,Diya Iyer,Cotton Kurta,Fashion,East,2697.0,3,0.0,1078.8,Credit Card,Delivered
+ORD-1291,2025-07-19,C-130,Aditya Deshmukh,Running Shoes,Fashion,West,10796.4,4,0.1,2999.0,UPI,Returned
+ORD-1291,2025-07-19,C-130,Aditya Deshmukh,Face Wash,Beauty,West,717.6,3,0.2,224.25,UPI,Returned
+ORD-1292,2025-09-10,C-225,Kabir Singh,Laptop,Electronics,North,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1293,2025-08-17,C-137,Vikram Iyer,Notebook Pack,Books,North,179.1,1,0.1,39.8,UPI,Delivered
+ORD-1293,2025-08-17,C-137,Vikram Iyer,Mixer Grinder,Home and Kitchen,North,3149.1,1,0.1,349.9,UPI,Delivered
+ORD-1294,2025-04-04,C-171,Rahul Patil,Non-Stick Pan,Home and Kitchen,North,1698.3,2,0.15,219.78,Cash on Delivery,Delivered
+ORD-1294,2025-04-04,C-171,Rahul Patil,Bluetooth Speaker,Electronics,North,4498.2,2,0.1,749.7,Cash on Delivery,Delivered
+ORD-1295,2025-02-19,C-217,Isha Iyer,Novel,Books,West,718.2,2,0.1,119.7,UPI,Delivered
+ORD-1296,2025-05-03,C-215,Pooja Singh,Cotton Kurta,Fashion,North,1708.1,2,0.05,629.3,Debit Card,Returned
+ORD-1297,2025-10-19,C-136,Ananya Gupta,Bluetooth Speaker,Electronics,North,3998.4,2,0.2,,Credit Card,Delivered
+ORD-1298,2025-09-06,C-141,Rahul Patil,Wireless Mouse,Electronics,South,1118.6,2,0.3,0.0,UPI,Delivered
+ORD-1298,2025-09-06,C-141,Rahul Patil,Face Wash,Beauty,South,897.0,3,0.0,403.65,UPI,Delivered
+ORD-1299,2025-03-23,C-193,Rohan Reddy,Perfume,Beauty,South,2548.3,2,0.15,749.5,Debit Card,Delivered
+ORD-1300,2025-12-23,C-168,Meera Kulkarni,Headphones,Electronics,South,1999.0,1,0.0,559.72,Credit Card,Delivered
+ORD-1300,2025-12-23,C-168,Meera Kulkarni,Non-Stick Pan,Home and Kitchen,South,899.1,1,0.1,159.84,Credit Card,Delivered
+ORD-1300,2025-12-23,C-168,Meera Kulkarni,Silk Saree,Fashion,South,9998.0,2,0.0,3199.36,Credit Card,Delivered
+ORD-1301,2025-04-06,C-193,Rohan Reddy,Smartphone,Electronics,South,15199.2,1,0.2,-1519.92,UPI,Delivered
+ORD-1301,2025-04-06,C-193,Rohan Reddy,Cotton Kurta,Fashion,South,1708.1,2,0.05,629.3,UPI,Delivered
+ORD-1301,2025-04-06,C-193,Rohan Reddy,Wireless Mouse,Electronics,South,2277.15,3,0.05,599.25,UPI,Delivered
+ORD-1302,2025-01-07,C-180,Kabir Deshmukh,Novel,Books,West,1596.0,4,0.0,399.0,Net Banking,Delivered
+ORD-1302,2025-01-07,C-180,Kabir Deshmukh,Pressure Cooker,Home and Kitchen,West,6597.0,3,0.0,1451.34,Net Banking,Delivered
+ORD-1302,2025-01-07,C-180,Kabir Deshmukh,Bluetooth Speaker,Electronics,West,2249.1,1,0.1,374.85,Net Banking,Delivered
+ORD-1303,2025-10-30,C-223,Rohan Reddy,Denim Jeans,Fashion,North,4317.6,3,0.2,971.46,UPI,Delivered
+ORD-1303,2025-10-30,C-223,Rohan Reddy,Novel,Books,North,1276.8,4,0.2,79.8,UPI,Delivered
+ORD-1303,2025-10-30,C-223,Rohan Reddy,Office Chair,Furniture,North,6999.0,1,0.0,839.88,UPI,Delivered
+ORD-1304,2025-02-06,C-170,Pooja Deshmukh,Office Chair,Furniture,South,6999.0,1,0.0,839.88,UPI,Delivered
+ORD-1305,2025-12-18,C-206,Aarav Gupta,Denim Jeans,Fashion,West,5397.0,3,0.0,2050.86,Debit Card,Delivered
+ORD-1305,2025-12-18,C-206,Aarav Gupta,Office Chair,Furniture,West,6999.0,1,0.0,839.88,Debit Card,Delivered
+ORD-1305,2025-12-18,C-206,Aarav Gupta,Face Wash,Beauty,West,852.15,3,0.05,358.8,Debit Card,Delivered
+ORD-1306,2025-09-16,C-199,Arjun Nair,Bluetooth Speaker,Electronics,North,7497.0,3,0.0,1874.25,UPI,Delivered
+ORD-1306,2025-09-16,C-199,Arjun Nair,Cotton Kurta,Fashion,North,3596.0,4,0.0,1438.4,UPI,Delivered
+ORD-1306,2025-09-16,C-199,Arjun Nair,Smartphone,Electronics,North,17099.1,1,0.1,379.98,UPI,Delivered
+ORD-1307,2025-02-28,C-194,Sneha Sharma,Exam Guide,Books,South,599.0,1,0.0,131.78,Cash on Delivery,Delivered
+ORD-1307,2025-02-28,C-194,Sneha Sharma,Hair Oil,Beauty,South,796.8,4,0.2,219.12,Cash on Delivery,Delivered
+ORD-1307,2025-02-28,C-194,Sneha Sharma,Wireless Mouse,Electronics,South,3036.2,4,0.05,799.0,Cash on Delivery,Delivered
+ORD-1308,2025-05-12,C-190,Aditya Deshmukh,Exam Guide,Books,East,1527.45,3,0.15,125.79,Cash on Delivery,Delivered
+ORD-1309,2025-10-11,C-123,Meera Reddy,Mixer Grinder,Home and Kitchen,Central,6998.0,2,0.0,1399.6,UPI,Delivered
+ORD-1309,2025-10-11,C-123,Meera Reddy,Smartphone,Electronics,Central,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1309,2025-10-11,C-123,Meera Reddy,Bluetooth Speaker,Electronics,Central,9996.0,4,0.0,2499.0,UPI,Delivered
+ORD-1310,2025-12-26,C-238,Rohan Kulkarni,Bedsheet Set,Home and Kitchen,East,1299.0,1,0.0,389.7,Cash on Delivery,Delivered
+ORD-1311,2025-03-25,C-204,Tanvi Sharma,Non-Stick Pan,Home and Kitchen,Central,699.3,1,0.3,-39.96,UPI,Delivered
+ORD-1312,2025-10-02,C-207,Diya Iyer,Bluetooth Speaker,Electronics,South,1999.2,1,0.2,124.95,UPI,Cancelled
+ORD-1312,2025-10-02,C-207,Diya Iyer,Smartphone,Electronics,South,18049.05,1,0.05,1329.93,UPI,Cancelled
+ORD-1312,2025-10-02,C-207,Diya Iyer,Wireless Mouse,Electronics,South,799.0,1,0.0,239.7,UPI,Cancelled
+ORD-1313,2025-10-15,C-122,Vikram Joshi,Laptop,Electronics,South,49499.1,1,0.1,0.0,UPI,Delivered
+ORD-1313,2025-10-15,C-122,Vikram Joshi,Pressure Cooker,Home and Kitchen,South,2089.05,1,0.05,373.83,UPI,Delivered
+ORD-1313,2025-10-15,C-122,Vikram Joshi,Bedsheet Set,Home and Kitchen,South,3897.0,3,0.0,1169.1,UPI,Delivered
+ORD-1314,2025-12-09,C-115,Aditya Singh,Non-Stick Pan,Home and Kitchen,South,2847.15,3,0.05,629.37,Net Banking,Returned
+ORD-1314,2025-12-09,C-115,Aditya Singh,Headphones,Electronics,South,1999.0,1,0.0,559.72,Net Banking,Returned
+ORD-1314,2025-12-09,C-115,Aditya Singh,Wireless Mouse,Electronics,South,2037.45,3,0.15,359.55,Net Banking,Returned
+ORD-1315,2025-11-01,C-153,Meera Reddy,Denim Jeans,Fashion,West,5397.0,3,0.0,2050.86,Credit Card,Delivered
+ORD-1315,2025-11-01,C-153,Meera Reddy,Cotton Kurta,Fashion,West,3056.6,4,0.15,899.0,Credit Card,Delivered
+ORD-1315,2025-11-01,C-153,Meera Reddy,Face Wash,Beauty,West,598.0,2,0.0,269.1,Credit Card,Delivered
+ORD-1316,2025-11-06,C-205,Aditya Singh,Denim Jeans,Fashion,West,1799.0,1,0.0,683.62,Debit Card,Delivered
+ORD-1317,2025-08-07,C-166,Ananya Gupta,Office Chair,Furniture,East,6999.0,1,0.0,839.88,UPI,Delivered
+ORD-1318,2025-06-02,C-208,Rohan Kulkarni,Notebook Pack,Books,South,398.0,2,0.0,119.4,Cash on Delivery,Delivered
+ORD-1319,2025-08-20,C-145,Aditya Singh,Cotton Kurta,Fashion,West,3236.4,4,0.1,1078.8,Net Banking,Cancelled
+ORD-1319,2025-08-20,C-145,Aditya Singh,Headphones,Electronics,West,3998.0,2,0.0,1119.44,Net Banking,Cancelled
+ORD-1320,2025-11-05,C-114,Tanvi Sharma,Wireless Mouse,Electronics,West,719.1,1,0.1,159.8,UPI,Delivered
+ORD-1321,2025-01-31,C-103,Rohan Reddy,Headphones,Electronics,West,5597.2,4,0.3,-159.92,UPI,Delivered
+ORD-1321,2025-01-31,C-103,Rohan Reddy,Headphones,Electronics,West,7196.4,4,0.1,1439.28,UPI,Delivered
+ORD-1322,2025-09-20,C-204,Tanvi Sharma,Running Shoes,Fashion,Central,8997.0,3,0.0,3148.95,Debit Card,Delivered
+ORD-1322,2025-09-20,C-204,Tanvi Sharma,Laptop,Electronics,Central,54999.0,1,0.0,5499.9,Debit Card,Delivered
+ORD-1322,2025-09-20,C-204,Tanvi Sharma,Laptop,Electronics,Central,54999.0,1,0.0,5499.9,Debit Card,Delivered
+ORD-1323,2025-03-26,C-226,Ananya Gupta,Wireless Mouse,Electronics,East,1518.1,2,0.05,399.5,Debit Card,Delivered
+ORD-1323,2025-03-26,C-226,Ananya Gupta,Perfume,Beauty,East,4272.15,3,0.05,1573.95,Debit Card,Delivered
+ORD-1324,2025-07-26,C-102,Diya Joshi,Cotton Kurta,Fashion,South,629.3,1,0.3,89.9,Debit Card,Delivered
+ORD-1324,2025-07-26,C-102,Diya Joshi,Running Shoes,Fashion,South,4198.6,2,0.3,299.9,Debit Card,Delivered
+ORD-1324,2025-07-26,C-102,Diya Joshi,Hair Oil,Beauty,South,249.0,1,0.0,104.58,Debit Card,Delivered
+ORD-1325,2025-01-11,C-171,Rahul Patil,Study Table,Furniture,North,8099.1,1,0.1,0.0,UPI,Returned
+ORD-1325,2025-01-11,C-171,Rahul Patil,Denim Jeans,Fashion,North,3058.3,2,0.15,827.54,UPI,Returned
+ORD-1326,2025-02-15,C-110,Pooja Deshmukh,Cotton Kurta,Fashion,South,3056.6,4,0.15,899.0,UPI,Delivered
+ORD-1327,2025-09-06,C-207,Diya Iyer,Silk Saree,Fashion,South,10497.9,3,0.3,299.94,Cash on Delivery,Delivered
+ORD-1328,2025-05-01,C-134,Sneha Sharma,Running Shoes,Fashion,South,4798.4,2,0.2,899.7,UPI,Delivered
+ORD-1328,2025-05-01,C-134,Sneha Sharma,Denim Jeans,Fashion,South,7196.0,4,0.0,2734.48,UPI,Delivered
+ORD-1329,2025-11-09,C-179,Sneha Nair,Bedsheet Set,Home and Kitchen,East,4676.4,4,0.1,1039.2,UPI,Delivered
+ORD-1329,2025-11-09,C-179,Sneha Nair,Perfume,Beauty,East,2998.0,2,0.0,1199.2,UPI,Delivered
+ORD-1329,2025-11-09,C-179,Sneha Nair,Bluetooth Speaker,Electronics,East,9996.0,4,0.0,2499.0,UPI,Delivered
+ORD-1330,2025-07-29,C-106,Ananya Gupta,Mixer Grinder,Home and Kitchen,Central,3499.0,1,0.0,699.8,UPI,Delivered
+ORD-1330,2025-07-29,C-106,Ananya Gupta,Denim Jeans,Fashion,Central,3238.2,2,0.1,1007.44,UPI,Delivered
+ORD-1330,2025-07-29,C-106,Ananya Gupta,Denim Jeans,Fashion,Central,4857.3,3,0.1,1511.16,UPI,Delivered
+ORD-1331,2025-09-22,C-150,Kabir Deshmukh,Headphones,Electronics,North,7996.0,4,0.0,2238.88,UPI,Delivered
+ORD-1332,2025-08-03,C-229,Arjun Nair,Silk Saree,Fashion,North,9998.0,2,0.0,3199.36,Credit Card,Delivered
+ORD-1332,2025-08-03,C-229,Arjun Nair,Notebook Pack,Books,North,358.2,2,0.1,79.6,Credit Card,Delivered
+ORD-1333,2025-03-31,C-239,Sneha Nair,Silk Saree,Fashion,West,4999.0,1,0.0,1599.68,Debit Card,Delivered
+ORD-1333,2025-03-31,C-239,Sneha Nair,Mixer Grinder,Home and Kitchen,West,3499.0,1,0.0,699.8,Debit Card,Delivered
+ORD-1333,2025-03-31,C-239,Sneha Nair,Perfume,Beauty,West,5996.0,4,0.0,2398.4,Debit Card,Delivered
+ORD-1334,2025-02-19,C-240,Kabir Deshmukh,Novel,Books,North,638.4,2,0.2,39.9,Debit Card,Delivered
+ORD-1334,2025-02-19,C-240,Kabir Deshmukh,Exam Guide,Books,North,2156.4,4,0.1,287.52,Debit Card,Delivered
+ORD-1334,2025-02-19,C-240,Kabir Deshmukh,Headphones,Electronics,North,7996.0,4,0.0,2238.88,Debit Card,Delivered
+ORD-1335,2025-09-26,C-176,Aarav Gupta,Cotton Kurta,Fashion,South,2427.3,3,0.1,809.1,UPI,Delivered
+ORD-1335,2025-09-26,C-176,Aarav Gupta,Face Wash,Beauty,South,717.6,3,0.2,224.25,UPI,Delivered
+ORD-1336,2025-11-19,C-109,Arjun Nair,Smartphone,Electronics,North,17099.1,1,0.1,379.98,UPI,Delivered
+ORD-1337,2025-02-07,C-231,Rahul Patil,Pressure Cooker,Home and Kitchen,North,4617.9,3,0.3,-527.76,Cash on Delivery,Delivered
+ORD-1337,2025-02-07,C-231,Rahul Patil,Laptop,Electronics,North,49499.1,1,0.1,0.0,Cash on Delivery,Delivered
+ORD-1337,2025-02-07,C-231,Rahul Patil,Cotton Kurta,Fashion,North,1798.0,2,0.0,719.2,Cash on Delivery,Delivered
+ORD-1338,2025-09-03,C-149,Sneha Nair,Cotton Kurta,Fashion,West,899.0,1,0.0,359.6,UPI,Delivered
+ORD-1339,2025-10-02,C-232,Isha Joshi,Non-Stick Pan,Home and Kitchen,Central,3996.0,4,0.0,1038.96,Debit Card,Delivered
+ORD-1339,2025-10-02,C-232,Isha Joshi,Smartphone,Electronics,Central,13299.3,1,0.3,-3419.82,Debit Card,Delivered
+ORD-1339,2025-10-02,C-232,Isha Joshi,Face Wash,Beauty,Central,956.8,4,0.2,299.0,Debit Card,Delivered
+ORD-1340,2025-01-09,C-112,Isha Joshi,Bluetooth Speaker,Electronics,Central,4248.3,2,0.15,499.8,Credit Card,Delivered
+ORD-1340,2025-01-09,C-112,Isha Joshi,Face Wash,Beauty,Central,897.0,3,0.0,403.65,Credit Card,Delivered
+ORD-1340,2025-01-09,C-112,Isha Joshi,Silk Saree,Fashion,Central,18996.2,4,0.05,5398.92,Credit Card,Delivered
+ORD-1341,2025-07-10,C-220,Aditya Deshmukh,Silk Saree,Fashion,West,15996.8,4,0.2,2399.52,UPI,Delivered
+ORD-1341,2025-07-10,C-220,Aditya Deshmukh,Office Chair,Furniture,West,6649.05,1,0.05,489.93,UPI,Delivered
+ORD-1342,2025-10-09,C-185,Pooja Singh,Perfume,Beauty,North,1274.15,1,0.15,374.75,Net Banking,Delivered
+ORD-1342,2025-10-09,C-185,Pooja Singh,Laptop,Electronics,North,52249.05,1,0.05,2749.95,Net Banking,Delivered
+ORD-1343,2025-09-01,C-249,Tanvi Nair,Smartphone,Electronics,South,16149.15,1,0.15,-569.97,Cash on Delivery,Delivered
+ORD-1344,2025-10-24,C-223,Rohan Reddy,Mixer Grinder,Home and Kitchen,North,6298.2,2,0.1,699.8,UPI,Cancelled
+ORD-1344,2025-10-24,C-223,Rohan Reddy,Face Wash,Beauty,North,284.05,1,0.05,119.6,UPI,Cancelled
+ORD-1344,2025-10-24,C-223,Rohan Reddy,Hair Oil,Beauty,North,747.0,3,0.0,313.74,UPI,Cancelled
+ORD-1345,2025-12-18,C-203,Nikhil Reddy,Notebook Pack,Books,South,716.4,4,0.1,159.2,Debit Card,Shipped
+ORD-1346,2025-03-18,C-214,Arjun Sharma,Exam Guide,Books,East,2276.2,4,0.05,407.32,Credit Card,Delivered
+ORD-1346,2025-03-18,C-214,Arjun Sharma,Cotton Kurta,Fashion,East,3596.0,4,0.0,1438.4,Credit Card,Delivered
+ORD-1347,2025-03-10,C-165,Kabir Singh,Wireless Mouse,Electronics,West,799.0,1,0.0,239.7,Net Banking,Delivered
+ORD-1347,2025-03-10,C-165,Kabir Singh,Hair Oil,Beauty,West,498.0,2,0.0,209.16,Net Banking,Delivered
+ORD-1348,2025-09-02,C-220,Aditya Deshmukh,Non-Stick Pan,Home and Kitchen,West,2997.0,3,0.0,779.22,UPI,Delivered
+ORD-1348,2025-09-02,C-220,Aditya Deshmukh,Silk Saree,Fashion,West,14247.15,3,0.05,4049.19,UPI,Delivered
+ORD-1349,2025-12-31,C-171,Rahul Patil,Non-Stick Pan,Home and Kitchen,North,1798.2,2,0.1,319.68,UPI,Cancelled
+ORD-1349,2025-12-31,C-171,Rahul Patil,Running Shoes,Fashion,,2849.05,1,0.05,899.7,UPI,Cancelled
+ORD-1350,2025-12-07,C-220,Aditya Deshmukh,Denim Jeans,Fashion,West,1799.0,1,0.0,683.62,Debit Card,Delivered
+ORD-1350,2025-12-07,C-220,Aditya Deshmukh,Bookshelf,Furniture,West,7198.4,2,0.2,-539.88,Debit Card,Delivered
+ORD-1351,2025-07-24,C-222,Diya Joshi,Laptop,Electronics,West,54999.0,1,0.0,5499.9,Net Banking,Delivered
+ORD-1352,2025-07-10,C-143,Nikhil Reddy,Laptop,Electronics,West,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1353,2025-10-26,C-212,Vikram Joshi,Notebook Pack,Books,North,756.2,4,0.05,199.0,Net Banking,Delivered
+ORD-1353,2025-10-26,C-212,Vikram Joshi,Silk Saree,Fashion,North,14997.0,3,0.0,4799.04,Net Banking,Delivered
+ORD-1354,2025-11-05,C-217,Isha Iyer,Wireless Mouse,Electronics,West,1278.4,2,0.2,159.8,UPI,Delivered
+ORD-1354,2025-11-05,C-217,Isha Iyer,Notebook Pack,Books,West,378.1,2,0.05,99.5,UPI,Delivered
+ORD-1355,2025-05-06,C-243,Meera Reddy,Office Chair,Furniture,Central,6999.0,1,0.0,839.88,UPI,Delivered
+ORD-1355,2025-05-06,C-243,Meera Reddy,Bluetooth Speaker,Electronics,Central,2499.0,1,0.0,624.75,UPI,Delivered
+ORD-1355,2025-05-06,C-243,Meera Reddy,Bluetooth Speaker,Electronics,Central,7497.0,3,0.0,1874.25,UPI,Delivered
+ORD-1356,2025-09-10,C-103,Rohan Reddy,Running Shoes,Fashion,West,2999.0,1,0.0,1049.65,Credit Card,Delivered
+ORD-1356,2025-09-10,C-103,Rohan Reddy,Study Table,Furniture,West,8999.0,1,0.0,899.9,Credit Card,Delivered
+ORD-1356,2025-09-10,C-103,Rohan Reddy,Denim Jeans,Fashion,West,1619.1,1,0.1,503.72,Credit Card,Delivered
+ORD-1357,2025-08-22,C-226,Ananya Gupta,Laptop,Electronics,East,54999.0,1,0.0,5499.9,Cash on Delivery,Delivered
+ORD-1357,2025-08-22,C-226,Ananya Gupta,Study Table,Furniture,East,8549.05,1,0.05,449.95,Cash on Delivery,Delivered
+ORD-1357,2025-08-22,C-226,Ananya Gupta,Bedsheet Set,Home and Kitchen,East,2078.4,2,0.2,259.8,Cash on Delivery,Delivered
+ORD-1358,2025-04-06,C-110,Pooja Deshmukh,Bluetooth Speaker,Electronics,South,2499.0,1,0.0,624.75,Net Banking,Delivered
+ORD-1358,2025-04-06,C-110,Pooja Deshmukh,Headphones,Electronics,South,5697.15,3,0.05,1379.31,Net Banking,Delivered
+ORD-1359,2025-06-16,C-214,Arjun Sharma,Bluetooth Speaker,Electronics,East,9996.0,4,0.0,2499.0,UPI,Cancelled
+ORD-1359,2025-06-16,C-214,Arjun Sharma,Running Shoes,Fashion,East,11996.0,4,0.0,4198.6,UPI,Cancelled
+ORD-1359,2025-06-16,C-214,Arjun Sharma,Cotton Kurta,Fashion,East,2697.0,3,0.0,1078.8,UPI,Cancelled
+ORD-1360,2025-04-05,C-232,Isha Joshi,Laptop,Electronics,Central,52249.05,1,0.05,2749.95,Cash on Delivery,Cancelled
+ORD-1361,2025-04-04,C-151,Ananya Patil,Silk Saree,Fashion,North,14997.0,3,0.0,4799.04,UPI,Delivered
+ORD-1362,2025-05-29,C-239,Sneha Nair,Mixer Grinder,Home and Kitchen,West,6998.0,2,0.0,1399.6,Cash on Delivery,Delivered
+ORD-1362,2025-05-29,C-239,Sneha Nair,Face Wash,Beauty,West,284.05,1,0.05,119.6,Cash on Delivery,Delivered
+ORD-1362,2025-05-29,C-239,Sneha Nair,Cotton Kurta,Fashion,West,899.0,1,0.0,359.6,Cash on Delivery,Delivered
+ORD-1363,2025-05-30,C-156,Rahul Gupta,Bluetooth Speaker,Electronics,West,7497.0,3,0.0,1874.25,Credit Card,Delivered
+ORD-1363,2025-05-30,C-156,Rahul Gupta,Pressure Cooker,Home and Kitchen,West,8356.2,4,0.05,1495.32,Credit Card,Delivered
+ORD-1363,2025-05-30,C-156,Rahul Gupta,Denim Jeans,Fashion,West,1799.0,1,0.0,683.62,Credit Card,Delivered
+ORD-1364,2025-07-04,C-212,Vikram Joshi,Bedsheet Set,Home and Kitchen,North,1299.0,1,0.0,389.7,UPI,Delivered
+ORD-1364,2025-07-04,C-212,Vikram Joshi,Cotton Kurta,Fashion,North,2562.15,3,0.05,943.95,UPI,Delivered
+ORD-1364,2025-07-04,C-212,Vikram Joshi,Perfume,Beauty,North,5096.6,4,0.15,1499.0,UPI,Delivered
+ORD-1365,2025-12-29,C-187,Isha Iyer,Hair Oil,Beauty,West,796.8,4,0.2,219.12,Cash on Delivery,Delivered
+ORD-1365,2025-12-29,C-187,Isha Iyer,Cotton Kurta,Fashion,West,2427.3,3,0.1,809.1,Cash on Delivery,Delivered
+ORD-1365,2025-12-29,C-187,Isha Iyer,Novel,Books,West,678.3,2,0.15,79.8,Cash on Delivery,Delivered
+ORD-1366,2025-11-04,C-229,Arjun Nair,Hair Oil,Beauty,North,796.8,4,0.2,219.12,UPI,Delivered
+ORD-1366,2025-11-04,C-229,Arjun Nair,Bedsheet Set,Home and Kitchen,North,3897.0,3,0.0,1169.1,UPI,Delivered
+ORD-1366,2025-11-04,C-229,Arjun Nair,Office Chair,Furniture,North,5949.15,1,0.15,-209.97,UPI,Delivered
+ORD-1367,2025-11-03,C-139,Arjun Nair,Novel,Books,South,1596.0,4,0.0,399.0,Credit Card,Delivered
+ORD-1367,2025-11-03,C-139,Arjun Nair,Hair Oil,Beauty,South,199.2,1,0.2,54.78,Credit Card,Delivered
+ORD-1368,2025-05-15,C-138,Meera Kulkarni,Denim Jeans,Fashion,South,1709.05,1,0.05,593.67,UPI,Delivered
+ORD-1368,2025-05-15,C-138,Meera Kulkarni,Silk Saree,Fashion,South,9998.0,2,0.0,3199.36,UPI,Delivered
+ORD-1368,2025-05-15,C-138,Meera Kulkarni,Office Chair,Furniture,South,6999.0,1,0.0,839.88,UPI,Delivered
+ORD-1369,2025-12-28,C-172,Isha Joshi,Smartphone,Electronics,South,17099.1,1,0.1,379.98,UPI,Delivered
+ORD-1370,2025-05-26,C-219,Tanvi Nair,Bookshelf,Furniture,South,7648.3,2,0.15,-89.98,Debit Card,Delivered
+ORD-1370,2025-05-26,C-219,Tanvi Nair,Perfume,Beauty,South,2548.3,2,0.15,749.5,Debit Card,Delivered
+ORD-1371,2025-02-03,C-174,Tanvi Sharma,Novel,Books,South,798.0,2,0.0,199.5,Debit Card,Returned
+ORD-1371,2025-02-03,C-174,Tanvi Sharma,Non-Stick Pan,Home and Kitchen,South,2097.9,3,0.3,-119.88,Debit Card,Returned
+ORD-1372,2025-02-27,C-240,Kabir Deshmukh,Cotton Kurta,Fashion,North,899.0,1,0.0,359.6,UPI,Delivered
+ORD-1373,2025-08-22,C-104,Sneha Sharma,Silk Saree,Fashion,West,4999.0,1,0.0,1599.68,Debit Card,Delivered
+ORD-1373,2025-08-22,C-104,Sneha Sharma,Bluetooth Speaker,Electronics,West,2499.0,1,0.0,624.75,Debit Card,Delivered
+ORD-1374,2025-01-09,C-147,Diya Iyer,Study Table,Furniture,South,7649.15,1,0.15,-449.95,UPI,Delivered
+ORD-1374,2025-01-09,C-147,Diya Iyer,Non-Stick Pan,Home and Kitchen,South,899.1,1,0.1,159.84,UPI,Delivered
+ORD-1374,2025-01-09,C-147,Diya Iyer,Laptop,Electronics,South,52249.05,1,0.05,2749.95,UPI,Delivered
+ORD-1375,2025-07-03,C-165,Kabir Singh,Perfume,Beauty,West,2698.2,2,0.1,899.4,UPI,Delivered
+ORD-1375,2025-07-03,C-165,Kabir Singh,Laptop,Electronics,West,46749.15,1,0.15,-2749.95,UPI,Delivered
+ORD-1375,2025-07-03,C-165,Kabir Singh,Mixer Grinder,Home and Kitchen,West,6998.0,2,0.0,1399.6,UPI,Delivered
+ORD-1376,2025-12-10,C-196,Ananya Gupta,Denim Jeans,Fashion,West,3598.0,2,0.0,1367.24,Credit Card,Delivered
+ORD-1376,2025-12-10,C-196,Ananya Gupta,Denim Jeans,Fashion,West,5397.0,3,0.0,2050.86,Credit Card,Delivered
+ORD-1377,2025-11-02,C-166,Ananya Gupta,Pressure Cooker,Home and Kitchen,East,4617.9,3,0.3,-527.76,Debit Card,Delivered
+ORD-1378,2025-08-03,C-157,Isha Iyer,Denim Jeans,Fashion,South,3598.0,2,0.0,1367.24,Debit Card,Delivered
+ORD-1378,2025-08-03,C-157,Isha Iyer,Silk Saree,Fashion,South,8998.2,2,0.1,2199.56,Debit Card,Delivered
+ORD-1378,2025-08-03,C-157,Isha Iyer,Bluetooth Speaker,Electronics,South,9496.2,4,0.05,1999.2,Debit Card,Delivered
+ORD-1379,2025-10-10,C-166,Ananya Gupta,Pressure Cooker,Home and Kitchen,East,3078.6,2,0.3,-351.84,Credit Card,Delivered
+ORD-1380,2025-05-21,C-142,Isha Joshi,Cotton Kurta,Fashion,West,1798.0,2,0.0,719.2,UPI,Delivered
+ORD-1380,2025-05-21,C-142,Isha Joshi,Headphones,Electronics,West,1399.3,1,0.3,-39.98,UPI,Delivered
+ORD-1381,2025-06-26,C-132,Diya Joshi,Running Shoes,Fashion,Central,7197.6,3,0.2,1349.55,Cash on Delivery,Delivered
+ORD-1382,2025-10-11,C-232,Isha Joshi,Office Chair,Furniture,Central,5599.2,1,0.2,-559.92,Cash on Delivery,Delivered
+ORD-1382,2025-10-11,C-232,Isha Joshi,Headphones,Electronics,Central,5397.3,3,0.1,1079.46,Cash on Delivery,Delivered
+ORD-1383,2025-08-06,C-122,Vikram Joshi,Denim Jeans,Fashion,South,1799.0,1,0.0,683.62,Credit Card,Returned
+ORD-1383,2025-08-06,C-122,Vikram Joshi,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,Credit Card,Returned
+ORD-1383,2025-08-06,C-122,Vikram Joshi,Perfume,Beauty,South,4047.3,3,0.1,1349.1,Credit Card,Returned
+ORD-1384,2025-06-10,C-176,Aarav Gupta,Bedsheet Set,Home and Kitchen,South,4676.4,4,0.1,1039.2,Net Banking,Cancelled
+ORD-1384,2025-06-10,C-176,Aarav Gupta,Silk Saree,Fashion,South,18996.2,4,0.05,5398.92,Net Banking,Cancelled
+ORD-1384,2025-06-10,C-176,Aarav Gupta,Cotton Kurta,Fashion,South,1618.2,2,0.1,539.4,Net Banking,Cancelled
+ORD-1385,2025-08-16,C-159,Tanvi Nair,Novel,Books,North,638.4,2,0.2,39.9,Credit Card,Delivered
+ORD-1385,2025-08-16,C-159,Tanvi Nair,Bluetooth Speaker,Electronics,North,6747.3,3,0.1,1124.55,Credit Card,Delivered
+ORD-1386,2025-11-11,C-115,Aditya Singh,Pressure Cooker,Home and Kitchen,South,6597.0,3,0.0,1451.34,Cash on Delivery,Delivered
+ORD-1387,2025-07-30,C-111,Rahul Patil,Silk Saree,Fashion,South,4999.0,1,0.0,1599.68,UPI,Delivered
+ORD-1388,2025-03-24,C-223,Rohan Reddy,Novel,Books,North,399.0,1,0.0,99.75,Credit Card,Delivered
+ORD-1389,2025-11-23,C-229,Arjun Nair,Bookshelf,Furniture,North,13497.0,3,0.0,1889.58,Credit Card,Returned
+ORD-1390,2025-09-02,C-131,Aarav Patil,Running Shoes,Fashion,West,5998.0,2,0.0,2099.3,Cash on Delivery,Delivered
+ORD-1390,2025-09-02,C-131,Aarav Patil,Non-Stick Pan,Home and Kitchen,West,1998.0,2,0.0,519.48,Cash on Delivery,Delivered
+ORD-1390,2025-09-02,C-131,Aarav Patil,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,Cash on Delivery,Delivered
+ORD-1391,2025-07-04,C-175,Aditya Singh,Pressure Cooker,Home and Kitchen,North,6597.0,3,0.0,1451.34,UPI,Returned
+ORD-1391,2025-07-04,C-175,Aditya Singh,Wireless Mouse,Electronics,North,3196.0,4,0.0,958.8,UPI,Returned
+ORD-1392,2025-07-28,C-109,Arjun Nair,Mixer Grinder,Home and Kitchen,North,3324.05,1,0.05,524.85,Debit Card,Delivered
+ORD-1392,2025-07-28,C-109,Arjun Nair,Bluetooth Speaker,Electronics,North,4748.1,2,0.05,999.6,Debit Card,Delivered
+ORD-1393,2025-12-28,C-134,Sneha Sharma,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,Cash on Delivery,Shipped
+ORD-1393,2025-12-28,C-134,Sneha Sharma,Bluetooth Speaker,Electronics,South,2499.0,1,0.0,624.75,Cash on Delivery,Shipped
+ORD-1394,2025-07-13,C-208,Rohan Kulkarni,Silk Saree,Fashion,South,19996.0,4,0.0,6398.72,UPI,Delivered
+ORD-1394,2025-07-13,C-208,Rohan Kulkarni,Bedsheet Set,Home and Kitchen,South,1234.05,1,0.05,324.75,UPI,Delivered
+ORD-1395,2025-03-10,C-162,Diya Joshi,Wireless Mouse,Electronics,South,3196.0,4,0.0,958.8,Credit Card,Delivered
+ORD-1396,2025-08-23,C-138,Meera Kulkarni,Bluetooth Speaker,Electronics,South,7497.0,3,0.0,1874.25,UPI,Delivered
+ORD-1396,2025-08-23,C-138,Meera Kulkarni,Smartphone,Electronics,South,15199.2,1,0.2,-1519.92,UPI,Delivered
+ORD-1397,2025-11-03,C-148,Rohan Kulkarni,Denim Jeans,Fashion,South,4857.3,3,0.1,1511.16,Cash on Delivery,Delivered
+ORD-1397,2025-11-03,C-148,Rohan Kulkarni,Silk Saree,Fashion,South,17996.4,4,0.1,4399.12,Cash on Delivery,Delivered
+ORD-1397,2025-11-03,C-148,Rohan Kulkarni,Laptop,Electronics,South,52249.05,1,0.05,2749.95,Cash on Delivery,Delivered
+ORD-1398,2025-05-16,C-224,Sneha Sharma,Denim Jeans,Fashion,South,7196.0,4,0.0,2734.48,UPI,Delivered
+ORD-1398,2025-05-16,C-224,Sneha Sharma,Bookshelf,Furniture,South,8998.0,2,0.0,1259.72,UPI,Delivered
+ORD-1398,2025-05-16,C-224,Sneha Sharma,Bluetooth Speaker,Electronics,South,4748.1,2,0.05,999.6,UPI,Delivered
+ORD-1399,2025-10-13,C-167,Vikram Iyer,Denim Jeans,Fashion,East,5756.8,4,0.2,1295.28,Debit Card,Delivered
+ORD-1399,2025-10-13,C-167,Vikram Iyer,Running Shoes,Fashion,East,11396.2,4,0.05,3598.8,Debit Card,Delivered
+ORD-1399,2025-10-13,C-167,Vikram Iyer,Hair Oil,Beauty,East,846.6,4,0.15,268.92,Debit Card,Delivered
+ORD-1400,2025-03-14,C-168,Meera Kulkarni,Denim Jeans,Fashion,South,4317.6,3,0.2,971.46,UPI,Delivered
+ORD-1400,2025-03-14,C-168,Meera Kulkarni,Laptop,electronics,South,49499.1,1,0.1,0.0,UPI,Delivered
+ORD-1401,2025-06-29,C-159,Tanvi Nair,Mixer Grinder,Home and Kitchen,North,6998.0,2,0.0,1399.6,UPI,Delivered
+ORD-1401,2025-06-29,C-159,Tanvi Nair,Denim Jeans,Fashion,North,1799.0,1,0.0,683.62,UPI,Delivered
+ORD-1401,2025-06-29,C-159,Tanvi Nair,Hair Oil,Beauty,North,224.1,1,0.1,79.68,UPI,Delivered
+ORD-1402,2025-12-06,C-147,Diya Iyer,Wireless Mouse,Electronics,South,1358.3,2,0.15,239.7,Credit Card,Delivered
+ORD-1403,2025-11-13,C-116,Aarav Gupta,Mixer Grinder,Home and Kitchen,South,3149.1,1,0.1,349.9,UPI,Delivered
+ORD-1404,2025-11-30,C-194,Sneha Sharma,Denim Jeans,Fashion,South,3598.0,2,0.0,1367.24,UPI,Delivered
+ORD-1404,2025-11-30,C-194,Sneha Sharma,Perfume,Beauty,South,1199.2,1,0.2,299.8,UPI,Delivered
+ORD-1405,2025-08-07,C-210,Kabir Deshmukh,Silk Saree,Fashion,Central,9998.0,2,0.0,3199.36,UPI,Delivered
+ORD-1405,2025-08-07,C-210,Kabir Deshmukh,Non-Stick Pan,Home and Kitchen,Central,1998.0,2,0.0,519.48,UPI,Delivered
+ORD-1405,2025-08-07,C-210,Kabir Deshmukh,Silk Saree,Fashion,Central,12747.45,3,0.15,2549.49,UPI,Delivered
+ORD-1406,2025-11-26,C-243,Meera Reddy,Cotton Kurta,Fashion,Central,3056.6,4,0.15,899.0,UPI,Shipped
+ORD-1406,2025-11-26,C-243,Meera Reddy,Exam Guide,Books,Central,1617.3,3,0.1,215.64,UPI,Shipped
+ORD-1407,2025-07-03,C-210,Kabir Deshmukh,Cotton Kurta,Fashion,Central,764.15,1,0.15,224.75,Credit Card,Delivered
+ORD-1407,2025-07-03,C-210,Kabir Deshmukh,Perfume,Beauty,Central,4047.3,3,0.1,1349.1,Credit Card,Delivered
+ORD-1408,2025-01-15,C-159,Tanvi Nair,Bluetooth Speaker,Electronics,North,2374.05,1,0.05,499.8,UPI,Delivered
+ORD-1408,2025-01-15,C-159,Tanvi Nair,Denim Jeans,fashion,North,6476.4,4,0.1,2014.88,UPI,Delivered
+ORD-1409,2025-07-07,C-138,Meera Kulkarni,Novel,Books,South,379.05,1,0.05,79.8,Credit Card,Delivered
+ORD-1410,2025-04-02,C-111,Rahul Patil,Silk Saree,Fashion,South,4999.0,1,0.0,1599.68,Credit Card,Delivered
+ORD-1410,2025-04-02,C-111,Rahul Patil,Laptop,Electronics,South,52249.05,1,0.05,2749.95,Credit Card,Delivered
+ORD-1411,2025-08-13,C-196,Ananya Gupta,Office Chair,Furniture,West,5949.15,1,0.15,-209.97,Cash on Delivery,Delivered
+ORD-1411,2025-08-13,C-196,Ananya Gupta,Mixer Grinder,Home and Kitchen,West,4898.6,2,0.3,-699.8,Cash on Delivery,Delivered
+ORD-1412,2025-09-24,C-192,Diya Joshi,Pressure Cooker,Home and Kitchen,West,3518.4,2,0.2,87.96,Cash on Delivery,Delivered
+ORD-1412,2025-09-24,C-192,Diya Joshi,Hair Oil,Beauty,West,747.0,3,0.0,313.74,Cash on Delivery,Delivered
+ORD-1412,2025-09-24,C-192,Diya Joshi,Wireless Mouse,Electronics,West,3196.0,4,0.0,958.8,Cash on Delivery,Delivered
+ORD-1413,2025-10-14,C-174,Tanvi Sharma,Running Shoes,Fashion,South,9596.8,4,0.2,1799.4,Credit Card,Delivered
+ORD-1413,2025-10-14,C-174,Tanvi Sharma,Wireless Mouse,Electronics,South,3196.0,4,0.0,958.8,Credit Card,Delivered
+ORD-1413,2025-10-14,C-174,Tanvi Sharma,Face Wash,Beauty,South,1076.4,4,0.1,418.6,Credit Card,Delivered
+ORD-1414,2025-10-20,C-116,Aarav Gupta,Cotton Kurta,Fashion,South,2427.3,3,0.1,809.1,Debit Card,Delivered
+ORD-1414,2025-10-20,C-116,Aarav Gupta,Cotton Kurta,Fashion,South,899.0,1,0.0,359.6,Debit Card,Delivered
+ORD-1414,2025-10-20,C-116,Aarav Gupta,Mixer Grinder,Home and Kitchen,South,3149.1,1,0.1,349.9,Debit Card,Delivered
+ORD-1415,2025-01-31,C-128,Nikhil Kulkarni,Wireless Mouse,Electronics,North,2397.0,3,0.0,719.1,Cash on Delivery,Delivered
+ORD-1415,2025-01-31,C-128,Nikhil Kulkarni,Bluetooth Speaker,Electronics,North,6747.3,3,0.1,1124.55,Cash on Delivery,Delivered
+ORD-1416,2025-03-20,C-231,Rahul Patil,Headphones,Electronics,North,3398.3,2,0.15,519.74,Credit Card,Delivered
+ORD-1416,2025-03-20,C-231,Rahul Patil,Laptop,Electronics,North,54999.0,1,0.0,5499.9,Credit Card,Delivered
+ORD-1416,2025-03-20,C-231,Rahul Patil,Silk Saree,Fashion,North,17996.4,4,0.1,4399.12,Credit Card,Delivered
+ORD-1417,2025-09-25,C-196,Ananya Gupta,Denim Jeans,Fashion,West,5397.0,3,0.0,2050.86,Net Banking,Delivered
+ORD-1417,2025-09-25,C-196,Ananya Gupta,Novel,Books,West,399.0,1,0.0,99.75,Net Banking,Delivered
+ORD-1417,2025-09-25,C-196,Ananya Gupta,Face Wash,Beauty,West,598.0,2,0.0,269.1,Net Banking,Delivered
+ORD-1418,2025-03-25,C-169,Arjun Nair,Smartphone,Electronics,North,13299.3,1,0.3,-3419.82,Cash on Delivery,Delivered
+ORD-1418,2025-03-25,C-169,Arjun Nair,Smartphone,Electronics,North,13299.3,1,0.3,-3419.82,Cash on Delivery,Delivered
+ORD-1419,2025-11-26,C-166,Ananya Gupta,Running Shoes,Fashion,East,5098.3,2,0.15,1199.6,Net Banking,Delivered
+ORD-1420,2025-11-02,C-105,Kabir Singh,Perfume,Beauty,,5996.0,4,0.0,2398.4,Cash on Delivery,Delivered
+ORD-1420,2025-11-02,C-105,Kabir Singh,Smartphone,Electronics,North,15199.2,1,0.2,-1519.92,Cash on Delivery,Delivered
+ORD-1420,2025-11-02,C-105,Kabir Singh,Running Shoes,Fashion,North,8997.0,3,0.0,3148.95,Cash on Delivery,Delivered
+ORD-1421,2025-06-02,C-206,Aarav Gupta,Headphones,Electronics,West,7996.0,4,0.0,2238.88,Credit Card,Delivered
+ORD-1422,2025-12-30,C-237,Diya Iyer,Wireless Mouse,Electronics,Central,2716.6,4,0.15,479.4,Credit Card,Delivered
+ORD-1423,2025-06-22,C-189,Tanvi Nair,Bedsheet Set,Home and Kitchen,North,4416.6,4,0.15,779.4,Credit Card,Delivered
+ORD-1423,2025-06-22,C-189,Tanvi Nair,Study Table,Furniture,North,8549.05,1,0.05,449.95,Credit Card,Delivered
+ORD-1423,2025-06-22,C-189,Tanvi Nair,Bluetooth Speaker,Electronics,North,2249.1,1,0.1,374.85,Credit Card,Delivered
+ORD-1424,2025-05-28,C-216,Rahul Gupta,Face Wash,Beauty,West,508.3,2,0.15,179.4,Debit Card,Delivered
+ORD-1424,2025-05-28,C-216,Rahul Gupta,Smartphone,Electronics,West,15199.2,1,0.2,-1519.92,Debit Card,Delivered
+ORD-1424,2025-05-28,C-216,Rahul Gupta,Hair Oil,Beauty,West,236.55,1,0.05,92.13,Debit Card,Delivered
+ORD-1425,2025-11-10,C-229,Arjun Nair,Wireless Mouse,Electronics,North,3196.0,4,0.0,958.8,Credit Card,Delivered
+ORD-1425,2025-11-10,C-229,Arjun Nair,Hair Oil,Beauty,North,398.4,2,0.2,109.56,Credit Card,Delivered
+ORD-1425,2025-11-10,C-229,Arjun Nair,Headphones,Electronics,North,5997.0,3,0.0,1679.16,Credit Card,Delivered
+ORD-1426,2025-07-21,C-241,Ananya Patil,Wireless Mouse,Electronics,East,2716.6,4,0.15,479.4,Cash on Delivery,Delivered
+ORD-1427,2025-02-27,C-177,Diya Iyer,Face Wash,Beauty,South,508.3,2,0.15,179.4,UPI,Delivered
+ORD-1428,2025-11-23,C-243,Meera Reddy,Wireless Mouse,Electronics,Central,2397.0,3,0.0,719.1,Credit Card,Delivered
+ORD-1428,2025-11-23,C-243,Meera Reddy,Exam Guide,Books,Central,419.3,1,0.3,-47.92,Credit Card,Delivered
+ORD-1429,2025-05-17,C-204,Tanvi Sharma,Pressure Cooker,Home and Kitchen,Central,6157.2,4,0.3,-703.68,Credit Card,Delivered
+ORD-1429,2025-05-17,C-204,Tanvi Sharma,Hair Oil,Beauty,Central,709.65,3,0.05,276.39,Credit Card,Delivered
+ORD-1429,2025-05-17,C-204,Tanvi Sharma,Pressure Cooker,Home and Kitchen,Central,4178.1,2,0.05,747.66,Credit Card,Delivered
+ORD-1430,2025-05-05,C-122,Vikram Joshi,Pressure Cooker,Home and Kitchen,South,1869.15,1,0.15,153.93,UPI,Delivered
+ORD-1431,2025-03-28,C-126,Rahul Gupta,Denim Jeans,fashion,North,3418.1,2,0.05,1187.34,Cash on Delivery,Delivered
+ORD-1431,2025-03-28,C-126,Rahul Gupta,Novel,Books,North,1197.0,3,0.0,299.25,Cash on Delivery,Delivered
+ORD-1431,2025-03-28,C-126,Rahul Gupta,Headphones,Electronics,North,7196.4,4,0.1,1439.28,Cash on Delivery,Delivered
+ORD-1432,2025-03-31,C-209,Sneha Nair,Denim Jeans,Fashion,North,5397.0,3,0.0,2050.86,Net Banking,Delivered
+ORD-1433,2025-10-23,C-166,Ananya Gupta,Perfume,Beauty,East,4497.0,3,0.0,1798.8,UPI,Delivered
+ORD-1433,2025-10-23,C-166,Ananya Gupta,Cotton Kurta,Fashion,East,2876.8,4,0.2,719.2,UPI,Delivered
+ORD-1433,2025-10-23,C-166,Ananya Gupta,Denim Jeans,Fashion,East,3598.0,2,0.0,1367.24,UPI,Delivered
+ORD-1434,2025-06-09,C-232,Isha Joshi,Wireless Mouse,Electronics,Central,2876.4,4,0.1,639.2,UPI,Delivered
+ORD-1435,2025-01-07,C-217,Isha Iyer,Bluetooth Speaker,Electronics,West,7497.0,3,0.0,1874.25,UPI,Delivered
+ORD-1436,2025-09-02,C-193,Rohan Reddy,Wireless Mouse,Electronics,South,1598.0,2,0.0,479.4,UPI,Delivered
+ORD-1436,2025-09-02,C-193,Rohan Reddy,Novel,books,South,1516.2,4,0.05,319.2,UPI,Delivered
+ORD-1437,2025-08-27,C-225,Kabir Singh,Cotton Kurta,Fashion,North,1798.0,2,0.0,719.2,Credit Card,Delivered
+ORD-1437,2025-08-27,C-225,Kabir Singh,Running Shoes,Fashion,North,2399.2,1,0.2,449.85,Credit Card,Delivered
+ORD-1438,2025-02-18,C-232,Isha Joshi,Mixer Grinder,Home and Kitchen,Central,8397.6,3,0.2,0.0,Credit Card,Delivered
+ORD-1438,2025-02-18,C-232,Isha Joshi,Office Chair,Furniture,Central,6299.1,1,0.1,139.98,Credit Card,Delivered
+ORD-1439,2025-09-26,C-150,Kabir Deshmukh,Mixer Grinder,Home and Kitchen,North,2799.2,1,0.2,-0.0,UPI,Delivered
+ORD-1439,2025-09-26,C-150,Kabir Deshmukh,Denim Jeans,Fashion,North,3598.0,2,0.0,1367.24,UPI,Delivered
+ORD-1440,2025-12-21,C-200,Pooja Deshmukh,Non-Stick Pan,Home and Kitchen,Central,3996.0,4,0.0,1038.96,UPI,Delivered
+ORD-1441,2025-11-30,C-239,Sneha Nair,Cotton Kurta,Fashion,West,2427.3,3,0.1,809.1,Debit Card,Delivered
+ORD-1442,2025-04-15,C-197,Vikram Iyer,Non-Stick Pan,Home and Kitchen,South,3996.0,4,0.0,1038.96,Cash on Delivery,Delivered
+ORD-1442,2025-04-15,C-197,Vikram Iyer,Exam Guide,Books,South,1018.3,2,0.15,83.86,Cash on Delivery,Delivered
+ORD-1442,2025-04-15,C-197,Vikram Iyer,Laptop,Electronics,South,49499.1,1,0.1,0.0,Cash on Delivery,Delivered
+ORD-1443,2025-08-09,C-144,Tanvi Sharma,Wireless Mouse,Electronics,South,759.05,1,0.05,199.75,Cash on Delivery,Shipped
+ORD-1443,2025-08-09,C-144,Tanvi Sharma,Running Shoes,Fashion,South,2549.15,1,0.15,599.8,Cash on Delivery,Shipped
+ORD-1443,2025-08-09,C-144,Tanvi Sharma,Headphones,Electronics,South,5397.3,3,0.1,1079.46,Cash on Delivery,Shipped
+ORD-1444,2025-07-15,C-169,Arjun Nair,Smartphone,Electronics,North,16149.15,1,0.15,-569.97,UPI,Delivered
+ORD-1444,2025-07-15,C-169,Arjun Nair,Silk Saree,Fashion,North,13497.3,3,0.1,3299.34,UPI,Delivered
+ORD-1444,2025-07-15,C-169,Arjun Nair,Notebook Pack,Books,North,199.0,1,0.0,59.7,UPI,Delivered
+ORD-1445,2025-05-11,C-197,Vikram Iyer,Laptop,Electronics,South,52249.05,1,0.05,2749.95,UPI,Delivered
+ORD-1445,2025-05-11,C-197,Vikram Iyer,Face Wash,Beauty,South,1016.6,4,0.15,358.8,UPI,Delivered
+ORD-1446,2025-08-21,C-228,Meera Kulkarni,Pressure Cooker,Home and Kitchen,North,6597.0,3,0.0,1451.34,Debit Card,Delivered
+ORD-1446,2025-08-21,C-228,Meera Kulkarni,Non-Stick Pan,Home and Kitchen,North,3596.4,4,0.1,639.36,Debit Card,Delivered
+ORD-1446,2025-08-21,C-228,Meera Kulkarni,Smartphone,Electronics,North,17099.1,1,0.1,379.98,Debit Card,Delivered
+ORD-1447,2025-11-20,C-206,Aarav Gupta,Smartphone,Electronics,West,18049.05,1,0.05,1329.93,UPI,Delivered
+ORD-1448,2025-06-02,C-249,Tanvi Nair,Face Wash,Beauty,South,598.0,2,0.0,269.1,UPI,Shipped
+ORD-1449,2025-10-04,C-143,Nikhil Reddy,Face Wash,Beauty,West,1016.6,4,0.15,358.8,UPI,Delivered
+ORD-1449,2025-10-04,C-143,Nikhil Reddy,Laptop,Electronics,West,46749.15,1,0.15,-2749.95,UPI,Delivered
+ORD-1450,2025-12-28,C-250,Aditya Deshmukh,Smartphone,Electronics,North,16149.15,1,0.15,-569.97,UPI,Delivered
+ORD-1451,2025-01-16,C-200,Pooja Deshmukh,Novel,Books,Central,1516.2,4,0.05,319.2,Credit Card,Delivered
+ORD-1451,2025-01-16,C-200,Pooja Deshmukh,Novel,Books,Central,1276.8,4,0.2,79.8,Credit Card,Delivered
+ORD-1452,2025-02-04,C-129,Tanvi Nair,Perfume,Beauty,North,4197.2,4,0.3,599.6,Credit Card,Delivered
+ORD-1452,2025-02-04,C-129,Tanvi Nair,Non-Stick Pan,Home and Kitchen,North,2697.3,3,0.1,479.52,Credit Card,Delivered
+ORD-1452,2025-02-04,C-129,Tanvi Nair,Notebook Pack,Books,North,159.2,1,0.2,19.9,Credit Card,Delivered
+ORD-1453,2025-04-14,C-197,Vikram Iyer,Bluetooth Speaker,Electronics,South,2374.05,1,0.05,499.8,Credit Card,Delivered
+ORD-1454,2025-03-22,C-247,Isha Iyer,Study Table,Furniture,South,6299.3,1,0.3,-1799.8,UPI,Delivered
+ORD-1454,2025-03-22,C-247,Isha Iyer,Mixer Grinder,Home and Kitchen,South,10497.0,3,0.0,2099.4,UPI,Delivered
+ORD-1455,2025-11-18,C-235,Aditya Singh,Exam Guide,Books,East,1078.2,2,0.1,143.76,UPI,Shipped
+ORD-1456,2025-07-18,C-222,Diya Joshi,Bedsheet Set,Home and Kitchen,West,2338.2,2,0.1,519.6,UPI,Delivered
+ORD-1457,2025-04-06,C-198,Meera Kulkarni,Laptop,Electronics,North,43999.2,1,0.2,-5499.9,Debit Card,Cancelled
+ORD-1457,2025-04-06,C-198,Meera Kulkarni,Denim Jeans,Fashion,North,3598.0,2,0.0,1367.24,Debit Card,Cancelled
+ORD-1457,2025-04-06,C-198,Meera Kulkarni,Wireless Mouse,Electronics,North,799.0,1,0.0,239.7,Debit Card,Cancelled
+ORD-1458,2025-04-30,C-168,Meera Kulkarni,Mixer Grinder,Home and Kitchen,South,3499.0,1,0.0,699.8,Debit Card,Delivered
+ORD-1458,2025-04-30,C-168,Meera Kulkarni,Wireless Mouse,Electronics,South,759.05,1,0.05,199.75,Debit Card,Delivered
+ORD-1458,2025-04-30,C-168,Meera Kulkarni,Wireless Mouse,Electronics,South,1118.6,2,0.3,0.0,Debit Card,Delivered
+ORD-1459,2025-12-05,C-141,Rahul Patil,Exam Guide,Books,South,1797.0,3,0.0,395.34,UPI,Delivered
+ORD-1459,2025-12-05,C-141,Rahul Patil,Headphones,Electronics,South,4797.6,3,0.2,479.76,UPI,Delivered
+ORD-1459,2025-12-05,C-141,Rahul Patil,Exam Guide,Books,South,539.1,1,0.1,71.88,UPI,Delivered
+ORD-1460,2025-03-11,C-117,Diya Iyer,Smartphone,Electronics,East,17099.1,1,0.1,379.98,Debit Card,Returned
+ORD-1460,2025-03-11,C-117,Diya Iyer,Denim Jeans,Fashion,East,7196.0,4,0.0,2734.48,Debit Card,Returned
+ORD-1461,2025-11-23,C-204,Tanvi Sharma,Headphones,Electronics,Central,3598.2,2,0.1,719.64,UPI,Delivered
+ORD-1462,2025-03-05,C-106,Ananya Gupta,Notebook Pack,Books,Central,796.0,4,0.0,238.8,UPI,Delivered
+ORD-1463,2025-10-24,C-151,Ananya Patil,Running Shoes,Fashion,North,4798.4,2,0.2,899.7,Cash on Delivery,Delivered
+ORD-1463,2025-10-24,C-151,Ananya Patil,Face Wash,Beauty,North,598.0,2,0.0,269.1,Cash on Delivery,Delivered
+ORD-1463,2025-10-24,C-151,Ananya Patil,Perfume,Beauty,North,5696.2,4,0.05,2098.6,Cash on Delivery,Delivered
+ORD-1464,2025-09-29,C-163,Rohan Reddy,Hair Oil,Beauty,East,946.2,4,0.05,368.52,Credit Card,Delivered
+ORD-1464,2025-09-29,C-163,Rohan Reddy,Silk Saree,Fashion,East,9998.0,2,0.0,3199.36,Credit Card,Delivered
+ORD-1465,2025-05-10,C-222,Diya Joshi,Running Shoes,Fashion,West,11996.0,4,0.0,4198.6,Credit Card,Delivered
+ORD-1466,2025-09-09,C-166,Ananya Gupta,Running Shoes,Fashion,East,8097.3,3,0.1,2249.25,Credit Card,Delivered
+ORD-1466,2025-09-09,C-166,Ananya Gupta,Smartphone,Electronics,East,17099.1,1,0.1,379.98,Credit Card,Delivered
+ORD-1466,2025-09-09,C-166,Ananya Gupta,Smartphone,Electronics,East,17099.1,1,0.1,379.98,Credit Card,Delivered
+ORD-1467,2025-01-31,C-216,Rahul Gupta,Non-Stick Pan,Home and Kitchen,West,1998.0,2,0.0,519.48,Net Banking,Delivered
+ORD-1467,2025-01-31,C-216,Rahul Gupta,Novel,Books,West,798.0,2,0.0,199.5,Net Banking,Delivered
+ORD-1468,2025-12-02,C-158,Nikhil Kulkarni,Bluetooth Speaker,Electronics,East,7497.0,3,0.0,1874.25,Debit Card,Delivered
+ORD-1468,2025-12-02,C-158,Nikhil Kulkarni,Smartphone,Electronics,East,18999.0,1,0.0,2279.88,Debit Card,Delivered
+ORD-1468,2025-12-02,C-158,Nikhil Kulkarni,Laptop,Electronics,East,54999.0,1,0.0,5499.9,Debit Card,Delivered
+ORD-1469,2025-07-09,C-188,Nikhil Kulkarni,Bluetooth Speaker,Electronics,South,7122.15,3,0.05,1499.4,Cash on Delivery,Delivered
+ORD-1469,2025-07-09,C-188,Nikhil Kulkarni,Silk Saree,Fashion,South,17996.4,4,0.1,4399.12,Cash on Delivery,Delivered
+ORD-1470,2025-06-27,C-195,Kabir Singh,Silk Saree,Fashion,South,11997.6,3,0.2,1799.64,UPI,Returned
+ORD-1470,2025-06-27,C-195,Kabir Singh,Cotton Kurta,Fashion,South,1798.0,2,0.0,719.2,UPI,Returned
+ORD-1470,2025-06-27,C-195,Kabir Singh,Pressure Cooker,Home and Kitchen,South,6597.0,3,0.0,1451.34,UPI,Returned
+ORD-1471,2025-10-11,C-107,Vikram Iyer,Silk Saree,Fashion,West,4999.0,1,0.0,1599.68,UPI,Delivered
+ORD-1471,2025-10-11,C-107,Vikram Iyer,Running Shoes,Fashion,West,2999.0,1,0.0,1049.65,UPI,Delivered
+ORD-1472,2025-09-25,C-183,Meera Reddy,Mixer Grinder,Home and Kitchen,,11196.8,4,0.2,-0.0,Cash on Delivery,Returned
+ORD-1473,2025-05-18,C-207,Diya Iyer,Silk Saree,Fashion,South,4999.0,1,0.0,1599.68,UPI,Delivered
+ORD-1473,2025-05-18,C-207,Diya Iyer,Study Table,Furniture,South,8999.0,1,0.0,899.9,UPI,Delivered
+ORD-1473,2025-05-18,C-207,Diya Iyer,Bluetooth Speaker,Electronics,South,3998.4,2,0.2,249.9,UPI,Delivered
+ORD-1474,2025-10-24,C-172,Isha Joshi,Cotton Kurta,Fashion,South,1528.3,2,0.15,449.5,Credit Card,Delivered
+ORD-1474,2025-10-24,C-172,Isha Joshi,Silk Saree,Fashion,South,14247.15,3,0.05,4049.19,Credit Card,Delivered
+ORD-1475,2025-08-28,C-190,Aditya Deshmukh,Study Table,Furniture,East,8549.05,1,0.05,449.95,Credit Card,Delivered
+ORD-1475,2025-08-28,C-190,Aditya Deshmukh,Bluetooth Speaker,Electronics,East,2249.1,1,0.1,374.85,Credit Card,Delivered
+ORD-1475,2025-08-28,C-190,Aditya Deshmukh,Non-Stick Pan,Home and Kitchen,East,2547.45,3,0.15,,Credit Card,Delivered
+ORD-1476,2025-05-01,C-171,Rahul Patil,Silk Saree,Fashion,North,4749.05,1,0.05,1349.73,Debit Card,Delivered
+ORD-1476,2025-05-01,C-171,Rahul Patil,Perfume,Beauty,North,5396.4,4,0.1,1798.8,Debit Card,Delivered
+ORD-1477,2025-05-11,C-107,Vikram Iyer,Notebook Pack,Books,West,199.0,1,0.0,59.7,Debit Card,Delivered
+ORD-1477,2025-05-11,C-107,Vikram Iyer,Headphones,Electronics,West,1599.2,1,0.2,159.92,Debit Card,Delivered
+ORD-1477,2025-05-11,C-107,Vikram Iyer,Denim Jeans,Fashion,West,3418.1,2,0.05,1187.34,Debit Card,Delivered
+ORD-1478,2025-06-19,C-101,Aarav Patil,Laptop,Electronics,West,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1479,2025-10-16,C-217,Isha Iyer,Office Chair,Furniture,West,6649.05,1,0.05,489.93,Net Banking,Delivered
+ORD-1479,2025-10-16,C-217,Isha Iyer,Bedsheet Set,Home and Kitchen,West,1299.0,1,0.0,389.7,Net Banking,Delivered
+ORD-1479,2025-10-16,C-217,Isha Iyer,Cotton Kurta,Fashion,West,3596.0,4,0.0,1438.4,Net Banking,Delivered
+ORD-1480,2025-10-28,C-229,Arjun Nair,Bluetooth Speaker,Electronics,North,4498.2,2,0.1,749.7,UPI,Delivered
+ORD-1480,2025-10-28,C-229,Arjun Nair,Denim Jeans,Fashion,North,1619.1,1,0.1,503.72,UPI,Delivered
+ORD-1481,2025-08-30,C-207,Diya Iyer,Mixer Grinder,Home and Kitchen,South,6648.1,2,0.05,1049.7,Credit Card,Delivered
+ORD-1481,2025-08-30,C-207,Diya Iyer,Headphones,Electronics,South,5397.3,3,0.1,1079.46,Credit Card,Delivered
+ORD-1482,2025-05-27,C-206,Aarav Gupta,Non-Stick Pan,Home and Kitchen,West,1398.6,2,0.3,-79.92,Cash on Delivery,Delivered
+ORD-1482,2025-05-27,C-206,Aarav Gupta,Headphones,Electronics,West,3798.1,2,0.05,919.54,Cash on Delivery,Delivered
+ORD-1482,2025-05-27,C-206,Aarav Gupta,Laptop,Electronics,West,52249.05,1,0.05,2749.95,Cash on Delivery,Delivered
+ORD-1483,2025-04-08,C-204,Tanvi Sharma,Silk Saree,Fashion,Central,14997.0,3,0.0,4799.04,Credit Card,Cancelled
+ORD-1483,2025-04-08,C-204,Tanvi Sharma,Novel,Books,Central,359.1,1,0.1,59.85,Credit Card,Cancelled
+ORD-1483,2025-04-08,C-204,Tanvi Sharma,Notebook Pack,books,Central,537.3,3,0.1,119.4,Credit Card,Cancelled
+ORD-1484,2025-04-06,C-119,Sneha Nair,Study Table,Furniture,West,8999.0,1,0.0,899.9,UPI,Delivered
+ORD-1485,2025-11-07,C-156,Rahul Gupta,Silk Saree,Fashion,West,9998.0,2,0.0,3199.36,Debit Card,Returned
+ORD-1485,2025-11-07,C-156,Rahul Gupta,Smartphone,Electronics,West,18049.05,1,0.05,1329.93,Debit Card,Returned
+ORD-1485,2025-11-07,C-156,Rahul Gupta,Silk Saree,Fashion,West,18996.2,4,0.05,5398.92,Debit Card,Returned
+ORD-1486,2025-10-13,C-133,Rohan Reddy,Hair Oil,Beauty,South,448.2,2,0.1,159.36,UPI,Delivered
+ORD-1486,2025-10-13,C-133,Rohan Reddy,Bluetooth Speaker,Electronics,South,8496.6,4,0.15,999.6,UPI,Delivered
+ORD-1486,2025-10-13,C-133,Rohan Reddy,Mixer Grinder,Home and Kitchen,South,8397.6,3,0.2,0.0,UPI,Delivered
+ORD-1487,2025-01-23,C-129,Tanvi Nair,Hair Oil,Beauty,North,211.65,1,0.15,67.23,Credit Card,Shipped
+ORD-1487,2025-01-23,C-129,Tanvi Nair,Bedsheet Set,Home and Kitchen,North,3897.0,3,0.0,1169.1,Credit Card,Shipped
+ORD-1487,2025-01-23,C-129,Tanvi Nair,Perfume,Beauty,North,3147.9,3,0.3,449.7,Credit Card,Shipped
+ORD-1488,2025-04-11,C-136,Ananya Gupta,Cotton Kurta,Fashion,North,2697.0,3,0.0,1078.8,UPI,Cancelled
+ORD-1488,2025-04-11,C-136,Ananya Gupta,Laptop,Electronics,North,52249.05,1,0.05,2749.95,UPI,Cancelled
+ORD-1489,2025-04-18,C-132,Diya Joshi,Denim Jeans,Fashion,Central,1619.1,1,0.1,503.72,UPI,Delivered
+ORD-1490,2025-09-14,C-222,Diya Joshi,Mixer Grinder,Home and Kitchen,West,6648.1,2,0.05,1049.7,UPI,Cancelled
+ORD-1491,2025-04-03,C-216,Rahul Gupta,Laptop,Electronics,West,54999.0,1,0.0,5499.9,Cash on Delivery,Returned
+ORD-1491,2025-04-03,C-216,Rahul Gupta,Running Shoes,Fashion,West,2699.1,1,0.1,749.75,Cash on Delivery,Returned
+ORD-1491,2025-04-03,C-216,Rahul Gupta,Bluetooth Speaker,Electronics,West,2499.0,1,0.0,624.75,Cash on Delivery,Returned
+ORD-1492,2025-01-03,C-238,Rohan Kulkarni,Mixer Grinder,Home and Kitchen,East,6998.0,2,0.0,1399.6,Cash on Delivery,Delivered
+ORD-1492,2025-01-03,C-238,Rohan Kulkarni,Cotton Kurta,Fashion,East,3236.4,4,0.1,1078.8,Cash on Delivery,Delivered
+ORD-1493,2025-04-07,C-153,Meera Reddy,Wireless Mouse,Electronics,West,2037.45,3,0.15,359.55,Debit Card,Delivered
+ORD-1493,2025-04-07,C-153,Meera Reddy,Mixer Grinder,Home and Kitchen,West,13296.2,4,0.05,2099.4,Debit Card,Delivered
+ORD-1494,2025-04-14,C-206,Aarav Gupta,Laptop,Electronics,West,54999.0,1,0.0,5499.9,Credit Card,Delivered
+ORD-1494,2025-04-14,C-206,Aarav Gupta,Silk Saree,Fashion,West,8998.2,2,0.1,2199.56,Credit Card,Delivered
+ORD-1494,2025-04-14,C-206,Aarav Gupta,Denim Jeans,Fashion,West,5756.8,4,0.2,1295.28,Credit Card,Delivered
+ORD-1495,2025-11-24,C-171,Rahul Patil,Running Shoes,Fashion,North,5398.2,2,0.1,1499.5,Debit Card,Delivered
+ORD-1495,2025-11-24,C-171,Rahul Patil,Wireless Mouse,Electronics,North,639.2,1,0.2,79.9,Debit Card,Delivered
+ORD-1496,2025-01-20,C-218,Nikhil Kulkarni,Notebook Pack,Books,West,159.2,1,0.2,19.9,Credit Card,Delivered
+ORD-1496,2025-01-20,C-218,Nikhil Kulkarni,Face Wash,Beauty,West,299.0,1,0.0,134.55,Credit Card,Delivered
+ORD-1497,2025-05-17,C-184,Arjun Sharma,Headphones,Electronics,North,7996.0,4,0.0,2238.88,UPI,Shipped
+ORD-1497,2025-05-17,C-184,Arjun Sharma,Bookshelf,Furniture,North,4274.05,1,0.05,404.91,UPI,Shipped
+ORD-1498,2025-08-21,C-216,Rahul Gupta,Bedsheet Set,Home and Kitchen,West,3507.3,3,0.1,779.4,Net Banking,Delivered
+ORD-1499,2025-01-24,C-184,Arjun Sharma,Bluetooth Speaker,Electronics,North,8996.4,4,0.1,1499.4,UPI,Delivered
+ORD-1500,2025-09-13,C-107,Vikram Iyer,Running Shoes,Fashion,West,5698.1,2,0.05,1799.4,UPI,Delivered
+ORD-1500,2025-09-13,C-107,Vikram Iyer,Denim Jeans,Fashion,West,7196.0,4,0.0,2734.48,UPI,Delivered
+ORD-1501,2025-07-26,C-172,Isha Joshi,Smartphone,Electronics,South,18049.05,1,0.05,1329.93,UPI,Delivered
+ORD-1502,2025-01-23,C-188,Nikhil Kulkarni,Silk Saree,Fashion,South,14997.0,3,0.0,4799.04,Cash on Delivery,Delivered
+ORD-1502,2025-01-23,C-188,Nikhil Kulkarni,Silk Saree,Fashion,South,4999.0,1,0.0,1599.68,Cash on Delivery,Delivered
+ORD-1503,2025-06-06,C-214,Arjun Sharma,Bedsheet Set,Home and Kitchen,East,3117.6,3,0.2,389.7,Cash on Delivery,Delivered
+ORD-1504,2025-08-23,C-225,Kabir Singh,Exam Guide,Books,North,599.0,1,0.0,131.78,UPI,Delivered
+ORD-1504,2025-08-23,C-225,Kabir Singh,Running Shoes,Fashion,North,7197.6,3,0.2,1349.55,UPI,Delivered
+ORD-1504,2025-08-23,C-225,Kabir Singh,Smartphone,Electronics,North,17099.1,1,0.1,379.98,UPI,Delivered
+ORD-1505,2025-10-22,C-151,Ananya Patil,Non-Stick Pan,Home and Kitchen,North,3996.0,4,0.0,1038.96,UPI,Returned
+ORD-1505,2025-10-22,C-151,Ananya Patil,Denim Jeans,Fashion,North,5397.0,3,0.0,2050.86,UPI,Returned
+ORD-1505,2025-10-22,C-151,Ananya Patil,Running Shoes,Fashion,North,8097.3,3,0.1,2249.25,UPI,Returned
+ORD-1506,2025-01-18,C-197,Vikram Iyer,Office Chair,Furniture,South,6999.0,1,0.0,839.88,UPI,Returned
+ORD-1506,2025-01-18,C-197,Vikram Iyer,Bluetooth Speaker,Electronics,South,3998.4,2,0.2,249.9,UPI,Returned
+ORD-1507,2025-07-31,C-172,Isha Joshi,Novel,Books,South,1077.3,3,0.1,179.55,UPI,Delivered
+ORD-1507,2025-07-31,C-172,Isha Joshi,Denim Jeans,Fashion,South,5397.0,3,0.0,2050.86,UPI,Delivered
+ORD-1507,2025-07-31,C-172,Isha Joshi,Notebook Pack,Books,South,189.05,1,0.05,49.75,,Delivered
+ORD-1508,2025-11-27,C-235,Aditya Singh,Cotton Kurta,Fashion,East,2697.0,3,0.0,1078.8,UPI,Delivered
+ORD-1509,2025-01-02,C-133,Rohan Reddy,Running Shoes,Fashion,South,9596.8,4,0.2,1799.4,UPI,Delivered
+ORD-1510,2025-02-26,C-249,Tanvi Nair,Denim Jeans,Fashion,South,3598.0,2,0.0,1367.24,UPI,Delivered
+ORD-1511,2025-05-24,C-212,Vikram Joshi,Headphones,Electronics,North,5997.0,3,0.0,1679.16,Debit Card,Delivered
+ORD-1511,2025-05-24,C-212,Vikram Joshi,Wireless Mouse,Electronics,North,2157.3,3,0.1,479.4,Debit Card,Delivered
+ORD-1511,2025-05-24,C-212,Vikram Joshi,Pressure Cooker,Home and Kitchen,North,4178.1,2,0.05,747.66,Debit Card,Delivered
+ORD-1512,2025-01-02,C-199,Arjun Nair,Headphones,Electronics,North,4797.6,3,0.2,479.76,Debit Card,Delivered
+ORD-1513,2025-08-26,C-180,Kabir Deshmukh,Pressure Cooker,Home and Kitchen,West,1539.3,1,0.3,-175.92,Credit Card,Delivered
+ORD-1513,2025-08-26,C-180,Kabir Deshmukh,Silk Saree,Fashion,West,8498.3,2,0.15,1699.66,Credit Card,Delivered
+ORD-1513,2025-08-26,C-180,Kabir Deshmukh,Mixer Grinder,Home and Kitchen,West,13996.0,4,0.0,2799.2,Credit Card,Delivered
+ORD-1514,2025-03-17,C-139,Arjun Nair,Wireless Mouse,Electronics,South,1598.0,2,0.0,479.4,Credit Card,Delivered
+ORD-1514,2025-03-17,C-139,Arjun Nair,Headphones,Electronics,South,7996.0,4,0.0,2238.88,Credit Card,Delivered
+ORD-1515,2025-12-19,C-168,Meera Kulkarni,Running Shoes,Fashion,South,8997.0,3,0.0,3148.95,Cash on Delivery,Delivered
+ORD-1515,2025-12-19,C-168,Meera Kulkarni,Wireless Mouse,Electronics,South,1438.2,2,0.1,319.6,Cash on Delivery,Delivered
+ORD-1516,2025-02-13,C-116,Aarav Gupta,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1516,2025-02-13,C-116,Aarav Gupta,Wireless Mouse,Electronics,South,679.15,1,0.15,119.85,UPI,Delivered
+ORD-1516,2025-02-13,C-116,Aarav Gupta,Novel,Books,South,758.1,2,0.05,159.6,UPI,Delivered
+ORD-1517,2025-10-11,C-190,Aditya Deshmukh,Denim Jeans,Fashion,East,5397.0,3,0.0,2050.86,UPI,Delivered
+ORD-1517,2025-10-11,C-190,Aditya Deshmukh,Cotton Kurta,Fashion,East,1798.0,2,0.0,719.2,UPI,Delivered
+ORD-1518,2025-07-16,C-230,Pooja Deshmukh,Laptop,Electronics,East,52249.05,1,0.05,2749.95,Credit Card,Delivered
+ORD-1518,2025-07-16,C-230,Pooja Deshmukh,Headphones,Electronics,East,3398.3,2,0.15,519.74,Credit Card,Delivered
+ORD-1519,2025-10-22,C-139,Arjun Nair,Running Shoes,Fashion,South,8097.3,3,0.1,2249.25,Cash on Delivery,Delivered
+ORD-1519,2025-10-22,C-139,Arjun Nair,Pressure Cooker,Home and Kitchen,South,3518.4,2,0.2,87.96,Cash on Delivery,Delivered
+ORD-1520,2025-06-07,C-124,Arjun Sharma,Notebook Pack,Books,West,139.3,1,0.3,0.0,UPI,Delivered
+ORD-1520,2025-06-07,C-124,Arjun Sharma,Exam Guide,Books,West,1437.6,3,0.2,35.94,UPI,Delivered
+ORD-1520,2025-06-07,C-124,Arjun Sharma,Silk Saree,Fashion,West,17996.4,4,0.1,4399.12,UPI,Delivered
+ORD-1521,2025-10-13,C-214,Arjun Sharma,Silk Saree,Fashion,East,18996.2,4,0.05,5398.92,UPI,Delivered
+ORD-1521,2025-10-13,C-214,Arjun Sharma,Headphones,Electronics,East,6796.6,4,0.15,1039.48,UPI,Delivered
+ORD-1521,2025-10-13,C-214,Arjun Sharma,Pressure Cooker,Home and Kitchen,East,7916.4,4,0.1,1055.52,UPI,Delivered
+ORD-1522,2025-05-24,C-147,Diya Iyer,Perfume,Beauty,South,4197.2,4,0.3,599.6,Credit Card,Cancelled
+ORD-1522,2025-05-24,C-147,Diya Iyer,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,Credit Card,Cancelled
+ORD-1523,2025-02-10,C-211,Ananya Patil,Cotton Kurta,Fashion,South,809.1,1,0.1,269.7,Credit Card,Delivered
+ORD-1523,2025-02-10,C-211,Ananya Patil,Study Table,Furniture,South,8999.0,1,0.0,899.9,Credit Card,Delivered
+ORD-1524,2025-05-04,C-145,Aditya Singh,Mixer Grinder,Home and Kitchen,West,9972.15,3,0.05,1574.55,Credit Card,Delivered
+ORD-1524,2025-05-04,C-145,Aditya Singh,Bluetooth Speaker,Electronics,West,2374.05,1,0.05,499.8,Credit Card,Delivered
+ORD-1524,2025-05-04,C-145,Aditya Singh,Silk Saree,Fashion,West,8998.2,2,0.1,2199.56,Credit Card,Delivered
+ORD-1525,2025-11-20,C-113,Nikhil Reddy,Pressure Cooker,Home and Kitchen,West,4178.1,2,0.05,747.66,UPI,Delivered
+ORD-1525,2025-11-20,C-113,Nikhil Reddy,Silk Saree,Fashion,West,12747.45,3,0.15,2549.49,UPI,Delivered
+ORD-1526,2025-04-19,C-215,Pooja Singh,Non-Stick Pan,Home and Kitchen,North,2397.6,3,0.2,179.82,UPI,Delivered
+ORD-1527,2025-05-02,C-200,Pooja Deshmukh,Non-Stick Pan,Home and Kitchen,Central,3996.0,4,0.0,1038.96,UPI,Delivered
+ORD-1527,2025-05-02,C-200,Pooja Deshmukh,Face Wash,Beauty,Central,1076.4,4,0.1,418.6,UPI,Delivered
+ORD-1528,2025-04-01,C-213,Meera Reddy,Bedsheet Set,Home and Kitchen,South,4156.8,4,0.2,519.6,Cash on Delivery,Delivered
+ORD-1528,2025-04-01,C-213,Meera Reddy,Non-Stick Pan,Home and Kitchen,South,1898.1,2,0.05,419.58,Cash on Delivery,Delivered
+ORD-1529,2025-11-08,C-163,Rohan Reddy,Novel,Books,East,558.6,2,0.3,-39.9,Debit Card,Delivered
+ORD-1529,2025-11-08,C-163,Rohan Reddy,Silk Saree,Fashion,East,7998.4,2,0.2,1199.76,Debit Card,Delivered
+ORD-1529,2025-11-08,C-163,Rohan Reddy,Silk Saree,Fashion,East,10497.9,3,0.3,299.94,Debit Card,Delivered
+ORD-1530,2025-01-13,C-122,Vikram Joshi,Laptop,Electronics,South,46749.15,1,0.15,-2749.95,Credit Card,Delivered
+ORD-1530,2025-01-13,C-122,Vikram Joshi,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,Credit Card,Delivered
+ORD-1531,2025-10-07,C-225,Kabir Singh,Face Wash,Beauty,North,897.0,3,0.0,403.65,Net Banking,Delivered
+ORD-1532,2025-07-14,C-113,Nikhil Reddy,Study Table,Furniture,West,8549.05,1,0.05,449.95,Cash on Delivery,Delivered
+ORD-1532,2025-07-14,C-113,Nikhil Reddy,Denim Jeans,Fashion,West,3598.0,2,0.0,1367.24,Cash on Delivery,Delivered
+ORD-1533,2025-05-21,C-157,Isha Iyer,Laptop,Electronics,South,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1533,2025-05-21,C-157,Isha Iyer,Mixer Grinder,Home and Kitchen,South,6648.1,2,0.05,1049.7,UPI,Delivered
+ORD-1533,2025-05-21,C-157,Isha Iyer,Laptop,Electronics,South,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1534,2025-11-08,C-235,Aditya Singh,Laptop,Electronics,East,52249.05,1,0.05,2749.95,Net Banking,Delivered
+ORD-1535,2025-01-14,C-210,Kabir Deshmukh,Running Shoes,Fashion,Central,10196.6,4,0.15,2399.2,Cash on Delivery,Delivered
+ORD-1536,2025-01-03,C-174,Tanvi Sharma,Perfume,Beauty,South,4047.3,3,0.1,1349.1,Cash on Delivery,Delivered
+ORD-1536,2025-01-03,C-174,Tanvi Sharma,Silk Saree,Fashion,South,4499.1,1,0.1,1099.78,Cash on Delivery,Delivered
+ORD-1536,2025-01-03,C-174,Tanvi Sharma,Running Shoes,Fashion,South,5998.0,2,0.0,2099.3,Cash on Delivery,Delivered
+ORD-1537,2025-11-11,C-210,Kabir Deshmukh,Wireless Mouse,Electronics,Central,1358.3,2,0.15,239.7,UPI,Returned
+ORD-1537,2025-11-11,C-210,Kabir Deshmukh,Perfume,Beauty,Central,2998.0,2,0.0,1199.2,UPI,Returned
+ORD-1537,2025-11-11,C-210,Kabir Deshmukh,Notebook Pack,Books,Central,358.2,2,0.1,79.6,UPI,Returned
+ORD-1538,2025-07-10,C-153,Meera Reddy,Laptop,Electronics,West,43999.2,1,0.2,-5499.9,UPI,Delivered
+ORD-1538,2025-07-10,C-153,Meera Reddy,Pressure Cooker,Home and Kitchen,West,1979.1,1,0.1,263.88,UPI,Delivered
+ORD-1539,2025-03-27,C-121,Ananya Patil,Laptop,Electronics,West,54999.0,1,0.0,5499.9,Debit Card,Delivered
+ORD-1540,2025-11-06,C-211,Ananya Patil,Smartphone,Electronics,South,17099.1,1,0.1,379.98,Net Banking,Delivered
+ORD-1540,2025-11-06,C-211,Ananya Patil,Laptop,Electronics,South,54999.0,1,0.0,5499.9,Net Banking,Delivered
+ORD-1540,2025-11-06,C-211,Ananya Patil,Non-Stick Pan,Home and Kitchen,South,999.0,1,0.0,259.74,Net Banking,Delivered
+ORD-1541,2025-07-12,C-120,Kabir Deshmukh,Wireless Mouse,Electronics,West,1518.1,2,0.05,399.5,Credit Card,Shipped
+ORD-1541,2025-07-12,C-120,Kabir Deshmukh,Exam Guide,Books,West,958.4,2,0.2,23.96,Credit Card,Shipped
+ORD-1541,2025-07-12,C-120,Kabir Deshmukh,Headphones,Electronics,West,5097.45,3,0.15,779.61,Credit Card,Shipped
+ORD-1542,2025-05-16,C-162,Diya Joshi,Novel,Books,South,558.6,2,0.3,-39.9,Debit Card,Delivered
+ORD-1542,2025-05-16,C-162,Diya Joshi,Running Shoes,Fashion,South,2999.0,1,0.0,1049.65,Debit Card,Delivered
+ORD-1542,2025-05-16,C-162,Diya Joshi,Wireless Mouse,Electronics,South,2397.0,3,0.0,719.1,Debit Card,Delivered
+ORD-1543,2025-09-14,C-177,Diya Iyer,Cotton Kurta,Fashion,South,3236.4,4,0.1,1078.8,Cash on Delivery,Delivered
+ORD-1544,2025-02-14,C-218,Nikhil Kulkarni,Bluetooth Speaker,Electronics,West,2499.0,1,0.0,624.75,Credit Card,Delivered
+ORD-1544,2025-02-14,C-218,Nikhil Kulkarni,Headphones,Electronics,West,3598.2,2,0.1,719.64,Credit Card,Delivered
+ORD-1544,2025-02-14,C-218,Nikhil Kulkarni,Cotton Kurta,Fashion,West,1708.1,2,0.05,629.3,Credit Card,Delivered
+ORD-1545,2025-10-01,C-138,Meera Kulkarni,Bluetooth Speaker,Electronics,South,2124.15,1,0.15,249.9,UPI,Returned
+ORD-1545,2025-10-01,C-138,Meera Kulkarni,Silk Saree,Fashion,South,8998.2,2,0.1,2199.56,UPI,Returned
+ORD-1545,2025-10-01,C-138,Meera Kulkarni,Silk Saree,Fashion,South,8498.3,2,0.15,1699.66,UPI,Returned
+ORD-1546,2025-05-10,C-226,Ananya Gupta,Office Chair,Furniture,East,6299.1,1,0.1,139.98,Credit Card,Delivered
+ORD-1546,2025-05-10,C-226,Ananya Gupta,Mixer Grinder,Home and Kitchen,East,9447.3,3,0.1,1049.7,Credit Card,Delivered
+ORD-1546,2025-05-10,C-226,Ananya Gupta,Cotton Kurta,Fashion,East,3236.4,4,0.1,1078.8,Credit Card,Delivered
+ORD-1547,2025-09-30,C-121,Ananya Patil,Denim Jeans,Fashion,West,1619.1,1,0.1,503.72,UPI,Delivered
+ORD-1547,2025-09-30,C-121,Ananya Patil,Notebook Pack,Books,West,398.0,2,0.0,119.4,UPI,Delivered
+ORD-1548,2025-09-30,C-144,Tanvi Sharma,Bluetooth Speaker,Electronics,South,1999.2,1,0.2,124.95,Cash on Delivery,Delivered
+ORD-1549,2025-04-19,C-193,Rohan Reddy,Novel,Books,South,399.0,1,0.0,99.75,UPI,Delivered
+ORD-1549,2025-04-19,C-193,Rohan Reddy,Running Shoes,Fashion,South,11996.0,4,0.0,4198.6,UPI,Delivered
+ORD-1550,2025-02-27,C-117,Diya Iyer,Hair Oil,Beauty,East,709.65,3,0.05,276.39,Debit Card,Cancelled
+ORD-1550,2025-02-27,C-117,Diya Iyer,Silk Saree,Fashion,East,12747.45,3,0.15,2549.49,Debit Card,Cancelled
+ORD-1550,2025-02-27,C-117,Diya Iyer,Office Chair,Furniture,East,6999.0,1,0.0,839.88,Debit Card,Cancelled
+ORD-1551,2025-07-27,C-186,Rahul Gupta,Non-Stick Pan,Home and Kitchen,North,2697.3,3,0.1,479.52,Credit Card,Delivered
+ORD-1551,2025-07-27,C-186,Rahul Gupta,Pressure Cooker,Home and Kitchen,North,6267.15,3,0.05,1121.49,Credit Card,Delivered
+ORD-1552,2025-08-27,C-238,Rohan Kulkarni,Novel,Books,East,718.2,2,0.1,119.7,Credit Card,Delivered
+ORD-1552,2025-08-27,C-238,Rohan Kulkarni,Non-Stick Pan,Home and Kitchen,East,899.1,1,0.1,159.84,Credit Card,Delivered
+ORD-1553,2025-07-03,C-109,Arjun Nair,Denim Jeans,Fashion,North,6476.4,4,0.1,,Debit Card,Delivered
+ORD-1553,2025-07-03,C-109,Arjun Nair,Laptop,Electronics,North,52249.05,1,0.05,2749.95,Debit Card,Delivered
+ORD-1554,2025-11-13,C-246,Rahul Gupta,Denim Jeans,Fashion,South,4857.3,3,0.1,1511.16,UPI,Delivered
+ORD-1554,2025-11-13,C-246,Rahul Gupta,Headphones,Electronics,South,5097.45,3,0.15,779.61,UPI,Delivered
+ORD-1555,2025-10-26,C-113,Nikhil Reddy,Headphones,Electronics,West,3998.0,2,0.0,1119.44,UPI,Delivered
+ORD-1556,2025-02-20,C-163,Rohan Reddy,Wireless Mouse,Electronics,East,2277.15,3,0.05,599.25,UPI,Delivered
+ORD-1556,2025-02-20,C-163,Rohan Reddy,Hair Oil,Beauty,East,946.2,4,0.05,368.52,UPI,Delivered
+ORD-1556,2025-02-20,C-163,Rohan Reddy,Non-Stick Pan,Home and Kitchen,East,899.1,1,0.1,159.84,UPI,Delivered
+ORD-1557,2025-02-05,C-249,Tanvi Nair,Denim Jeans,Fashion,South,5127.15,3,0.05,1781.01,UPI,Cancelled
+ORD-1557,2025-02-05,C-249,Tanvi Nair,Silk Saree,Fashion,South,3999.2,1,0.2,599.88,UPI,Cancelled
+ORD-1558,2025-11-04,C-124,Arjun Sharma,Bluetooth Speaker,Electronics,West,7497.0,3,0.0,1874.25,Debit Card,Delivered
+ORD-1559,2025-04-03,C-249,Tanvi Nair,Bedsheet Set,Home and Kitchen,South,4676.4,4,0.1,1039.2,UPI,Cancelled
+ORD-1559,2025-04-03,C-249,Tanvi Nair,Notebook Pack,books,South,358.2,2,0.1,79.6,UPI,Cancelled
+ORD-1559,2025-04-03,C-249,Tanvi Nair,Denim Jeans,Fashion,South,7196.0,4,0.0,2734.48,UPI,Cancelled
+ORD-1560,2025-08-28,C-144,Tanvi Sharma,Silk Saree,Fashion,South,4499.1,1,0.1,1099.78,UPI,Cancelled
+ORD-1560,2025-08-28,C-144,Tanvi Sharma,Silk Saree,Fashion,South,4999.0,1,0.0,1599.68,UPI,Cancelled
+ORD-1560,2025-08-28,C-144,Tanvi Sharma,Headphones,Electronics,South,6396.8,4,0.2,639.68,UPI,Cancelled
+ORD-1561,2025-08-16,C-113,Nikhil Reddy,Face Wash,Beauty,West,598.0,2,0.0,269.1,Credit Card,Cancelled
+ORD-1562,2025-11-29,C-201,Rahul Patil,Headphones,Electronics,Central,1699.15,1,0.15,259.87,UPI,Delivered
+ORD-1562,2025-11-29,C-201,Rahul Patil,Pressure Cooker,Home and Kitchen,Central,3518.4,2,0.2,87.96,UPI,Delivered
+ORD-1562,2025-11-29,C-201,Rahul Patil,Notebook Pack,Books,Central,179.1,1,0.1,39.8,UPI,Delivered
+ORD-1563,2025-10-27,C-234,Tanvi Sharma,Smartphone,Electronics,South,15199.2,1,0.2,-1519.92,Cash on Delivery,Delivered
+ORD-1563,2025-10-27,C-234,Tanvi Sharma,Office Chair,Furniture,South,6999.0,1,0.0,839.88,Cash on Delivery,Delivered
+ORD-1564,2025-02-14,C-211,Ananya Patil,Notebook Pack,Books,South,636.8,4,0.2,79.6,UPI,Delivered
+ORD-1564,2025-02-14,C-211,Ananya Patil,Non-Stick Pan,Home and Kitchen,South,1598.4,2,0.2,119.88,UPI,Delivered
+ORD-1564,2025-02-14,C-211,Ananya Patil,Cotton Kurta,Fashion,South,1438.4,2,0.2,359.6,UPI,Delivered
+ORD-1565,2025-10-03,C-215,Pooja Singh,Non-Stick Pan,Home and Kitchen,North,2397.6,3,0.2,179.82,UPI,Returned
+ORD-1565,2025-10-03,C-215,Pooja Singh,Cotton Kurta,Fashion,North,2427.3,3,0.1,809.1,UPI,Returned
+ORD-1565,2025-10-03,C-215,Pooja Singh,Face Wash,Beauty,North,1076.4,4,0.1,418.6,,Returned
+ORD-1566,2025-01-30,C-101,Aarav Patil,Office Chair,Furniture,West,6649.05,1,0.05,489.93,Cash on Delivery,Returned
+ORD-1567,2025-10-24,C-106,Ananya Gupta,Laptop,Electronics,Central,52249.05,1,0.05,2749.95,Debit Card,Delivered
+ORD-1568,2025-04-16,C-103,Rohan Reddy,Hair Oil,Beauty,West,946.2,4,0.05,368.52,UPI,Returned
+ORD-1569,2025-06-27,C-242,Vikram Joshi,Perfume,Beauty,East,4796.8,4,0.2,1199.2,Credit Card,Delivered
+ORD-1569,2025-06-27,C-242,Vikram Joshi,Headphones,Electronics,East,5997.0,3,0.0,1679.16,Credit Card,Delivered
+ORD-1570,2025-01-17,C-204,Tanvi Sharma,Bluetooth Speaker,Electronics,Central,6997.2,4,0.3,-499.8,Credit Card,Delivered
+ORD-1570,2025-01-17,C-204,Tanvi Sharma,Cotton Kurta,Fashion,Central,3596.0,4,0.0,1438.4,Credit Card,Delivered
+ORD-1570,2025-01-17,C-204,Tanvi Sharma,Perfume,Beauty,Central,5096.6,4,0.15,1499.0,Credit Card,Delivered
+ORD-1571,2025-11-07,C-250,Aditya Deshmukh,Wireless Mouse,Electronics,North,679.15,1,0.15,119.85,Net Banking,Delivered
+ORD-1571,2025-11-07,C-250,Aditya Deshmukh,Bedsheet Set,Home and Kitchen,North,3117.6,3,0.2,389.7,Net Banking,Delivered
+ORD-1572,2025-09-26,C-186,Rahul Gupta,Perfume,Beauty,North,4047.3,3,0.1,1349.1,UPI,Delivered
+ORD-1572,2025-09-26,C-186,Rahul Gupta,Perfume,Beauty,North,3597.6,3,0.2,899.4,UPI,Delivered
+ORD-1573,2025-01-27,C-151,Ananya Patil,Bedsheet Set,Home and Kitchen,North,3507.3,3,0.1,779.4,Credit Card,Delivered
+ORD-1573,2025-01-27,C-151,Ananya Patil,Face Wash,Beauty,North,598.0,2,0.0,269.1,Credit Card,Delivered
+ORD-1573,2025-01-27,C-151,Ananya Patil,Running Shoes,Fashion,North,5398.2,2,0.1,1499.5,Credit Card,Delivered
+ORD-1574,2025-11-15,C-172,Isha Joshi,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1574,2025-11-15,C-172,Isha Joshi,Bedsheet Set,Home and Kitchen,South,3507.3,3,0.1,779.4,UPI,Delivered
+ORD-1574,2025-11-15,C-172,Isha Joshi,Silk Saree,Fashion,South,17996.4,4,0.1,4399.12,UPI,Delivered
+ORD-1575,2025-08-18,C-150,Kabir Deshmukh,Denim Jeans,Fashion,North,1709.05,1,0.05,593.67,UPI,Cancelled
+ORD-1575,2025-08-18,C-150,Kabir Deshmukh,Cotton Kurta,fashion,North,2427.3,3,0.1,809.1,UPI,Cancelled
+ORD-1575,2025-08-18,C-150,Kabir Deshmukh,Running Shoes,fashion,North,2099.3,1,0.3,149.95,UPI,Cancelled
+ORD-1576,2025-04-08,C-234,Tanvi Sharma,Notebook Pack,Books,South,199.0,1,0.0,59.7,UPI,Delivered
+ORD-1576,2025-04-08,C-234,Tanvi Sharma,Wireless Mouse,electronics,South,2157.3,3,0.1,479.4,UPI,Delivered
+ORD-1576,2025-04-08,C-234,Tanvi Sharma,Silk Saree,Fashion,South,9998.0,2,0.0,3199.36,UPI,Delivered
+ORD-1577,2025-09-05,C-184,Arjun Sharma,Bedsheet Set,Home and Kitchen,North,3117.6,3,0.2,389.7,UPI,Delivered
+ORD-1577,2025-09-05,C-184,Arjun Sharma,Face Wash,Beauty,North,299.0,1,0.0,134.55,UPI,Delivered
+ORD-1577,2025-09-05,C-184,Arjun Sharma,Pressure Cooker,Home and Kitchen,North,6597.0,3,0.0,1451.34,UPI,Delivered
+ORD-1578,2025-03-11,C-144,Tanvi Sharma,Laptop,Electronics,South,46749.15,1,0.15,-2749.95,UPI,Delivered
+ORD-1578,2025-03-11,C-144,Tanvi Sharma,Cotton Kurta,Fashion,South,1798.0,2,0.0,719.2,UPI,Delivered
+ORD-1579,2025-10-31,C-207,Diya Iyer,Smartphone,Electronics,South,15199.2,1,0.2,-1519.92,Credit Card,Delivered
+ORD-1579,2025-10-31,C-207,Diya Iyer,Wireless Mouse,Electronics,South,719.1,1,0.1,159.8,Credit Card,Delivered
+ORD-1579,2025-10-31,C-207,Diya Iyer,Silk Saree,Fashion,South,14997.0,3,0.0,4799.04,Credit Card,Delivered
+ORD-1580,2025-10-29,C-228,Meera Kulkarni,Smartphone,Electronics,North,15199.2,1,0.2,-1519.92,UPI,Cancelled
+ORD-1580,2025-10-29,C-228,Meera Kulkarni,Laptop,Electronics,North,46749.15,1,0.15,-2749.95,UPI,Cancelled
+ORD-1581,2025-07-17,C-121,Ananya Patil,Denim Jeans,Fashion,West,5037.2,4,0.3,575.68,Cash on Delivery,Delivered
+ORD-1582,2025-02-16,C-121,Ananya Patil,Mixer Grinder,Home and Kitchen,West,8922.45,3,0.15,524.85,Credit Card,Delivered
+ORD-1582,2025-02-16,C-121,Ananya Patil,Notebook Pack,Books,West,189.05,1,0.05,49.75,Credit Card,Delivered
+ORD-1583,2025-01-05,C-144,Tanvi Sharma,Smartphone,Electronics,South,16149.15,1,0.15,-569.97,Debit Card,Delivered
+ORD-1584,2025-11-08,C-197,Vikram Iyer,Headphones,Electronics,South,3998.0,2,0.0,1119.44,UPI,Shipped
+ORD-1584,2025-11-08,C-197,Vikram Iyer,Bluetooth Speaker,Electronics,South,7497.0,3,0.0,1874.25,UPI,Shipped
+ORD-1584,2025-11-08,C-197,Vikram Iyer,Denim Jeans,Fashion,South,4317.6,3,0.2,971.46,UPI,Shipped
+ORD-1585,2025-10-06,C-195,Kabir Singh,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1585,2025-10-06,C-195,Kabir Singh,Mixer Grinder,Home and Kitchen,South,9447.3,3,0.1,1049.7,UPI,Delivered
+ORD-1586,2025-05-29,C-156,Rahul Gupta,Cotton Kurta,Fashion,West,809.1,1,0.1,269.7,Credit Card,Delivered
+ORD-1586,2025-05-29,C-156,Rahul Gupta,Laptop,Electronics,West,49499.1,1,0.1,0.0,Credit Card,Delivered
+ORD-1586,2025-05-29,C-156,Rahul Gupta,Silk Saree,Fashion,West,4999.0,1,0.0,1599.68,Credit Card,Delivered
+ORD-1587,2025-07-30,C-124,Arjun Sharma,Face Wash,Beauty,West,538.2,2,0.1,209.3,Debit Card,Delivered
+ORD-1588,2025-11-03,C-145,Aditya Singh,Office Chair,Furniture,West,6999.0,1,0.0,839.88,UPI,Delivered
+ORD-1588,2025-11-03,C-145,Aditya Singh,Perfume,Beauty,West,2998.0,2,0.0,1199.2,UPI,Delivered
+ORD-1589,2025-09-28,C-152,Vikram Joshi,Silk Saree,Fashion,North,14247.15,3,0.05,4049.19,Credit Card,Delivered
+ORD-1590,2025-01-19,C-201,Rahul Patil,Smartphone,Electronics,Central,17099.1,1,0.1,379.98,UPI,Returned
+ORD-1590,2025-01-19,C-201,Rahul Patil,Study Table,Furniture,Central,8099.1,1,0.1,0.0,UPI,Returned
+ORD-1590,2025-01-19,C-201,Rahul Patil,Silk Saree,Fashion,Central,16996.6,4,0.15,3399.32,UPI,Returned
+ORD-1591,2025-11-19,C-188,Nikhil Kulkarni,Pressure Cooker,Home and Kitchen,South,6597.0,3,0.0,1451.34,Net Banking,Delivered
+ORD-1592,2025-07-30,C-124,Arjun Sharma,Notebook Pack,Books,West,338.3,2,0.15,59.7,Debit Card,Cancelled
+ORD-1592,2025-07-30,C-124,Arjun Sharma,Laptop,Electronics,West,49499.1,1,0.1,0.0,Debit Card,Cancelled
+ORD-1593,2025-02-24,C-208,Rohan Kulkarni,Perfume,Beauty,South,4197.2,4,0.3,599.6,UPI,Delivered
+ORD-1594,2025-11-27,C-210,Kabir Deshmukh,Notebook Pack,Books,Central,199.0,1,0.0,59.7,Cash on Delivery,Delivered
+ORD-1595,2025-12-06,C-131,Aarav Patil,Bluetooth Speaker,Electronics,West,1749.3,1,0.3,-124.95,UPI,Delivered
+ORD-1596,2025-11-23,C-170,Pooja Deshmukh,Running Shoes,Fashion,South,5998.0,2,0.0,2099.3,UPI,Delivered
+ORD-1596,2025-11-23,C-170,Pooja Deshmukh,Perfume,Beauty,South,5396.4,4,0.1,1798.8,UPI,Delivered
+ORD-1596,2025-11-23,C-170,Pooja Deshmukh,Silk Saree,Fashion,South,9998.0,2,0.0,3199.36,UPI,Delivered
+ORD-1597,2025-04-28,C-166,Ananya Gupta,Notebook Pack,Books,East,199.0,1,0.0,59.7,Credit Card,Delivered
+ORD-1597,2025-04-28,C-166,Ananya Gupta,Headphones,Electronics,East,1799.1,1,0.1,359.82,Credit Card,Delivered
+ORD-1598,2025-11-06,C-117,Diya Iyer,Headphones,Electronics,East,3998.0,2,0.0,1119.44,Debit Card,Delivered
+ORD-1598,2025-11-06,C-117,Diya Iyer,Novel,Books,East,798.0,2,0.0,199.5,Debit Card,Delivered
+ORD-1598,2025-11-06,C-117,Diya Iyer,Denim Jeans,Fashion,East,1439.2,1,0.2,323.82,Debit Card,Delivered
+ORD-1599,2025-01-22,C-164,Sneha Sharma,Bedsheet Set,Home and Kitchen,West,3702.15,3,0.05,974.25,UPI,Delivered
+ORD-1600,2025-01-30,C-117,Diya Iyer,Bedsheet Set,Home and Kitchen,East,1299.0,1,0.0,389.7,UPI,Delivered
+ORD-1600,2025-01-30,C-117,Diya Iyer,Hair Oil,Beauty,East,498.0,2,0.0,209.16,UPI,Delivered
+ORD-1600,2025-01-30,C-117,Diya Iyer,Cotton Kurta,Fashion,East,2697.0,3,0.0,1078.8,UPI,Delivered
+ORD-1601,2025-02-22,C-108,Meera Kulkarni,Running Shoes,Fashion,West,2699.1,1,0.1,749.75,Credit Card,Shipped
+ORD-1601,2025-02-22,C-108,Meera Kulkarni,Mixer Grinder,Home and Kitchen,West,3149.1,1,0.1,349.9,Credit Card,Shipped
+ORD-1602,2025-03-29,C-183,Meera Reddy,Office Chair,furniture,West,6999.0,1,0.0,839.88,Net Banking,Delivered
+ORD-1602,2025-03-29,C-183,Meera Reddy,Silk Saree,Fashion,West,19996.0,4,0.0,6398.72,Net Banking,Delivered
+ORD-1602,2025-03-29,C-183,Meera Reddy,Denim Jeans,Fashion,West,2518.6,2,0.3,287.84,Net Banking,Delivered
+ORD-1603,2025-06-26,C-140,Pooja Deshmukh,Novel,Books,West,798.0,2,0.0,199.5,Net Banking,Delivered
+ORD-1603,2025-06-26,C-140,Pooja Deshmukh,Cotton Kurta,Fashion,West,899.0,1,0.0,359.6,Net Banking,Delivered
+ORD-1603,2025-06-26,C-140,Pooja Deshmukh,Laptop,Electronics,West,54999.0,1,0.0,5499.9,Net Banking,Delivered
+ORD-1604,2025-04-19,C-246,Rahul Gupta,Running Shoes,Fashion,South,7647.45,3,0.15,1799.4,Credit Card,Delivered
+ORD-1605,2025-04-26,C-142,Isha Joshi,Headphones,Electronics,West,1899.05,1,0.05,459.77,UPI,Returned
+ORD-1606,2025-03-26,C-213,Meera Reddy,Bedsheet Set,Home and Kitchen,South,3312.45,3,0.15,584.55,UPI,Delivered
+ORD-1607,2025-05-21,C-211,Ananya Patil,Face Wash,Beauty,South,598.0,2,0.0,269.1,Debit Card,Delivered
+ORD-1607,2025-05-21,C-211,Ananya Patil,Cotton Kurta,Fashion,South,854.05,1,0.05,314.65,Debit Card,Delivered
+ORD-1607,2025-05-21,C-211,Ananya Patil,Bluetooth Speaker,Electronics,South,1999.2,1,0.2,124.95,Debit Card,Delivered
+ORD-1608,2025-10-05,C-101,Aarav Patil,Notebook Pack,books,West,537.3,3,0.1,119.4,UPI,Delivered
+ORD-1608,2025-10-05,C-101,Aarav Patil,Silk Saree,Fashion,West,8998.2,2,0.1,2199.56,UPI,Delivered
+ORD-1609,2025-12-25,C-160,Aditya Deshmukh,Cotton Kurta,Fashion,North,3056.6,4,0.15,899.0,UPI,Delivered
+ORD-1609,2025-12-25,C-160,Aditya Deshmukh,Silk Saree,Fashion,North,9498.1,2,0.05,2699.46,UPI,Delivered
+ORD-1610,2025-01-16,C-247,Isha Iyer,Wireless Mouse,Electronics,South,2037.45,3,0.15,359.55,Net Banking,Delivered
+ORD-1610,2025-01-16,C-247,Isha Iyer,Laptop,electronics,South,49499.1,1,0.1,0.0,Net Banking,Delivered
+ORD-1611,2025-11-14,C-194,Sneha Sharma,Smartphone,Electronics,South,18049.05,1,0.05,1329.93,UPI,Delivered
+ORD-1611,2025-11-14,C-194,Sneha Sharma,Hair Oil,Beauty,South,236.55,1,0.05,92.13,UPI,Delivered
+ORD-1612,2025-12-28,C-108,Meera Kulkarni,Bluetooth Speaker,Electronics,West,2249.1,1,0.1,374.85,Credit Card,Delivered
+ORD-1612,2025-12-28,C-108,Meera Kulkarni,Cotton Kurta,Fashion,West,1798.0,2,0.0,719.2,Credit Card,Delivered
+ORD-1613,2025-11-15,C-179,Sneha Nair,Non-Stick Pan,Home and Kitchen,East,999.0,1,0.0,259.74,Debit Card,Delivered
+ORD-1614,2025-08-12,C-153,Meera Reddy,Silk Saree,Fashion,West,4499.1,1,0.1,1099.78,UPI,Delivered
+ORD-1614,2025-08-12,C-153,Meera Reddy,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1614,2025-08-12,C-153,Meera Reddy,Denim Jeans,Fashion,West,1709.05,1,0.05,593.67,UPI,Delivered
+ORD-1615,2025-07-05,C-147,Diya Iyer,Headphones,Electronics,South,3998.0,2,0.0,1119.44,Cash on Delivery,Delivered
+ORD-1615,2025-07-05,C-147,Diya Iyer,Running Shoes,Fashion,South,9596.8,4,0.2,1799.4,Cash on Delivery,Delivered
+ORD-1615,2025-07-05,C-147,Diya Iyer,Bedsheet Set,Home and Kitchen,South,5196.0,4,0.0,1558.8,Cash on Delivery,Delivered
+ORD-1616,2025-01-16,C-197,Vikram Iyer,Office Chair,furniture,South,4899.3,1,0.3,-1259.82,Net Banking,Delivered
+ORD-1616,2025-01-16,C-197,Vikram Iyer,Pressure Cooker,Home and Kitchen,South,3518.4,2,0.2,87.96,Net Banking,Delivered
+ORD-1617,2025-04-01,C-170,Pooja Deshmukh,Notebook Pack,Books,South,597.0,3,0.0,179.1,UPI,Returned
+ORD-1617,2025-04-01,C-170,Pooja Deshmukh,Denim Jeans,Fashion,South,1439.2,1,0.2,323.82,UPI,Returned
+ORD-1618,2025-03-04,C-199,Arjun Nair,Novel,Books,North,339.15,1,0.15,39.9,Debit Card,Delivered
+ORD-1619,2025-01-17,C-126,Rahul Gupta,Non-Stick Pan,Home and Kitchen,North,999.0,1,0.0,259.74,Credit Card,Delivered
+ORD-1620,2025-10-15,C-200,Pooja Deshmukh,Bluetooth Speaker,Electronics,Central,9996.0,4,0.0,2499.0,Debit Card,Delivered
+ORD-1621,2025-06-17,C-170,Pooja Deshmukh,Cotton Kurta,Fashion,South,3596.0,4,0.0,1438.4,Net Banking,Delivered
+ORD-1622,2025-11-27,C-176,Aarav Gupta,Study Table,Furniture,South,7649.15,1,0.15,-449.95,Cash on Delivery,Cancelled
+ORD-1622,2025-11-27,C-176,Aarav Gupta,Face Wash,Beauty,South,1196.0,4,0.0,538.2,Cash on Delivery,Cancelled
+ORD-1622,2025-11-27,C-176,Aarav Gupta,Study Table,Furniture,South,8999.0,1,0.0,899.9,Cash on Delivery,Cancelled
+ORD-1623,2025-07-31,C-227,Vikram Iyer,Wireless Mouse,Electronics,South,1917.6,3,0.2,239.7,UPI,Delivered
+ORD-1623,2025-07-31,C-227,Vikram Iyer,Cotton Kurta,Fashion,South,2697.0,3,0.0,1078.8,UPI,Delivered
+ORD-1624,2025-11-15,C-107,Vikram Iyer,Cotton Kurta,Fashion,West,2292.45,3,0.15,674.25,UPI,Delivered
+ORD-1624,2025-11-15,C-107,Vikram Iyer,Denim Jeans,Fashion,West,5397.0,3,0.0,2050.86,UPI,Delivered
+ORD-1624,2025-11-15,C-107,Vikram Iyer,Denim Jeans,Fashion,West,7196.0,4,0.0,2734.48,UPI,Delivered
+ORD-1625,2025-09-04,C-157,Isha Iyer,Cotton Kurta,Fashion,South,854.05,1,0.05,314.65,Cash on Delivery,Delivered
+ORD-1626,2025-12-17,C-141,Rahul Patil,Running Shoes,Fashion,South,5998.0,2,0.0,2099.3,Credit Card,Delivered
+ORD-1626,2025-12-17,C-141,Rahul Patil,Smartphone,Electronics,South,15199.2,1,0.2,-1519.92,Credit Card,Delivered
+ORD-1627,2025-11-30,C-208,Rohan Kulkarni,Mixer Grinder,Home and Kitchen,South,11896.6,4,0.15,699.8,Cash on Delivery,Delivered
+ORD-1627,2025-11-30,C-208,Rohan Kulkarni,Silk Saree,Fashion,South,12747.45,3,0.15,2549.49,Cash on Delivery,Delivered
+ORD-1628,2025-12-05,C-204,Tanvi Sharma,Running Shoes,Fashion,Central,4198.6,2,0.3,299.9,Net Banking,Delivered
+ORD-1628,2025-12-05,C-204,Tanvi Sharma,Running Shoes,Fashion,Central,11996.0,4,0.0,4198.6,Net Banking,Delivered
+ORD-1628,2025-12-05,C-204,Tanvi Sharma,Mixer Grinder,Home and Kitchen,Central,13996.0,4,0.0,2799.2,Net Banking,Delivered
+ORD-1629,2025-11-21,C-179,Sneha Nair,Pressure Cooker,Home and Kitchen,East,1759.2,1,0.2,43.98,,Delivered
+ORD-1630,2025-01-23,C-206,Aarav Gupta,Bluetooth Speaker,Electronics,West,3998.4,2,0.2,249.9,Cash on Delivery,Delivered
+ORD-1630,2025-01-23,C-206,Aarav Gupta,Running Shoes,Fashion,West,10196.6,4,0.15,2399.2,Cash on Delivery,Delivered
+ORD-1630,2025-01-23,C-206,Aarav Gupta,Exam Guide,Books,West,1018.3,2,0.15,83.86,Cash on Delivery,Delivered
+ORD-1631,2025-03-19,C-199,Arjun Nair,Office Chair,Furniture,North,6999.0,1,0.0,839.88,Cash on Delivery,Delivered
+ORD-1632,2025-03-03,C-183,Meera Reddy,Pressure Cooker,Home and Kitchen,West,7476.6,4,0.15,615.72,UPI,Delivered
+ORD-1632,2025-03-03,C-183,Meera Reddy,Wireless Mouse,electronics,West,2037.45,3,0.15,359.55,UPI,Delivered
+ORD-1633,2025-03-13,C-148,Rohan Kulkarni,Wireless Mouse,Electronics,South,1677.9,3,0.3,0.0,,Delivered
+ORD-1634,2025-04-03,C-169,Arjun Nair,Hair Oil,Beauty,North,348.6,2,0.3,59.76,UPI,Delivered
+ORD-1634,2025-04-03,C-169,Arjun Nair,Non-Stick Pan,Home and Kitchen,North,949.05,1,0.05,209.79,UPI,Delivered
+ORD-1635,2025-03-31,C-118,Rohan Kulkarni,Bedsheet Set,Home and Kitchen,North,3312.45,3,0.15,584.55,Debit Card,Delivered
+ORD-1635,2025-03-31,C-118,Rohan Kulkarni,Headphones,Electronics,North,1999.0,1,0.0,559.72,Debit Card,Delivered
+ORD-1635,2025-03-31,C-118,Rohan Kulkarni,Cotton Kurta,Fashion,North,1798.0,2,0.0,719.2,Debit Card,Delivered
+ORD-1636,2025-06-26,C-189,Tanvi Nair,Bedsheet Set,Home and Kitchen,North,2338.2,2,0.1,519.6,UPI,Returned
+ORD-1636,2025-06-26,C-189,Tanvi Nair,Silk Saree,Fashion,North,17996.4,4,0.1,,UPI,Returned
+ORD-1637,2025-07-29,C-205,Aditya Singh,Wireless Mouse,Electronics,West,719.1,1,0.1,159.8,Net Banking,Delivered
+ORD-1637,2025-07-29,C-205,Aditya Singh,Cotton Kurta,Fashion,West,2292.45,3,0.15,674.25,Net Banking,Delivered
+ORD-1637,2025-07-29,C-205,Aditya Singh,Cotton Kurta,Fashion,West,1708.1,2,0.05,629.3,Net Banking,Delivered
+ORD-1638,2025-05-01,C-140,Pooja Deshmukh,Perfume,Beauty,West,3822.45,3,0.15,1124.25,Debit Card,Delivered
+ORD-1638,2025-05-01,C-140,Pooja Deshmukh,Wireless Mouse,Electronics,West,2037.45,3,0.15,359.55,Debit Card,Delivered
+ORD-1638,2025-05-01,C-140,Pooja Deshmukh,Wireless Mouse,Electronics,West,1917.6,3,0.2,239.7,Debit Card,Delivered
+ORD-1639,2025-04-20,C-230,Pooja Deshmukh,Cotton Kurta,Fashion,East,1887.9,3,0.3,269.7,Cash on Delivery,Cancelled
+ORD-1639,2025-04-20,C-230,Pooja Deshmukh,Bedsheet Set,Home and Kitchen,East,1299.0,1,0.0,389.7,Cash on Delivery,Cancelled
+ORD-1639,2025-04-20,C-230,Pooja Deshmukh,Face Wash,Beauty,East,598.0,2,0.0,269.1,Cash on Delivery,Cancelled
+ORD-1640,2025-05-30,C-205,Aditya Singh,Face Wash,Beauty,West,956.8,4,0.2,299.0,Credit Card,Cancelled
+ORD-1640,2025-05-30,C-205,Aditya Singh,Wireless Mouse,Electronics,West,2397.0,3,0.0,719.1,Credit Card,Cancelled
+ORD-1640,2025-05-30,C-205,Aditya Singh,Study Table,Furniture,West,8099.1,1,0.1,0.0,Credit Card,Cancelled
+ORD-1641,2025-11-16,C-140,Pooja Deshmukh,Cotton Kurta,Fashion,West,1708.1,2,0.05,629.3,UPI,Cancelled
+ORD-1642,2025-08-31,C-171,Rahul Patil,Exam Guide,Books,North,2396.0,4,0.0,527.12,Cash on Delivery,Delivered
+ORD-1643,2025-12-13,C-216,Rahul Gupta,Hair Oil,Beauty,West,249.0,1,0.0,104.58,UPI,Delivered
+ORD-1643,2025-12-13,C-216,Rahul Gupta,Face Wash,Beauty,West,284.05,1,0.05,119.6,UPI,Delivered
+ORD-1643,2025-12-13,C-216,Rahul Gupta,Face Wash,Beauty,West,1196.0,4,0.0,538.2,UPI,Delivered
+ORD-1644,2025-05-13,C-198,Meera Kulkarni,Wireless Mouse,Electronics,North,559.3,1,0.3,0.0,Cash on Delivery,Delivered
+ORD-1644,2025-05-13,C-198,Meera Kulkarni,Running Shoes,Fashion,North,5398.2,2,0.1,1499.5,Cash on Delivery,Delivered
+ORD-1645,2025-02-06,C-104,Sneha Sharma,Laptop,Electronics,West,52249.05,1,0.05,2749.95,UPI,Shipped
+ORD-1646,2025-03-18,C-170,Pooja Deshmukh,Face Wash,Beauty,South,1196.0,4,0.0,538.2,Credit Card,Delivered
+ORD-1647,2025-12-06,C-208,Rohan Kulkarni,Wireless Mouse,Electronics,South,2037.45,3,0.15,359.55,UPI,Cancelled
+ORD-1647,2025-12-06,C-208,Rohan Kulkarni,Bluetooth Speaker,Electronics,South,9996.0,4,0.0,2499.0,UPI,Cancelled
+ORD-1648,2025-11-14,C-239,Sneha Nair,Notebook Pack,Books,West,159.2,1,0.2,19.9,UPI,Delivered
+ORD-1649,2025-04-12,C-120,Kabir Deshmukh,Study Table,Furniture,West,8099.1,1,0.1,0.0,UPI,Delivered
+ORD-1649,2025-04-12,C-120,Kabir Deshmukh,Mixer Grinder,Home and Kitchen,West,12596.4,4,0.1,1399.6,UPI,Delivered
+ORD-1650,2025-11-29,C-176,Aarav Gupta,Bedsheet Set,Home and Kitchen,South,2338.2,2,0.1,519.6,Debit Card,Delivered
+ORD-1650,2025-11-29,C-176,Aarav Gupta,Running Shoes,Fashion,South,8397.2,4,0.3,599.8,Debit Card,Delivered
+ORD-1650,2025-11-29,C-176,Aarav Gupta,Bookshelf,Furniture,South,8098.2,2,0.1,359.92,Debit Card,Delivered
+ORD-1651,2025-10-21,C-224,Sneha Sharma,Bluetooth Speaker,Electronics,South,1999.2,1,0.2,124.95,UPI,Delivered
+ORD-1651,2025-10-21,C-224,Sneha Sharma,Silk Saree,Fashion,South,13497.3,3,0.1,3299.34,UPI,Delivered
+ORD-1651,2025-10-21,C-224,Sneha Sharma,Running Shoes,Fashion,South,4198.6,2,0.3,299.9,UPI,Delivered
+ORD-1652,2025-05-30,C-221,Aarav Patil,Cotton Kurta,Fashion,East,2697.0,3,0.0,1078.8,UPI,Delivered
+ORD-1652,2025-05-30,C-221,Aarav Patil,Wireless Mouse,Electronics,East,1358.3,2,0.15,239.7,UPI,Delivered
+ORD-1653,2025-02-16,C-124,Arjun Sharma,Wireless Mouse,Electronics,West,1598.0,2,0.0,479.4,Cash on Delivery,Delivered
+ORD-1653,2025-02-16,C-124,Arjun Sharma,Denim Jeans,Fashion,West,1259.3,1,0.3,143.92,Cash on Delivery,Delivered
+ORD-1654,2025-02-26,C-117,Diya Iyer,Bluetooth Speaker,Electronics,East,7497.0,3,0.0,1874.25,UPI,Cancelled
+ORD-1654,2025-02-26,C-117,Diya Iyer,Headphones,Electronics,East,1999.0,1,0.0,559.72,UPI,Cancelled
+ORD-1654,2025-02-26,C-117,Diya Iyer,Exam Guide,Books,East,2156.4,4,0.1,287.52,UPI,Cancelled
+ORD-1655,2025-03-31,C-197,Vikram Iyer,Novel,Books,South,1017.45,3,0.15,119.7,Debit Card,Delivered
+ORD-1655,2025-03-31,C-197,Vikram Iyer,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,Debit Card,Delivered
+ORD-1656,2025-10-09,C-149,Sneha Nair,Hair Oil,Beauty,West,249.0,1,0.0,104.58,UPI,Delivered
+ORD-1656,2025-10-09,C-149,Sneha Nair,Pressure Cooker,Home and Kitchen,West,2199.0,1,0.0,483.78,UPI,Delivered
+ORD-1656,2025-10-09,C-149,Sneha Nair,Headphones,Electronics,West,7996.0,4,0.0,2238.88,UPI,Delivered
+ORD-1657,2025-09-26,C-188,Nikhil Kulkarni,Non-Stick Pan,Home and Kitchen,South,1798.2,2,0.1,319.68,Debit Card,Delivered
+ORD-1657,2025-09-26,C-188,Nikhil Kulkarni,Study Table,Furniture,South,8549.05,1,0.05,449.95,Debit Card,Delivered
+ORD-1657,2025-09-26,C-188,Nikhil Kulkarni,Silk Saree,Fashion,South,14997.0,3,0.0,4799.04,Debit Card,Delivered
+ORD-1658,2025-11-16,C-233,Nikhil Reddy,Silk Saree,Fashion,East,3999.2,1,0.2,599.88,UPI,Delivered
+ORD-1658,2025-11-16,C-233,Nikhil Reddy,Cotton Kurta,Fashion,East,809.1,1,0.1,269.7,UPI,Delivered
+ORD-1658,2025-11-16,C-233,Nikhil Reddy,Running Shoes,Fashion,East,8997.0,3,0.0,3148.95,UPI,Delivered
+ORD-1659,2025-07-06,C-203,Nikhil Reddy,Mixer Grinder,Home and Kitchen,South,3149.1,1,0.1,349.9,Cash on Delivery,Delivered
+ORD-1660,2025-11-10,C-234,Tanvi Sharma,Notebook Pack,Books,South,378.1,2,0.05,99.5,UPI,Delivered
+ORD-1661,2025-07-12,C-184,Arjun Sharma,Silk Saree,Fashion,North,4999.0,1,0.0,1599.68,UPI,Cancelled
+ORD-1661,2025-07-12,C-184,Arjun Sharma,Bluetooth Speaker,Electronics,North,4498.2,2,0.1,749.7,UPI,Cancelled
+ORD-1661,2025-07-12,C-184,Arjun Sharma,Laptop,Electronics,North,49499.1,1,0.1,0.0,UPI,Cancelled
+ORD-1662,2025-12-25,C-109,Arjun Nair,Smartphone,Electronics,North,17099.1,1,0.1,379.98,Credit Card,Delivered
+ORD-1663,2025-03-12,C-180,Kabir Deshmukh,Mixer Grinder,Home and Kitchen,West,2799.2,1,0.2,-0.0,UPI,Cancelled
+ORD-1663,2025-03-12,C-180,Kabir Deshmukh,Hair Oil,Beauty,West,448.2,2,0.1,159.36,UPI,Cancelled
+ORD-1663,2025-03-12,C-180,Kabir Deshmukh,Silk Saree,Fashion,West,18996.2,4,0.05,5398.92,UPI,Cancelled
+ORD-1664,2025-06-29,C-160,Aditya Deshmukh,Bluetooth Speaker,Electronics,North,4248.3,2,0.15,499.8,UPI,Delivered
+ORD-1665,2025-08-28,C-142,Isha Joshi,Perfume,Beauty,West,2098.6,2,0.3,299.8,Net Banking,Delivered
+ORD-1665,2025-08-28,C-142,Isha Joshi,Wireless Mouse,Electronics,West,2716.6,4,0.15,479.4,Net Banking,Delivered
+ORD-1665,2025-08-28,C-142,Isha Joshi,Denim Jeans,Fashion,West,3418.1,2,0.05,1187.34,Net Banking,Delivered
+ORD-1666,2025-01-27,C-190,Aditya Deshmukh,Pressure Cooker,Home and Kitchen,East,2089.05,1,0.05,373.83,UPI,Delivered
+ORD-1666,2025-01-27,C-190,Aditya Deshmukh,Bedsheet Set,Home and Kitchen,East,1299.0,1,0.0,389.7,UPI,Delivered
+ORD-1667,2025-10-29,C-103,Rohan Reddy,Face Wash,Beauty,West,568.1,2,0.05,239.2,Cash on Delivery,Delivered
+ORD-1667,2025-10-29,C-103,Rohan Reddy,Headphones,Electronics,,7196.4,4,0.1,1439.28,Cash on Delivery,Delivered
+ORD-1667,2025-10-29,C-103,Rohan Reddy,Novel,Books,West,1596.0,4,0.0,399.0,Cash on Delivery,Delivered
+ORD-1668,2025-09-20,C-202,Isha Joshi,Silk Saree,Fashion,West,4499.1,1,0.1,1099.78,Net Banking,Delivered
+ORD-1668,2025-09-20,C-202,Isha Joshi,Running Shoes,Fashion,West,10796.4,4,0.1,2999.0,Net Banking,Delivered
+ORD-1669,2025-06-15,C-247,Isha Iyer,Hair Oil,Beauty,South,473.1,2,0.05,184.26,,Delivered
+ORD-1670,2025-09-11,C-158,Nikhil Kulkarni,Denim Jeans,Fashion,East,4587.45,3,0.15,1241.31,UPI,Delivered
+ORD-1671,2025-11-15,C-208,Rohan Kulkarni,Bedsheet Set,Home and Kitchen,South,1169.1,1,0.1,259.8,UPI,Delivered
+ORD-1672,2025-10-28,C-195,Kabir Singh,Cotton Kurta,Fashion,South,1708.1,2,0.05,629.3,UPI,Delivered
+ORD-1672,2025-10-28,C-195,Kabir Singh,Denim Jeans,Fashion,South,1529.15,1,0.15,413.77,UPI,Delivered
+ORD-1672,2025-10-28,C-195,Kabir Singh,Non-Stick Pan,Home and Kitchen,South,949.05,1,0.05,209.79,UPI,Delivered
+ORD-1673,2025-11-01,C-243,Meera Reddy,Bluetooth Speaker,Electronics,Central,7497.0,3,0.0,1874.25,UPI,Delivered
+ORD-1674,2025-09-17,C-176,Aarav Gupta,Non-Stick Pan,Home and Kitchen,South,3796.2,4,0.05,839.16,UPI,Delivered
+ORD-1675,2025-01-15,C-241,Ananya Patil,Novel,Books,East,1017.45,3,0.15,119.7,Credit Card,Delivered
+ORD-1675,2025-01-15,C-241,Ananya Patil,Denim Jeans,Fashion,East,5397.0,3,0.0,2050.86,Credit Card,Delivered
+ORD-1675,2025-01-15,C-241,Ananya Patil,Study Table,Furniture,East,8549.05,1,0.05,449.95,Credit Card,Delivered
+ORD-1676,2025-03-14,C-140,Pooja Deshmukh,Notebook Pack,Books,West,417.9,3,0.3,0.0,Debit Card,Shipped
+ORD-1677,2025-10-14,C-122,Vikram Joshi,Wireless Mouse,Electronics,South,1598.0,2,0.0,479.4,Credit Card,Delivered
+ORD-1677,2025-10-14,C-122,Vikram Joshi,Study Table,Furniture,South,8549.05,1,0.05,449.95,Credit Card,Delivered
+ORD-1678,2025-10-11,C-250,Aditya Deshmukh,Bluetooth Speaker,Electronics,North,2499.0,1,0.0,624.75,UPI,Delivered
+ORD-1679,2025-02-20,C-150,Kabir Deshmukh,Cotton Kurta,Fashion,North,1708.1,2,0.05,629.3,UPI,Cancelled
+ORD-1679,2025-02-20,C-150,Kabir Deshmukh,Denim Jeans,Fashion,North,4857.3,3,0.1,1511.16,UPI,Cancelled
+ORD-1680,2025-08-23,C-107,Vikram Iyer,Running Shoes,Fashion,West,2699.1,1,0.1,749.75,Debit Card,Delivered
+ORD-1681,2025-01-12,C-134,Sneha Sharma,Wireless Mouse,Electronics,South,3036.2,4,0.05,799.0,UPI,Delivered
+ORD-1681,2025-01-12,C-134,Sneha Sharma,Hair Oil,Beauty,South,522.9,3,0.3,89.64,UPI,Delivered
+ORD-1681,2025-01-12,C-134,Sneha Sharma,Silk Saree,Fashion,South,13497.3,3,0.1,3299.34,UPI,Delivered
+ORD-1682,2025-09-15,C-140,Pooja Deshmukh,Wireless Mouse,Electronics,West,799.0,1,0.0,239.7,Debit Card,Delivered
+ORD-1682,2025-09-15,C-140,Pooja Deshmukh,Office Chair,Furniture,West,6999.0,1,0.0,839.88,Debit Card,Delivered
+ORD-1682,2025-09-15,C-140,Pooja Deshmukh,Bedsheet Set,Home and Kitchen,West,4936.2,4,0.05,1299.0,Debit Card,Delivered
+ORD-1683,2025-08-10,C-208,Rohan Kulkarni,Face Wash,Beauty,South,762.45,3,0.15,269.1,UPI,Delivered
+ORD-1683,2025-08-10,C-208,Rohan Kulkarni,Study Table,Furniture,South,7649.15,1,0.15,-449.95,UPI,Delivered
+ORD-1683,2025-08-10,C-208,Rohan Kulkarni,Mixer Grinder,Home and Kitchen,South,8922.45,3,0.15,524.85,UPI,Delivered
+ORD-1684,2025-10-21,C-200,Pooja Deshmukh,Denim Jeans,Fashion,Central,4587.45,3,0.15,1241.31,Cash on Delivery,Delivered
+ORD-1685,2025-11-01,C-190,Aditya Deshmukh,Bluetooth Speaker,Electronics,East,3998.4,2,0.2,249.9,Credit Card,Delivered
+ORD-1685,2025-11-01,C-190,Aditya Deshmukh,Running Shoes,Fashion,East,2999.0,1,0.0,1049.65,Credit Card,Delivered
+ORD-1686,2025-10-14,C-247,Isha Iyer,Hair Oil,Beauty,South,224.1,1,0.1,79.68,Credit Card,Delivered
+ORD-1686,2025-10-14,C-247,Isha Iyer,Headphones,electronics,South,6796.6,4,0.15,1039.48,Credit Card,Delivered
+ORD-1686,2025-10-14,C-247,Isha Iyer,Running Shoes,Fashion,South,8097.3,3,0.1,2249.25,Credit Card,Delivered
+ORD-1687,2025-06-14,C-183,Meera Reddy,Perfume,Beauty,West,5396.4,4,0.1,1798.8,Net Banking,Delivered
+ORD-1687,2025-06-14,C-183,Meera Reddy,Bookshelf,Furniture,West,8098.2,2,0.1,359.92,Net Banking,Delivered
+ORD-1687,2025-06-14,C-183,Meera Reddy,Face Wash,Beauty,,299.0,1,0.0,134.55,Net Banking,Delivered
+ORD-1688,2025-08-18,C-172,Isha Joshi,Bluetooth Speaker,Electronics,South,9496.2,4,0.05,1999.2,UPI,Cancelled
+ORD-1689,2025-02-12,C-187,Isha Iyer,Pressure Cooker,Home and Kitchen,West,7476.6,4,0.15,615.72,Credit Card,Delivered
+ORD-1689,2025-02-12,C-187,Isha Iyer,Denim Jeans,Fashion,West,3777.9,3,0.3,431.76,Credit Card,Delivered
+ORD-1689,2025-02-12,C-187,Isha Iyer,Pressure Cooker,Home and Kitchen,West,7036.8,4,0.2,175.92,Credit Card,Delivered
+ORD-1690,2025-03-29,C-105,Kabir Singh,Bookshelf,Furniture,North,11472.45,3,0.15,-134.97,Net Banking,Delivered
+ORD-1690,2025-03-29,C-105,Kabir Singh,Running Shoes,Fashion,North,10796.4,4,0.1,2999.0,Net Banking,Delivered
+ORD-1691,2025-01-24,C-195,Kabir Singh,Wireless Mouse,Electronics,South,2876.4,4,0.1,639.2,UPI,Delivered
+ORD-1691,2025-01-24,C-195,Kabir Singh,Perfume,Beauty,South,1274.15,1,0.15,374.75,UPI,Delivered
+ORD-1691,2025-01-24,C-195,Kabir Singh,Silk Saree,Fashion,South,16996.6,4,0.15,3399.32,UPI,Delivered
+ORD-1692,2025-10-20,C-230,Pooja Deshmukh,Exam Guide,books,East,1527.45,3,0.15,125.79,Cash on Delivery,Delivered
+ORD-1693,2025-01-24,C-169,Arjun Nair,Office Chair,Furniture,North,6999.0,1,0.0,839.88,UPI,Delivered
+ORD-1693,2025-01-24,C-169,Arjun Nair,Perfume,Beauty,North,1049.3,1,0.3,149.9,UPI,Delivered
+ORD-1694,2025-06-13,C-179,Sneha Nair,Study Table,Furniture,East,8999.0,1,0.0,899.9,UPI,Delivered
+ORD-1695,2025-07-24,C-247,Isha Iyer,Smartphone,Electronics,South,17099.1,1,0.1,379.98,UPI,Delivered
+ORD-1696,2025-11-29,C-222,Diya Joshi,Smartphone,Electronics,West,17099.1,1,0.1,379.98,UPI,Delivered
+ORD-1697,2025-02-15,C-125,Pooja Singh,Non-Stick Pan,Home and Kitchen,West,999.0,1,0.0,259.74,Debit Card,Cancelled
+ORD-1698,2025-04-13,C-130,Aditya Deshmukh,Running Shoes,Fashion,West,5998.0,2,0.0,2099.3,Cash on Delivery,Returned
+ORD-1699,2025-12-25,C-177,Diya Iyer,Smartphone,Electronics,South,18049.05,1,0.05,1329.93,UPI,Delivered
+ORD-1699,2025-12-25,C-177,Diya Iyer,Notebook Pack,Books,South,179.1,1,0.1,39.8,UPI,Delivered
+ORD-1699,2025-12-25,C-177,Diya Iyer,Running Shoes,Fashion,South,2999.0,1,0.0,1049.65,UPI,Delivered
+ORD-1700,2025-05-01,C-122,Vikram Joshi,Hair Oil,Beauty,South,946.2,4,0.05,368.52,UPI,Delivered
+ORD-1701,2025-10-10,C-114,Tanvi Sharma,Pressure Cooker,Home and Kitchen,West,8356.2,4,0.05,1495.32,UPI,Delivered
+ORD-1701,2025-10-10,C-114,Tanvi Sharma,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1702,2025-12-17,C-250,Aditya Deshmukh,Laptop,Electronics,North,49499.1,1,0.1,0.0,Net Banking,Delivered
+ORD-1702,2025-12-17,C-250,Aditya Deshmukh,Face Wash,Beauty,North,897.0,3,0.0,403.65,Net Banking,Delivered
+ORD-1703,2025-03-22,C-247,Isha Iyer,Exam Guide,Books,South,2156.4,4,0.1,287.52,Credit Card,Delivered
+ORD-1704,2025-04-26,C-193,Rohan Reddy,Headphones,Electronics,South,3998.0,2,0.0,1119.44,UPI,Delivered
+ORD-1704,2025-04-26,C-193,Rohan Reddy,Non-Stick Pan,Home and Kitchen,South,999.0,1,0.0,259.74,UPI,Delivered
+ORD-1705,2025-01-20,C-244,Arjun Sharma,Headphones,Electronics,East,7196.4,4,0.1,1439.28,Credit Card,Delivered
+ORD-1705,2025-01-20,C-244,Arjun Sharma,Pressure Cooker,Home and Kitchen,East,5607.45,3,0.15,461.79,Credit Card,Delivered
+ORD-1706,2025-11-28,C-188,Nikhil Kulkarni,Non-Stick Pan,Home and Kitchen,South,1998.0,2,0.0,519.48,Debit Card,Delivered
+ORD-1706,2025-11-28,C-188,Nikhil Kulkarni,Study Table,Furniture,South,8999.0,1,0.0,899.9,Debit Card,Delivered
+ORD-1707,2025-12-31,C-231,Rahul Patil,Silk Saree,Fashion,North,17996.4,4,0.1,4399.12,UPI,Delivered
+ORD-1707,2025-12-31,C-231,Rahul Patil,Smartphone,Electronics,North,18049.05,1,0.05,1329.93,UPI,Delivered
+ORD-1707,2025-12-31,C-231,Rahul Patil,Running Shoes,Fashion,North,8997.0,3,0.0,3148.95,UPI,Delivered
+ORD-1708,2025-04-13,C-141,Rahul Patil,Face Wash,Beauty,South,1196.0,4,0.0,538.2,UPI,Delivered
+ORD-1708,2025-04-13,C-141,Rahul Patil,Exam Guide,Books,South,1797.0,3,0.0,395.34,UPI,Delivered
+ORD-1708,2025-04-13,C-141,Rahul Patil,Hair Oil,Beauty,South,672.3,3,0.1,239.04,UPI,Delivered
+ORD-1709,2025-08-21,C-113,Nikhil Reddy,Face Wash,Beauty,West,717.6,3,0.2,224.25,Cash on Delivery,Delivered
+ORD-1709,2025-08-21,C-113,Nikhil Reddy,Study Table,Furniture,West,8999.0,1,0.0,899.9,Cash on Delivery,Delivered
+ORD-1709,2025-08-21,C-113,Nikhil Reddy,Pressure Cooker,Home and Kitchen,West,3958.2,2,0.1,527.76,Cash on Delivery,Delivered
+ORD-1710,2025-11-03,C-168,Meera Kulkarni,Laptop,Electronics,South,49499.1,1,0.1,0.0,Cash on Delivery,Delivered
+ORD-1710,2025-11-03,C-168,Meera Kulkarni,Wireless Mouse,Electronics,South,2157.3,3,0.1,479.4,Cash on Delivery,Delivered
+ORD-1711,2025-10-18,C-129,Tanvi Nair,Headphones,Electronics,North,6396.8,4,0.2,639.68,UPI,Delivered
+ORD-1711,2025-10-18,C-129,Tanvi Nair,Running Shoes,Fashion,North,5698.1,2,0.05,1799.4,UPI,Delivered
+ORD-1712,2025-10-05,C-157,Isha Iyer,Laptop,Electronics,South,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1712,2025-10-05,C-157,Isha Iyer,Mixer Grinder,Home and Kitchen,South,6998.0,2,0.0,1399.6,UPI,Delivered
+ORD-1713,2025-08-19,C-179,Sneha Nair,Headphones,Electronics,East,3398.3,2,0.15,519.74,Credit Card,Delivered
+ORD-1714,2025-10-06,C-233,Nikhil Reddy,Office Chair,Furniture,East,6299.1,1,0.1,139.98,UPI,Delivered
+ORD-1714,2025-10-06,C-233,Nikhil Reddy,Denim Jeans,Fashion,East,5397.0,3,0.0,2050.86,UPI,Delivered
+ORD-1714,2025-10-06,C-233,Nikhil Reddy,Bluetooth Speaker,electronics,East,6747.3,3,0.1,1124.55,UPI,Delivered
+ORD-1715,2025-10-31,C-242,Vikram Joshi,Headphones,Electronics,East,5097.45,3,0.15,779.61,Credit Card,Delivered
+ORD-1715,2025-10-31,C-242,Vikram Joshi,Wireless Mouse,Electronics,East,799.0,1,0.0,239.7,Credit Card,Delivered
+ORD-1716,2025-03-29,C-124,Arjun Sharma,Laptop,Electronics,West,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1716,2025-03-29,C-124,Arjun Sharma,Wireless Mouse,Electronics,West,3196.0,4,0.0,958.8,UPI,Delivered
+ORD-1717,2025-04-09,C-249,Tanvi Nair,Hair Oil,Beauty,South,896.4,4,0.1,318.72,UPI,Delivered
+ORD-1717,2025-04-09,C-249,Tanvi Nair,Running Shoes,Fashion,South,5398.2,2,0.1,1499.5,UPI,Delivered
+ORD-1717,2025-04-09,C-249,Tanvi Nair,Silk Saree,Fashion,South,7998.4,2,0.2,1199.76,UPI,Delivered
+ORD-1718,2025-07-17,C-206,Aarav Gupta,Face Wash,Beauty,West,1076.4,4,0.1,418.6,Cash on Delivery,Cancelled
+ORD-1719,2025-08-05,C-191,Aarav Patil,Smartphone,Electronics,North,18049.05,1,0.05,1329.93,Cash on Delivery,Delivered
+ORD-1719,2025-08-05,C-191,Aarav Patil,Notebook Pack,Books,North,597.0,3,0.0,179.1,Cash on Delivery,Delivered
+ORD-1719,2025-08-05,C-191,Aarav Patil,Exam Guide,Books,North,2156.4,4,0.1,287.52,Cash on Delivery,Delivered
+ORD-1720,2025-01-10,C-214,Arjun Sharma,Mixer Grinder,Home and Kitchen,East,13296.2,4,0.05,2099.4,UPI,Delivered
+ORD-1720,2025-01-10,C-214,Arjun Sharma,Exam Guide,Books,East,2396.0,4,0.0,527.12,UPI,Delivered
+ORD-1721,2025-04-16,C-227,Vikram Iyer,Bedsheet Set,Home and Kitchen,South,3312.45,3,0.15,584.55,Debit Card,Delivered
+ORD-1721,2025-04-16,C-227,Vikram Iyer,Face Wash,Beauty,South,299.0,1,0.0,134.55,Debit Card,Delivered
+ORD-1721,2025-04-16,C-227,Vikram Iyer,Wireless Mouse,Electronics,South,2556.8,4,0.2,319.6,Debit Card,Delivered
+ORD-1722,2025-11-03,C-241,Ananya Patil,Cotton Kurta,Fashion,East,1438.4,2,0.2,359.6,Credit Card,Delivered
+ORD-1723,2025-03-06,C-181,Ananya Patil,Laptop,Electronics,West,49499.1,1,0.1,0.0,Cash on Delivery,Delivered
+ORD-1723,2025-03-06,C-181,Ananya Patil,Silk Saree,Fashion,West,15996.8,4,0.2,2399.52,Cash on Delivery,Delivered
+ORD-1724,2025-07-22,C-199,Arjun Nair,Face Wash,Beauty,North,1136.2,4,0.05,478.4,Credit Card,Delivered
+ORD-1725,2025-06-15,C-119,Sneha Nair,Denim Jeans,Fashion,West,4317.6,3,0.2,971.46,UPI,Delivered
+ORD-1725,2025-06-15,C-119,Sneha Nair,Office Chair,Furniture,West,6649.05,1,0.05,489.93,UPI,Delivered
+ORD-1725,2025-06-15,C-119,Sneha Nair,Cotton Kurta,Fashion,West,899.0,1,0.0,359.6,UPI,Delivered
+ORD-1726,2025-06-18,C-246,Rahul Gupta,Study Table,Furniture,South,8999.0,1,0.0,899.9,,Delivered
+ORD-1726,2025-06-18,C-246,Rahul Gupta,Running Shoes,Fashion,South,7197.6,3,0.2,1349.55,Debit Card,Delivered
+ORD-1726,2025-06-18,C-246,Rahul Gupta,Cotton Kurta,Fashion,South,1708.1,2,0.05,629.3,Debit Card,Delivered
+ORD-1727,2025-11-29,C-199,Arjun Nair,Novel,Books,North,399.0,1,0.0,99.75,Debit Card,Delivered
+ORD-1728,2025-11-23,C-183,Meera Reddy,Denim Jeans,Fashion,West,5397.0,3,0.0,2050.86,UPI,Delivered
+ORD-1728,2025-11-23,C-183,Meera Reddy,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,UPI,Delivered
+ORD-1728,2025-11-23,C-183,Meera Reddy,Smartphone,Electronics,West,17099.1,1,0.1,379.98,UPI,Delivered
+ORD-1729,2025-07-27,C-243,Meera Reddy,Wireless Mouse,Electronics,Central,1518.1,2,0.05,399.5,UPI,Delivered
+ORD-1730,2025-10-27,C-199,Arjun Nair,Wireless Mouse,Electronics,North,2716.6,4,0.15,479.4,Cash on Delivery,Delivered
+ORD-1730,2025-10-27,C-199,Arjun Nair,Novel,Books,North,1596.0,4,0.0,399.0,Cash on Delivery,Delivered
+ORD-1731,2025-11-14,C-239,Sneha Nair,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,Credit Card,Delivered
+ORD-1732,2025-12-17,C-165,Kabir Singh,Denim Jeans,Fashion,West,7196.0,4,0.0,2734.48,UPI,Delivered
+ORD-1732,2025-12-17,C-165,Kabir Singh,Bluetooth Speaker,Electronics,West,8996.4,4,0.1,1499.4,UPI,Delivered
+ORD-1733,2025-02-27,C-172,Isha Joshi,Wireless Mouse,Electronics,South,679.15,1,0.15,119.85,UPI,Delivered
+ORD-1734,2025-11-18,C-244,Arjun Sharma,Office Chair,Furniture,East,6299.1,1,0.1,139.98,UPI,Delivered
+ORD-1734,2025-11-18,C-244,Arjun Sharma,Laptop,Electronics,East,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1734,2025-11-18,C-244,Arjun Sharma,Cotton Kurta,Fashion,East,2697.0,3,0.0,1078.8,UPI,Delivered
+ORD-1735,2025-12-18,C-213,Meera Reddy,Face Wash,Beauty,South,897.0,3,0.0,403.65,Credit Card,Delivered
+ORD-1735,2025-12-18,C-213,Meera Reddy,Bedsheet Set,Home and Kitchen,South,3117.6,3,0.2,389.7,Credit Card,Delivered
+ORD-1736,2025-04-02,C-118,Rohan Kulkarni,Smartphone,Electronics,North,18999.0,1,0.0,2279.88,Credit Card,Delivered
+ORD-1736,2025-04-02,C-118,Rohan Kulkarni,Cotton Kurta,Fashion,North,899.0,1,0.0,359.6,Credit Card,Delivered
+ORD-1736,2025-04-02,C-118,Rohan Kulkarni,Bookshelf,Furniture,North,12147.3,3,0.1,539.88,Credit Card,Delivered
+ORD-1737,2025-12-08,C-125,Pooja Singh,Laptop,Electronics,West,54999.0,1,0.0,5499.9,Net Banking,Delivered
+ORD-1737,2025-12-08,C-125,Pooja Singh,Silk Saree,Fashion,West,4749.05,1,0.05,1349.73,Net Banking,Delivered
+ORD-1737,2025-12-08,C-125,Pooja Singh,Smartphone,Electronics,West,15199.2,1,0.2,-1519.92,Net Banking,Delivered
+ORD-1738,2025-11-08,C-238,Rohan Kulkarni,Pressure Cooker,Home and Kitchen,East,8356.2,4,0.05,1495.32,Debit Card,Delivered
+ORD-1738,2025-11-08,C-238,Rohan Kulkarni,Denim Jeans,Fashion,East,3598.0,2,0.0,1367.24,Debit Card,Delivered
+ORD-1738,2025-11-08,C-238,Rohan Kulkarni,Running Shoes,Fashion,East,5398.2,2,0.1,1499.5,Debit Card,Delivered
+ORD-1739,2025-12-17,C-163,Rohan Reddy,Headphones,Electronics,East,3798.1,2,0.05,919.54,Credit Card,Delivered
+ORD-1739,2025-12-17,C-163,Rohan Reddy,Bedsheet Set,Home and Kitchen,East,3117.6,3,0.2,389.7,Credit Card,Delivered
+ORD-1740,2025-12-16,C-106,Ananya Gupta,Face Wash,Beauty,Central,598.0,2,0.0,269.1,UPI,Delivered
+ORD-1741,2025-11-07,C-190,Aditya Deshmukh,Mixer Grinder,Home and Kitchen,East,3499.0,1,0.0,699.8,UPI,Delivered
+ORD-1741,2025-11-07,C-190,Aditya Deshmukh,Running Shoes,Fashion,East,5398.2,2,0.1,1499.5,UPI,Delivered
+ORD-1742,2025-12-04,C-237,Diya Iyer,Face Wash,Beauty,Central,598.0,2,0.0,269.1,Credit Card,Delivered
+ORD-1742,2025-12-04,C-237,Diya Iyer,Bluetooth Speaker,Electronics,,1749.3,1,0.3,-124.95,Credit Card,Delivered
+ORD-1743,2025-12-31,C-104,Sneha Sharma,Perfume,Beauty,West,5396.4,4,0.1,1798.8,Net Banking,Delivered
+ORD-1744,2025-09-27,C-150,Kabir Deshmukh,Laptop,Electronics,North,52249.05,1,0.05,2749.95,UPI,Delivered
+ORD-1744,2025-09-27,C-150,Kabir Deshmukh,Bedsheet Set,Home and Kitchen,North,2727.9,3,0.3,0.0,UPI,Delivered
+ORD-1745,2025-11-16,C-213,Meera Reddy,Mixer Grinder,Home and Kitchen,South,3149.1,1,0.1,349.9,Credit Card,Delivered
+ORD-1745,2025-11-16,C-213,Meera Reddy,Perfume,Beauty,South,3597.6,3,0.2,899.4,Credit Card,Delivered
+ORD-1746,2025-10-01,C-237,Diya Iyer,Cotton Kurta,Fashion,Central,1798.0,2,0.0,719.2,UPI,Delivered
+ORD-1746,2025-10-01,C-237,Diya Iyer,Wireless Mouse,Electronics,Central,679.15,1,0.15,119.85,UPI,Delivered
+ORD-1747,2025-10-27,C-208,Rohan Kulkarni,Bluetooth Speaker,Electronics,South,4998.0,2,0.0,1249.5,UPI,Delivered
+ORD-1747,2025-10-27,C-208,Rohan Kulkarni,Denim Jeans,Fashion,South,6476.4,4,0.1,2014.88,UPI,Delivered
+ORD-1748,2025-11-09,C-117,Diya Iyer,Cotton Kurta,fashion,East,1887.9,3,0.3,269.7,UPI,Returned
+ORD-1749,2025-08-18,C-236,Aarav Gupta,Laptop,electronics,North,43999.2,1,0.2,-5499.9,Credit Card,Delivered
+ORD-1750,2025-09-30,C-102,Diya Joshi,Notebook Pack,Books,South,199.0,1,0.0,59.7,UPI,Delivered
+ORD-1750,2025-09-30,C-102,Diya Joshi,Novel,Books,South,638.4,2,0.2,39.9,UPI,Delivered
+ORD-1751,2025-05-08,C-235,Aditya Singh,Novel,Books,East,1436.4,4,0.1,,UPI,Delivered
+ORD-1752,2025-12-01,C-106,Ananya Gupta,Headphones,Electronics,Central,1999.0,1,0.0,559.72,Cash on Delivery,Delivered
+ORD-1753,2025-12-25,C-154,Arjun Sharma,Cotton Kurta,Fashion,West,719.2,1,0.2,179.8,Cash on Delivery,Delivered
+ORD-1753,2025-12-25,C-154,Arjun Sharma,Bluetooth Speaker,Electronics,West,8996.4,4,0.1,1499.4,Cash on Delivery,Delivered
+ORD-1753,2025-12-25,C-154,Arjun Sharma,Silk Saree,Fashion,West,3499.3,1,0.3,99.98,Cash on Delivery,Delivered
+ORD-1754,2025-09-11,C-122,Vikram Joshi,Notebook Pack,Books,South,179.1,1,0.1,39.8,Credit Card,Delivered
+ORD-1754,2025-09-11,C-122,Vikram Joshi,Notebook Pack,Books,South,507.45,3,0.15,89.55,Credit Card,Delivered
+ORD-1755,2025-06-23,C-145,Aditya Singh,Silk Saree,Fashion,West,7998.4,2,0.2,1199.76,Credit Card,Shipped
+ORD-1756,2025-12-27,C-187,Isha Iyer,Novel,Books,West,678.3,2,0.15,79.8,Net Banking,Delivered
+ORD-1756,2025-12-27,C-187,Isha Iyer,Non-Stick Pan,Home and Kitchen,West,1898.1,2,0.05,419.58,Net Banking,Delivered
+ORD-1757,2025-11-06,C-163,Rohan Reddy,Notebook Pack,Books,East,507.45,3,0.15,89.55,UPI,Delivered
+ORD-1758,2025-02-17,C-148,Rohan Kulkarni,Office Chair,Furniture,South,5599.2,1,0.2,-559.92,UPI,Delivered
+ORD-1758,2025-02-17,C-148,Rohan Kulkarni,Bluetooth Speaker,Electronics,South,8996.4,4,0.1,1499.4,UPI,Delivered
+ORD-1759,2025-10-09,C-241,Ananya Patil,Laptop,Electronics,East,38499.3,1,0.3,-10999.8,Credit Card,Delivered
+ORD-1759,2025-10-09,C-241,Ananya Patil,Mixer Grinder,Home and Kitchen,East,6998.0,2,0.0,1399.6,Credit Card,Delivered
+ORD-1759,2025-10-09,C-241,Ananya Patil,Exam Guide,Books,East,509.15,1,0.15,41.93,Credit Card,Delivered
+ORD-1760,2025-10-06,C-150,Kabir Deshmukh,Running Shoes,Fashion,,10196.6,4,0.15,2399.2,UPI,Delivered
+ORD-1760,2025-10-06,C-150,Kabir Deshmukh,Laptop,electronics,,49499.1,1,0.1,0.0,UPI,Delivered
+ORD-1761,2025-01-18,C-172,Isha Joshi,Face Wash,Beauty,South,269.1,1,0.1,104.65,Net Banking,Delivered
+ORD-1762,2025-07-01,C-126,Rahul Gupta,Laptop,Electronics,North,46749.15,1,0.15,-2749.95,Debit Card,Returned
+ORD-1762,2025-07-01,C-126,Rahul Gupta,Running Shoes,Fashion,North,5398.2,2,0.1,1499.5,Debit Card,Returned
+ORD-1762,2025-07-01,C-126,Rahul Gupta,Study Table,Furniture,North,8999.0,1,0.0,899.9,Debit Card,Returned
+ORD-1763,2025-12-10,C-192,Diya Joshi,Smartphone,electronics,West,15199.2,1,0.2,-1519.92,Credit Card,Delivered
+ORD-1763,2025-12-10,C-192,Diya Joshi,Bookshelf,Furniture,West,8098.2,2,0.1,359.92,Credit Card,Delivered
+ORD-1764,2025-07-12,C-250,Aditya Deshmukh,Silk Saree,Fashion,North,9498.1,2,0.05,2699.46,Cash on Delivery,Delivered
+ORD-1764,2025-07-12,C-250,Aditya Deshmukh,Denim Jeans,Fashion,North,1709.05,1,0.05,593.67,Cash on Delivery,Delivered
+ORD-1764,2025-07-12,C-250,Aditya Deshmukh,Cotton Kurta,Fashion,North,3596.0,4,0.0,1438.4,Cash on Delivery,Delivered
+ORD-1765,2025-08-30,C-134,Sneha Sharma,Pressure Cooker,Home and Kitchen,South,7916.4,4,0.1,1055.52,UPI,Delivered
+ORD-1766,2025-08-19,C-125,Pooja Singh,Smartphone,electronics,West,18049.05,1,0.05,1329.93,Debit Card,Delivered
+ORD-1766,2025-08-19,C-125,Pooja Singh,Running Shoes,Fashion,West,8547.15,3,0.05,2699.1,Debit Card,Delivered
+ORD-1766,2025-08-19,C-125,Pooja Singh,Perfume,Beauty,West,2998.0,2,0.0,1199.2,Debit Card,Delivered
+ORD-1767,2025-05-01,C-215,Pooja Singh,Hair Oil,Beauty,North,498.0,2,0.0,209.16,Credit Card,Delivered
+ORD-1768,2025-11-20,C-139,Arjun Nair,Silk Saree,Fashion,South,4999.0,1,0.0,1599.68,UPI,Cancelled
+ORD-1769,2025-09-05,C-155,Pooja Singh,Denim Jeans,Fashion,West,1439.2,1,0.2,323.82,Debit Card,Delivered
+ORD-1770,2025-06-20,C-183,Meera Reddy,Denim Jeans,Fashion,West,5127.15,3,0.05,1781.01,Credit Card,Delivered
+ORD-1770,2025-06-20,C-183,Meera Reddy,Hair Oil,Beauty,West,846.6,4,0.15,268.92,Credit Card,Delivered
+ORD-1770,2025-06-20,C-183,Meera Reddy,Pressure Cooker,Home and Kitchen,West,5937.3,3,0.1,791.64,Credit Card,Delivered
+ORD-1771,2025-05-06,C-186,Rahul Gupta,Exam Guide,Books,North,2276.2,4,0.05,407.32,Cash on Delivery,Delivered
+ORD-1771,2025-05-06,C-186,Rahul Gupta,Exam Guide,Books,North,599.0,1,0.0,131.78,Cash on Delivery,Delivered
+ORD-1771,2025-05-06,C-186,Rahul Gupta,Running Shoes,Fashion,North,8547.15,3,0.05,2699.1,Cash on Delivery,Delivered
+ORD-1772,2025-12-12,C-213,Meera Reddy,Headphones,Electronics,South,5697.15,3,0.05,1379.31,UPI,Delivered
+ORD-1773,2025-12-24,C-242,Vikram Joshi,Laptop,Electronics,East,49499.1,1,0.1,0.0,UPI,Delivered
+ORD-1773,2025-12-24,C-242,Vikram Joshi,Silk Saree,Fashion,East,7998.4,2,0.2,1199.76,UPI,Delivered
+ORD-1773,2025-12-24,C-242,Vikram Joshi,Bluetooth Speaker,Electronics,East,6372.45,3,0.15,749.7,UPI,Delivered
+ORD-1774,2025-05-09,C-207,Diya Iyer,Study Table,Furniture,South,8099.1,1,0.1,0.0,Credit Card,Delivered
+ORD-1775,2025-11-15,C-203,Nikhil Reddy,Silk Saree,Fashion,South,4749.05,1,0.05,1349.73,UPI,Delivered
+ORD-1775,2025-11-15,C-203,Nikhil Reddy,Pressure Cooker,Home and Kitchen,South,6597.0,3,0.0,1451.34,UPI,Delivered
+ORD-1776,2025-11-23,C-107,Vikram Iyer,Perfume,Beauty,West,2848.1,2,0.05,1049.3,UPI,Delivered
+ORD-1776,2025-11-23,C-107,Vikram Iyer,Laptop,Electronics,West,46749.15,1,0.15,-2749.95,UPI,Delivered
+ORD-1777,2025-05-26,C-203,Nikhil Reddy,Pressure Cooker,Home and Kitchen,South,6597.0,3,0.0,1451.34,Cash on Delivery,Delivered
+ORD-1777,2025-05-26,C-203,Nikhil Reddy,Bedsheet Set,Home and Kitchen,South,3507.3,3,0.1,779.4,Cash on Delivery,Delivered
+ORD-1777,2025-05-26,C-203,Nikhil Reddy,Mixer Grinder,Home and Kitchen,South,6648.1,2,0.05,1049.7,Cash on Delivery,Delivered
+ORD-1778,2025-09-22,C-246,Rahul Gupta,Office Chair,Furniture,South,6999.0,1,0.0,839.88,Credit Card,Delivered
+ORD-1778,2025-09-22,C-246,Rahul Gupta,Hair Oil,Beauty,South,211.65,1,0.15,67.23,Credit Card,Delivered
+ORD-1779,2025-03-24,C-124,Arjun Sharma,Mixer Grinder,Home and Kitchen,West,10497.0,3,0.0,2099.4,Debit Card,Delivered
+ORD-1779,2025-03-24,C-124,Arjun Sharma,Bluetooth Speaker,Electronics,West,6372.45,3,0.15,749.7,Debit Card,Delivered
+ORD-1779,2025-03-24,C-124,Arjun Sharma,Silk Saree,Fashion,West,19996.0,4,0.0,6398.72,Debit Card,Delivered
+ORD-1780,2025-01-31,C-169,Arjun Nair,Silk Saree,Fashion,North,9998.0,2,0.0,3199.36,UPI,Delivered
+ORD-1780,2025-01-31,C-169,Arjun Nair,Face Wash,Beauty,North,717.6,3,0.2,224.25,UPI,Delivered
+ORD-1781,2025-08-29,C-237,Diya Iyer,Bluetooth Speaker,Electronics,Central,1999.2,1,0.2,124.95,UPI,Delivered
+ORD-1781,2025-08-29,C-237,Diya Iyer,Perfume,Beauty,Central,4497.0,3,0.0,1798.8,UPI,Delivered
+ORD-1782,2025-02-27,C-235,Aditya Singh,Headphones,Electronics,East,1799.1,1,0.1,359.82,Debit Card,Delivered
+ORD-1782,2025-02-27,C-235,Aditya Singh,Non-Stick Pan,Home and Kitchen,East,999.0,1,0.0,259.74,Debit Card,Delivered
+ORD-1783,2025-04-26,C-227,Vikram Iyer,Pressure Cooker,Home and Kitchen,South,6157.2,4,0.3,-703.68,Credit Card,Delivered
+ORD-1784,2025-12-14,C-119,Sneha Nair,Face Wash,Beauty,West,284.05,1,0.05,119.6,UPI,Delivered
+ORD-1785,2025-05-10,C-155,Pooja Singh,Mixer Grinder,Home and Kitchen,West,13996.0,4,0.0,2799.2,Debit Card,Delivered
+ORD-1786,2025-03-09,C-237,Diya Iyer,Laptop,Electronics,Central,54999.0,1,0.0,5499.9,Debit Card,Delivered
+ORD-1786,2025-03-09,C-237,Diya Iyer,Silk Saree,Fashion,Central,10497.9,3,0.3,299.94,Debit Card,Delivered
+ORD-1787,2025-09-27,C-194,Sneha Sharma,Exam Guide,Books,South,569.05,1,0.05,101.83,Cash on Delivery,Delivered
+ORD-1787,2025-09-27,C-194,Sneha Sharma,Study Table,Furniture,South,8999.0,1,0.0,899.9,Cash on Delivery,Delivered
+ORD-1788,2025-06-26,C-165,Kabir Singh,Exam Guide,Books,West,479.2,1,0.2,11.98,Cash on Delivery,Shipped
+ORD-1788,2025-06-26,C-165,Kabir Singh,Denim Jeans,Fashion,West,5127.15,3,0.05,1781.01,Cash on Delivery,Shipped
+ORD-1788,2025-06-26,C-165,Kabir Singh,Perfume,beauty,West,3597.6,3,0.2,899.4,Cash on Delivery,Shipped
+ORD-1789,2025-03-28,C-143,Nikhil Reddy,Non-Stick Pan,Home and Kitchen,West,1798.2,2,0.1,319.68,Credit Card,Delivered
+ORD-1790,2025-01-31,C-220,Aditya Deshmukh,Laptop,Electronics,West,54999.0,1,0.0,5499.9,Debit Card,Delivered
+ORD-1791,2025-09-13,C-135,Kabir Singh,Denim Jeans,Fashion,South,5397.0,3,0.0,2050.86,UPI,Delivered
+ORD-1792,2025-12-09,C-190,Aditya Deshmukh,Non-Stick Pan,Home and Kitchen,East,2397.6,3,0.2,179.82,UPI,Delivered
+ORD-1792,2025-12-09,C-190,Aditya Deshmukh,Laptop,Electronics,East,43999.2,1,0.2,-5499.9,UPI,Delivered
+ORD-1793,2025-10-02,C-157,Isha Iyer,Bookshelf,Furniture,South,4499.0,1,0.0,629.86,UPI,Delivered
+ORD-1793,2025-10-02,C-157,Isha Iyer,Non-Stick Pan,Home and Kitchen,South,2997.0,3,0.0,779.22,UPI,Delivered
+ORD-1794,2025-11-07,C-202,Isha Joshi,Bluetooth Speaker,Electronics,West,7497.0,3,0.0,1874.25,Cash on Delivery,Delivered
+ORD-1794,2025-11-07,C-202,Isha Joshi,Bedsheet Set,Home and Kitchen,West,1104.15,1,0.15,194.85,Cash on Delivery,Delivered
+ORD-1795,2025-11-29,C-223,Rohan Reddy,Denim Jeans,Fashion,North,2878.4,2,0.2,647.64,Cash on Delivery,Cancelled
+ORD-1795,2025-11-29,C-223,Rohan Reddy,Study Table,Furniture,North,7649.15,1,0.15,-449.95,Cash on Delivery,Cancelled
+ORD-1795,2025-11-29,C-223,Rohan Reddy,Headphones,Electronics,North,5597.2,4,0.3,-159.92,Cash on Delivery,Cancelled
+ORD-1796,2025-09-28,C-242,Vikram Joshi,Headphones,Electronics,East,3998.0,2,0.0,1119.44,Cash on Delivery,Delivered
+ORD-1796,2025-09-28,C-242,Vikram Joshi,Silk Saree,Fashion,East,9498.1,2,0.05,2699.46,Cash on Delivery,Delivered
+ORD-1796,2025-09-28,C-242,Vikram Joshi,Wireless Mouse,Electronics,East,2157.3,3,0.1,479.4,Cash on Delivery,Delivered
+ORD-1797,2025-11-28,C-243,Meera Reddy,Perfume,Beauty,Central,2548.3,2,0.15,749.5,UPI,Delivered
+ORD-1797,2025-11-28,C-243,Meera Reddy,Exam Guide,Books,Central,419.3,1,0.3,-47.92,UPI,Delivered
+ORD-1797,2025-11-28,C-243,Meera Reddy,Hair Oil,Beauty,Central,236.55,1,0.05,92.13,UPI,Delivered
+ORD-1798,2025-01-01,C-202,Isha Joshi,Denim Jeans,Fashion,West,5397.0,3,0.0,2050.86,UPI,Delivered
+ORD-1799,2025-04-27,C-194,Sneha Sharma,Cotton Kurta,Fashion,South,2292.45,3,0.15,674.25,Cash on Delivery,Delivered
+ORD-1799,2025-04-27,C-194,Sneha Sharma,Study Table,Furniture,South,8099.1,1,0.1,0.0,Cash on Delivery,Delivered
+ORD-1800,2025-09-02,C-204,Tanvi Sharma,Laptop,Electronics,Central,52249.05,1,0.05,2749.95,Credit Card,Delivered
+ORD-1800,2025-09-02,C-204,Tanvi Sharma,Silk Saree,Fashion,Central,15996.8,4,0.2,2399.52,Credit Card,Delivered
+ORD-1801,2025-03-17,C-113,Nikhil Reddy,Study Table,Furniture,West,8999.0,1,0.0,899.9,,Cancelled
+ORD-1801,2025-03-17,C-113,Nikhil Reddy,Face Wash,Beauty,West,1076.4,4,0.1,418.6,UPI,Cancelled
+ORD-1801,2025-03-17,C-113,Nikhil Reddy,Non-Stick Pan,Home and Kitchen,West,1698.3,2,0.15,219.78,UPI,Cancelled
+ORD-1802,2025-12-01,C-213,Meera Reddy,Mixer Grinder,Home and Kitchen,South,5948.3,2,0.15,349.9,Cash on Delivery,Delivered
+ORD-1802,2025-12-01,C-213,Meera Reddy,Novel,Books,South,1197.0,3,0.0,299.25,Cash on Delivery,Delivered
+ORD-1802,2025-12-01,C-213,Meera Reddy,Bedsheet Set,Home and Kitchen,South,4156.8,4,0.2,519.6,Cash on Delivery,Delivered
+ORD-1803,2025-03-12,C-106,Ananya Gupta,Office Chair,Furniture,Central,6299.1,1,0.1,139.98,UPI,Delivered
+ORD-1804,2025-04-11,C-164,Sneha Sharma,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,Credit Card,Shipped
+ORD-1805,2025-12-24,C-196,Ananya Gupta,Laptop,Electronics,West,54999.0,1,0.0,5499.9,UPI,Delivered
+ORD-1805,2025-12-24,C-196,Ananya Gupta,Hair Oil,Beauty,West,996.0,4,0.0,418.32,UPI,Delivered
+ORD-1805,2025-12-24,C-196,Ananya Gupta,Silk Saree,Fashion,West,4999.0,1,0.0,1599.68,UPI,Delivered
+ORD-1806,2025-01-28,C-116,Aarav Gupta,Novel,Books,South,718.2,2,0.1,119.7,UPI,Shipped
+ORD-1806,2025-01-28,C-116,Aarav Gupta,Cotton Kurta,Fashion,South,899.0,1,0.0,359.6,UPI,Shipped
+ORD-1807,2025-03-21,C-240,Kabir Deshmukh,Laptop,Electronics,North,54999.0,1,0.0,5499.9,Debit Card,Delivered
+ORD-1808,2025-11-14,C-129,Tanvi Nair,Headphones,Electronics,North,6796.6,4,0.15,1039.48,Credit Card,Delivered
+ORD-1808,2025-11-14,C-129,Tanvi Nair,Laptop,Electronics,North,49499.1,1,0.1,0.0,Credit Card,Delivered
+ORD-1809,2025-05-24,C-241,Ananya Patil,Mixer Grinder,Home and Kitchen,East,13996.0,4,0.0,2799.2,UPI,Delivered
+ORD-1809,2025-05-24,C-241,Ananya Patil,Bookshelf,Furniture,East,4274.05,1,0.05,404.91,UPI,Delivered
+ORD-1810,2025-10-08,C-154,Arjun Sharma,Exam Guide,Books,West,479.2,1,0.2,11.98,Credit Card,Delivered
+ORD-1810,2025-10-08,C-154,Arjun Sharma,Headphones,Electronics,West,1799.1,1,0.1,359.82,Credit Card,Delivered
+ORD-1810,2025-10-08,C-154,Arjun Sharma,Smartphone,Electronics,West,16149.15,1,0.15,-569.97,Credit Card,Delivered
+ORD-1811,2025-05-20,C-125,Pooja Singh,Silk Saree,Fashion,West,13497.3,3,0.1,3299.34,UPI,Delivered
+ORD-1812,2025-04-23,C-248,Nikhil Kulkarni,Cotton Kurta,Fashion,East,2427.3,3,0.1,809.1,Net Banking,Delivered
+ORD-1813,2025-11-25,C-134,Sneha Sharma,Laptop,Electronics,South,54999.0,1,0.0,5499.9,Cash on Delivery,Cancelled
+ORD-1813,2025-11-25,C-134,Sneha Sharma,Cotton Kurta,Fashion,South,2697.0,3,0.0,1078.8,Cash on Delivery,Cancelled
+ORD-1814,2025-04-09,C-183,Meera Reddy,Bookshelf,Furniture,West,17096.2,4,0.05,1619.64,UPI,Delivered
+ORD-1814,2025-04-09,C-183,Meera Reddy,Office Chair,Furniture,West,6299.1,1,0.1,139.98,UPI,Delivered
+ORD-1814,2025-04-09,C-183,Meera Reddy,Pressure Cooker,Home and Kitchen,West,6597.0,3,0.0,,UPI,Delivered
+ORD-1815,2025-11-27,C-203,Nikhil Reddy,Silk Saree,Fashion,South,8498.3,2,0.15,1699.66,Credit Card,Delivered
+ORD-1815,2025-11-27,C-203,Nikhil Reddy,Cotton Kurta,Fashion,South,854.05,1,0.05,314.65,Credit Card,Delivered
+ORD-1816,2025-12-08,C-246,Rahul Gupta,Face Wash,Beauty,South,717.6,3,0.2,224.25,UPI,Delivered
+ORD-1816,2025-12-08,C-246,Rahul Gupta,Laptop,Electronics,South,43999.2,1,0.2,-5499.9,UPI,Delivered
+ORD-1817,2025-08-07,C-239,Sneha Nair,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,Debit Card,Delivered
+ORD-1817,2025-08-07,C-239,Sneha Nair,Bookshelf,Furniture,West,8098.2,2,0.1,359.92,Debit Card,Delivered
+ORD-1818,2025-05-11,C-250,Aditya Deshmukh,Mixer Grinder,Home and Kitchen,North,13296.2,4,0.05,2099.4,UPI,Delivered
+ORD-1818,2025-05-11,C-250,Aditya Deshmukh,Bookshelf,Furniture,North,12147.3,3,0.1,539.88,UPI,Delivered
+ORD-1819,2025-04-15,C-112,Isha Joshi,Silk Saree,Fashion,Central,19996.0,4,0.0,6398.72,Cash on Delivery,Delivered
+ORD-1820,2025-10-30,C-151,Ananya Patil,Headphones,Electronics,North,5997.0,3,0.0,1679.16,Cash on Delivery,Delivered
+ORD-1821,2025-12-15,C-166,Ananya Gupta,Office Chair,Furniture,East,5599.2,1,0.2,-559.92,UPI,Delivered
+ORD-1821,2025-12-15,C-166,Ananya Gupta,Laptop,Electronics,East,43999.2,1,0.2,-5499.9,UPI,Delivered
+ORD-1822,2025-08-07,C-186,Rahul Gupta,Office Chair,Furniture,North,6649.05,1,0.05,489.93,UPI,Delivered
+ORD-1822,2025-08-07,C-186,Rahul Gupta,Bookshelf,Furniture,North,8998.0,2,0.0,1259.72,UPI,Delivered
+ORD-1822,2025-08-07,C-186,Rahul Gupta,Wireless Mouse,Electronics,North,1598.0,2,0.0,479.4,UPI,Delivered
+ORD-1823,2025-06-19,C-159,Tanvi Nair,Non-Stick Pan,Home and Kitchen,North,3396.6,4,0.15,439.56,UPI,Delivered
+ORD-1823,2025-06-19,C-159,Tanvi Nair,Bluetooth Speaker,Electronics,North,6747.3,3,0.1,1124.55,UPI,Delivered
+ORD-1824,2025-06-07,C-214,Arjun Sharma,Non-Stick Pan,Home and Kitchen,East,2397.6,3,0.2,179.82,UPI,Delivered
+ORD-1824,2025-06-07,C-214,Arjun Sharma,Headphones,Electronics,East,5997.0,3,0.0,1679.16,UPI,Delivered
+ORD-1825,2025-07-26,C-210,Kabir Deshmukh,Laptop,Electronics,Central,52249.05,1,0.05,2749.95,UPI,Shipped
+ORD-1825,2025-07-26,C-210,Kabir Deshmukh,Silk Saree,Fashion,Central,11997.6,3,0.2,1799.64,UPI,Shipped
+ORD-1825,2025-07-26,C-210,Kabir Deshmukh,Denim Jeans,Fashion,Central,3238.2,2,0.1,1007.44,UPI,Shipped
+ORD-1826,2025-06-18,C-117,Diya Iyer,Running Shoes,Fashion,East,11996.0,4,0.0,4198.6,UPI,Delivered
+ORD-1826,2025-06-18,C-117,Diya Iyer,Headphones,Electronics,East,4197.9,3,0.3,-119.94,UPI,Delivered
+ORD-1827,2025-07-15,C-212,Vikram Joshi,Pressure Cooker,Home and Kitchen,North,4398.0,2,0.0,967.56,Debit Card,Delivered
+ORD-1828,2025-05-28,C-250,Aditya Deshmukh,Silk Saree,Fashion,North,19996.0,4,0.0,6398.72,UPI,Delivered
+ORD-1828,2025-05-28,C-250,Aditya Deshmukh,Mixer Grinder,Home and Kitchen,North,9972.15,3,0.05,1574.55,UPI,Delivered
+ORD-1828,2025-05-28,C-250,Aditya Deshmukh,Bookshelf,Furniture,North,17996.0,4,0.0,2519.44,UPI,Delivered
+ORD-1829,2025-01-14,C-126,Rahul Gupta,Novel,Books,North,1596.0,4,0.0,399.0,UPI,Delivered
+ORD-1830,2025-07-03,C-246,Rahul Gupta,Study Table,Furniture,South,8999.0,1,0.0,899.9,Credit Card,Delivered
+ORD-1831,2025-10-08,C-231,Rahul Patil,Smartphone,Electronics,North,17099.1,1,0.1,379.98,Credit Card,Delivered
+ORD-1831,2025-10-08,C-231,Rahul Patil,Laptop,Electronics,North,54999.0,1,0.0,5499.9,Credit Card,Delivered
+ORD-1831,2025-10-08,C-231,Rahul Patil,Bedsheet Set,Home and Kitchen,North,2598.0,2,0.0,779.4,Credit Card,Delivered
+ORD-1832,2025-06-21,C-225,Kabir Singh,Bedsheet Set,Home and Kitchen,North,4156.8,4,0.2,519.6,Debit Card,Delivered
+ORD-1833,2025-08-04,C-154,Arjun Sharma,Wireless Mouse,Electronics,West,1917.6,3,0.2,239.7,Debit Card,Delivered
+ORD-1834,2025-11-06,C-236,Aarav Gupta,Non-Stick Pan,Home and Kitchen,North,3196.8,4,0.2,239.76,UPI,Delivered
+ORD-1834,2025-11-06,C-236,Aarav Gupta,Wireless Mouse,Electronics,North,2556.8,4,0.2,319.6,UPI,Delivered
+ORD-1835,2025-07-25,C-126,Rahul Gupta,Headphones,Electronics,North,3998.0,2,0.0,1119.44,UPI,Delivered
+ORD-1835,2025-07-25,C-126,Rahul Gupta,Laptop,Electronics,North,52249.05,1,0.05,2749.95,UPI,Delivered
+ORD-1835,2025-07-25,C-126,Rahul Gupta,Mixer Grinder,Home and Kitchen,North,3324.05,1,0.05,524.85,UPI,Delivered
+ORD-1836,2025-09-18,C-182,Vikram Joshi,Running Shoes,Fashion,South,5698.1,2,0.05,1799.4,Debit Card,Delivered
+ORD-1836,2025-09-18,C-182,Vikram Joshi,Mixer Grinder,Home and Kitchen,South,3499.0,1,0.0,699.8,Debit Card,Delivered
+ORD-1837,2025-03-18,C-151,Ananya Patil,Denim Jeans,Fashion,North,4857.3,3,0.1,1511.16,Cash on Delivery,Delivered
+ORD-1837,2025-03-18,C-151,Ananya Patil,Running Shoes,Fashion,North,5098.3,2,0.15,1199.6,Cash on Delivery,Delivered
+ORD-1838,2025-01-27,C-101,Aarav Patil,Bookshelf,Furniture,West,16196.4,4,0.1,719.84,Credit Card,Delivered
+ORD-1838,2025-01-27,C-101,Aarav Patil,Laptop,Electronics,West,43999.2,1,0.2,-5499.9,Credit Card,Delivered
+ORD-1839,2025-12-09,C-189,Tanvi Nair,Notebook Pack,Books,North,537.3,3,0.1,119.4,Net Banking,Delivered
+ORD-1840,2025-07-31,C-203,Nikhil Reddy,Novel,Books,South,957.6,3,0.2,59.85,Debit Card,Delivered
+ORD-1841,2025-05-24,C-242,Vikram Joshi,Non-Stick Pan,Home and Kitchen,East,2997.0,3,0.0,779.22,UPI,Delivered
+ORD-1842,2025-08-18,C-246,Rahul Gupta,Non-Stick Pan,Home and Kitchen,South,999.0,1,0.0,259.74,Net Banking,Delivered
+ORD-1842,2025-08-18,C-246,Rahul Gupta,Novel,Books,South,678.3,2,0.15,79.8,Net Banking,Delivered
+ORD-1843,2025-10-31,C-197,Vikram Iyer,Headphones,Electronics,South,5997.0,3,0.0,1679.16,Credit Card,Delivered
+ORD-1843,2025-10-31,C-197,Vikram Iyer,Silk Saree,Fashion,South,7998.4,2,0.2,1199.76,Credit Card,Delivered
+ORD-1844,2025-01-10,C-162,Diya Joshi,Face Wash,Beauty,South,1196.0,4,0.0,538.2,Credit Card,Delivered
+ORD-1845,2025-03-10,C-242,Vikram Joshi,Office Chair,Furniture,East,5599.2,1,0.2,-559.92,Cash on Delivery,Delivered
+ORD-1845,2025-03-10,C-242,Vikram Joshi,Bedsheet Set,Home and Kitchen,East,3117.6,3,0.2,389.7,Cash on Delivery,Delivered
+ORD-1846,2025-09-25,C-184,Arjun Sharma,Cotton Kurta,Fashion,North,1618.2,2,0.1,539.4,Cash on Delivery,Delivered
+ORD-1846,2025-09-25,C-184,Arjun Sharma,Non-Stick Pan,Home and Kitchen,North,1898.1,2,0.05,419.58,Cash on Delivery,Delivered
+ORD-1847,2025-11-04,C-222,Diya Joshi,Smartphone,Electronics,West,18049.05,1,0.05,1329.93,UPI,Delivered
+ORD-1847,2025-11-04,C-222,Diya Joshi,Silk Saree,Fashion,West,19996.0,4,0.0,6398.72,UPI,Delivered
+ORD-1848,2025-03-19,C-222,Diya Joshi,Notebook Pack,Books,West,597.0,3,0.0,179.1,Net Banking,Delivered
+ORD-1848,2025-03-19,C-222,Diya Joshi,Perfume,Beauty,West,1499.0,1,0.0,599.6,Net Banking,Delivered
+ORD-1849,2025-12-09,C-207,Diya Iyer,Bedsheet Set,Home and Kitchen,South,1039.2,1,0.2,129.9,UPI,Cancelled
+ORD-1849,2025-12-09,C-207,Diya Iyer,Pressure Cooker,Home and Kitchen,South,4398.0,2,0.0,967.56,UPI,Cancelled
+ORD-1849,2025-12-09,C-207,Diya Iyer,Face Wash,Beauty,South,1076.4,4,0.1,418.6,UPI,Cancelled
+ORD-1850,2025-10-03,C-125,Pooja Singh,Office Chair,Furniture,West,5599.2,1,0.2,-559.92,UPI,Delivered
+ORD-1850,2025-10-03,C-125,Pooja Singh,Running Shoes,Fashion,West,8097.3,3,0.1,2249.25,UPI,Delivered
+ORD-1851,2025-12-18,C-186,Rahul Gupta,Headphones,Electronics,North,5997.0,3,0.0,1679.16,Credit Card,Returned
+ORD-1851,2025-12-18,C-186,Rahul Gupta,Pressure Cooker,Home and Kitchen,North,3078.6,2,0.3,-351.84,Credit Card,Returned
+ORD-1852,2025-06-28,C-155,Pooja Singh,Non-Stick Pan,home and kitchen,,2997.0,3,0.0,779.22,Net Banking,Delivered
+ORD-1853,2025-09-20,C-164,Sneha Sharma,Hair Oil,Beauty,West,249.0,1,0.0,104.58,UPI,Returned
+ORD-1854,2025-12-15,C-212,Vikram Joshi,Bluetooth Speaker,Electronics,North,3498.6,2,0.3,-249.9,UPI,Delivered
+ORD-1855,2025-05-27,C-180,Kabir Deshmukh,Perfume,Beauty,West,4047.3,3,0.1,1349.1,Debit Card,Delivered
+ORD-1855,2025-05-27,C-180,Kabir Deshmukh,Mixer Grinder,Home and Kitchen,West,11896.6,4,0.15,699.8,Debit Card,Delivered
+ORD-1856,2025-11-02,C-221,Aarav Patil,Silk Saree,Fashion,East,19996.0,4,0.0,6398.72,Debit Card,Delivered
+ORD-1857,2025-04-18,C-244,Arjun Sharma,Denim Jeans,Fashion,East,6836.2,4,0.05,2374.68,UPI,Delivered
+ORD-1857,2025-04-18,C-244,Arjun Sharma,Pressure Cooker,Home and Kitchen,East,7916.4,4,0.1,1055.52,UPI,Delivered
+ORD-1857,2025-04-18,C-244,Arjun Sharma,Bookshelf,Furniture,East,17096.2,4,0.05,1619.64,UPI,Delivered
+ORD-1858,2025-12-15,C-131,Aarav Patil,Pressure Cooker,Home and Kitchen,West,1979.1,1,0.1,263.88,UPI,Delivered
+ORD-1858,2025-12-15,C-131,Aarav Patil,Running Shoes,Fashion,West,8997.0,3,0.0,3148.95,UPI,Delivered
+ORD-1859,2025-11-16,C-188,Nikhil Kulkarni,Silk Saree,Fashion,South,13497.3,3,0.1,3299.34,UPI,Delivered
+ORD-1859,2025-11-16,C-188,Nikhil Kulkarni,Bluetooth Speaker,Electronics,South,9496.2,4,0.05,1999.2,UPI,Delivered
+ORD-1860,2025-02-03,C-148,Rohan Kulkarni,Cotton Kurta,Fashion,South,1618.2,2,0.1,539.4,Debit Card,Delivered
+ORD-1860,2025-02-03,C-148,Rohan Kulkarni,Bluetooth Speaker,Electronics,South,3498.6,2,0.3,-249.9,Debit Card,Delivered
+ORD-1860,2025-02-03,C-148,Rohan Kulkarni,Bedsheet Set,Home and Kitchen,South,2598.0,2,0.0,779.4,Debit Card,Delivered
+ORD-1861,2025-10-20,C-199,Arjun Nair,Perfume,Beauty,North,4497.0,3,0.0,1798.8,UPI,Delivered
+ORD-1862,2025-02-21,C-244,Arjun Sharma,Headphones,Electronics,East,4797.6,3,0.2,479.76,Credit Card,Delivered
+ORD-1862,2025-02-21,C-244,Arjun Sharma,Pressure Cooker,Home and Kitchen,East,1979.1,1,0.1,263.88,Credit Card,Delivered
+ORD-1863,2025-05-28,C-224,Sneha Sharma,Silk Saree,Fashion,South,17996.4,4,0.1,4399.12,UPI,Cancelled
+ORD-1864,2025-08-06,C-157,Isha Iyer,Denim Jeans,Fashion,South,3418.1,2,0.05,1187.34,Debit Card,Delivered
+ORD-1865,2025-08-13,C-128,Nikhil Kulkarni,Wireless Mouse,Electronics,North,1598.0,2,0.0,479.4,UPI,Shipped
+ORD-1866,2025-06-12,C-196,Ananya Gupta,Mixer Grinder,Home and Kitchen,West,4898.6,2,0.3,-699.8,UPI,Delivered
+ORD-1866,2025-06-12,C-196,Ananya Gupta,Study Table,Furniture,West,8999.0,1,0.0,899.9,UPI,Delivered
+ORD-1866,2025-06-12,C-196,Ananya Gupta,Wireless Mouse,Electronics,West,759.05,1,0.05,199.75,UPI,Delivered
+ORD-1867,2025-08-23,C-129,Tanvi Nair,Office Chair,Furniture,North,5599.2,1,0.2,-559.92,Credit Card,Delivered
+ORD-1867,2025-08-23,C-129,Tanvi Nair,Smartphone,Electronics,North,18049.05,1,0.05,1329.93,Credit Card,Delivered
+ORD-1868,2025-10-05,C-199,Arjun Nair,Cotton Kurta,Fashion,North,2697.0,3,0.0,1078.8,Credit Card,Cancelled
+ORD-1869,2025-02-27,C-248,Nikhil Kulkarni,Perfume,Beauty,East,4497.0,3,0.0,1798.8,Debit Card,Delivered
+ORD-1870,2025-09-08,C-205,Aditya Singh,Bluetooth Speaker,Electronics,West,4998.0,2,0.0,1249.5,Net Banking,Cancelled
+ORD-1870,2025-09-08,C-205,Aditya Singh,Laptop,Electronics,West,43999.2,1,0.2,-5499.9,Net Banking,Cancelled
+ORD-1871,2025-08-02,C-186,Rahul Gupta,Hair Oil,Beauty,North,498.0,2,0.0,209.16,UPI,Delivered
+ORD-1872,2025-06-03,C-181,Ananya Patil,Mixer Grinder,Home and Kitchen,West,3499.0,1,0.0,699.8,UPI,Delivered
+ORD-1873,2025-07-22,C-121,Ananya Patil,Wireless Mouse,electronics,West,1358.3,2,0.15,239.7,UPI,Delivered
+ORD-1873,2025-07-22,C-121,Ananya Patil,Bluetooth Speaker,Electronics,West,8496.6,4,0.15,999.6,UPI,Delivered
+ORD-1874,2025-01-02,C-205,Aditya Singh,Non-Stick Pan,Home and Kitchen,West,849.15,1,0.15,109.89,UPI,Delivered
+ORD-1875,2025-07-28,C-226,Ananya Gupta,Bookshelf,Furniture,East,17096.2,4,0.05,1619.64,Debit Card,Delivered
+ORD-1875,2025-07-28,C-226,Ananya Gupta,Headphones,Electronics,East,3998.0,2,0.0,1119.44,Debit Card,Delivered
+ORD-1875,2025-07-28,C-226,Ananya Gupta,Bedsheet Set,Home and Kitchen,East,2468.1,2,0.05,649.5,Debit Card,Delivered
+ORD-1876,2025-10-25,C-112,Isha Joshi,Perfume,Beauty,Central,4497.0,3,0.0,1798.8,Credit Card,Delivered
+ORD-1877,2025-09-26,C-201,Rahul Patil,Denim Jeans,Fashion,Central,4317.6,3,0.2,971.46,Debit Card,Delivered
+ORD-1878,2025-10-29,C-219,Tanvi Nair,Face Wash,Beauty,South,1196.0,4,0.0,538.2,Debit Card,Delivered
+ORD-1878,2025-10-29,C-219,Tanvi Nair,Bluetooth Speaker,Electronics,South,4998.0,2,0.0,1249.5,Debit Card,Delivered
+ORD-1879,2025-06-18,C-133,Rohan Reddy,Wireless Mouse,Electronics,South,2277.15,3,0.05,599.25,Credit Card,Delivered
+ORD-1880,2025-06-30,C-117,Diya Iyer,Headphones,Electronics,East,1399.3,1,0.3,-39.98,Cash on Delivery,Delivered
+ORD-1880,2025-06-30,C-117,Diya Iyer,Mixer Grinder,Home and Kitchen,East,12596.4,4,0.1,1399.6,Cash on Delivery,Delivered
+ORD-1880,2025-06-30,C-117,Diya Iyer,Smartphone,Electronics,East,16149.15,1,0.15,-569.97,Cash on Delivery,Delivered
+ORD-1881,2025-11-20,C-168,Meera Kulkarni,Office Chair,Furniture,South,6999.0,1,0.0,839.88,UPI,Delivered
+ORD-1881,2025-11-20,C-168,Meera Kulkarni,Face Wash,Beauty,South,269.1,1,0.1,104.65,UPI,Delivered
+ORD-1882,2025-09-26,C-164,Sneha Sharma,Novel,Books,West,678.3,2,0.15,79.8,Net Banking,Cancelled
+ORD-1883,2025-08-21,C-157,Isha Iyer,Bluetooth Speaker,Electronics,South,4998.0,2,0.0,1249.5,Credit Card,Delivered
+ORD-1883,2025-08-21,C-157,Isha Iyer,Denim Jeans,Fashion,South,1799.0,1,0.0,683.62,Credit Card,Delivered
+ORD-1884,2025-10-30,C-131,Aarav Patil,Notebook Pack,Books,West,636.8,4,0.2,79.6,UPI,Delivered
+ORD-1884,2025-10-30,C-131,Aarav Patil,Study Table,Furniture,West,6299.3,1,0.3,-1799.8,UPI,Delivered
+ORD-1885,2025-12-15,C-188,Nikhil Kulkarni,Perfume,Beauty,South,4272.15,3,0.05,1573.95,UPI,Cancelled
+ORD-1885,2025-12-15,C-188,Nikhil Kulkarni,Silk Saree,Fashion,South,16996.6,4,0.15,3399.32,UPI,Cancelled
+ORD-1886,2025-11-24,C-197,Vikram Iyer,Headphones,Electronics,South,5997.0,3,0.0,1679.16,Cash on Delivery,Delivered
+ORD-1886,2025-11-24,C-197,Vikram Iyer,Non-Stick Pan,Home and Kitchen,South,2697.3,3,0.1,479.52,Cash on Delivery,Delivered
+ORD-1887,2025-06-17,C-114,Tanvi Sharma,Laptop,Electronics,West,49499.1,1,0.1,0.0,UPI,Delivered
+ORD-1888,2025-03-21,C-160,Aditya Deshmukh,Face Wash,Beauty,North,762.45,3,0.15,269.1,UPI,Delivered
+ORD-1889,2025-09-02,C-216,Rahul Gupta,Bluetooth Speaker,Electronics,West,2249.1,1,0.1,374.85,Cash on Delivery,Delivered
+ORD-1889,2025-09-02,C-216,Rahul Gupta,Bedsheet Set,Home and Kitchen,West,1039.2,1,0.2,129.9,Cash on Delivery,Delivered
+ORD-1889,2025-09-02,C-216,Rahul Gupta,Bookshelf,Furniture,West,8998.0,2,0.0,1259.72,Cash on Delivery,Delivered
+ORD-1890,2025-04-05,C-219,Tanvi Nair,Smartphone,Electronics,South,18999.0,1,0.0,2279.88,Cash on Delivery,Delivered
+ORD-1890,2025-04-05,C-219,Tanvi Nair,Running Shoes,Fashion,South,5398.2,2,0.1,1499.5,Cash on Delivery,Delivered
+ORD-1891,2025-08-18,C-161,Aarav Patil,Laptop,Electronics,West,54999.0,1,0.0,5499.9,Cash on Delivery,Delivered
+ORD-1892,2025-11-24,C-108,Meera Kulkarni,Face Wash,Beauty,West,1076.4,4,0.1,418.6,UPI,Delivered
+ORD-1892,2025-11-24,C-108,Meera Kulkarni,Wireless Mouse,Electronics,West,1598.0,2,0.0,479.4,UPI,Delivered
+ORD-1892,2025-11-24,C-108,Meera Kulkarni,Bluetooth Speaker,Electronics,West,6372.45,3,0.15,749.7,UPI,Delivered
+ORD-1893,2025-01-16,C-145,Aditya Singh,Wireless Mouse,Electronics,West,1598.0,2,0.0,479.4,Debit Card,Delivered
+ORD-1893,2025-01-16,C-145,Aditya Singh,Smartphone,Electronics,West,18999.0,1,0.0,2279.88,Debit Card,Delivered
+ORD-1893,2025-01-16,C-145,Aditya Singh,Bluetooth Speaker,Electronics,West,1999.2,1,0.2,124.95,Debit Card,Delivered
+ORD-1894,2025-10-31,C-129,Tanvi Nair,Cotton Kurta,Fashion,North,854.05,1,0.05,314.65,UPI,Returned
+ORD-1894,2025-10-31,C-129,Tanvi Nair,Headphones,Electronics,North,7196.4,4,0.1,1439.28,UPI,Returned
+ORD-1894,2025-10-31,C-129,Tanvi Nair,Mixer Grinder,Home and Kitchen,North,9972.15,3,0.05,1574.55,UPI,Returned
+ORD-1895,2025-04-27,C-161,Aarav Patil,Perfume,Beauty,West,2548.3,2,0.15,749.5,Credit Card,Delivered
+ORD-1896,2025-01-04,C-162,Diya Joshi,Hair Oil,Beauty,South,709.65,3,0.05,276.39,UPI,Delivered
+ORD-1896,2025-01-04,C-162,Diya Joshi,Silk Saree,Fashion,South,19996.0,4,0.0,6398.72,UPI,Delivered
+ORD-1897,2025-03-05,C-192,Diya Joshi,Headphones,Electronics,West,7596.2,4,0.05,1839.08,Cash on Delivery,Delivered
+ORD-1897,2025-03-05,C-192,Diya Joshi,Office Chair,Furniture,West,6999.0,1,0.0,839.88,Cash on Delivery,Delivered
+ORD-1898,2025-02-22,C-146,Aarav Gupta,Non-Stick Pan,Home and Kitchen,West,849.15,1,0.15,109.89,Net Banking,Delivered
+ORD-1899,2025-07-11,C-166,Ananya Gupta,Cotton Kurta,Fashion,East,3416.2,4,0.05,1258.6,UPI,Delivered
+ORD-1900,2025-06-09,C-133,Rohan Reddy,Mixer Grinder,Home and Kitchen,South,3324.05,1,0.05,524.85,Debit Card,Delivered
+ORD-1900,2025-06-09,C-133,Rohan Reddy,Hair Oil,Beauty,South,709.65,3,0.05,276.39,Debit Card,Delivered
+ORD-1900,2025-06-09,C-133,Rohan Reddy,Headphones,Electronics,South,5997.0,3,0.0,1679.16,Debit Card,Delivered
+ORD-1237,2025-10-23,C-204,Tanvi Sharma,Bedsheet Set,Home and Kitchen,Central,1234.05,1,0.05,324.75,Net Banking,Delivered
+ORD-1788,2025-06-26,C-165,Kabir Singh,Denim Jeans,Fashion,West,5127.15,3,0.05,1781.01,Cash on Delivery,Shipped
+ORD-1385,2025-08-16,C-159,Tanvi Nair,Novel,Books,North,638.4,2,0.2,39.9,Credit Card,Delivered
+ORD-1283,2025-01-11,C-183,Meera Reddy,Bookshelf,Furniture,West,8098.2,2,0.1,359.92,Cash on Delivery,Delivered
+ORD-1420,2025-11-02,C-105,Kabir Singh,Perfume,Beauty,,5996.0,4,0.0,2398.4,Cash on Delivery,Delivered
+ORD-1876,2025-10-25,C-112,Isha Joshi,Perfume,Beauty,Central,4497.0,3,0.0,1798.8,Credit Card,Delivered
+ORD-1097,2025-08-31,C-155,Pooja Singh,Running Shoes,Fashion,West,9596.8,4,0.2,1799.4,UPI,Delivered
+ORD-1464,2025-09-29,C-163,Rohan Reddy,Hair Oil,Beauty,East,946.2,4,0.05,368.52,Credit Card,Delivered
+ORD-1079,2025-12-26,C-193,Rohan Reddy,Bedsheet Set,Home and Kitchen,South,1299.0,1,0.0,389.7,Cash on Delivery,Delivered
+ORD-1574,2025-11-15,C-172,Isha Joshi,Silk Saree,Fashion,South,17996.4,4,0.1,4399.12,UPI,Delivered
+ORD-1708,2025-04-13,C-141,Rahul Patil,Exam Guide,Books,South,1797.0,3,0.0,395.34,UPI,Delivered
+ORD-1055,2025-09-03,C-110,Pooja Deshmukh,Smartphone,Electronics,South,18049.05,1,0.05,1329.93,Cash on Delivery,Delivered
+ORD-1883,2025-08-21,C-157,Isha Iyer,Denim Jeans,Fashion,South,1799.0,1,0.0,683.62,Credit Card,Delivered
+ORD-1053,2025-04-15,C-235,Aditya Singh,Silk Saree,Fashion,East,14247.15,3,0.05,4049.19,Cash on Delivery,Delivered
+ORD-1725,2025-06-15,C-119,Sneha Nair,Denim Jeans,Fashion,West,4317.6,3,0.2,971.46,UPI,Delivered

@@ -1,0 +1,41 @@
+E-COMMERCE BUSINESS INSIGHTS
+================================
+Total revenue: 14,213,326.90
+Unique orders: 900
+Average order value (AOV): 15,792.59
+Cancelled order rows: 129
+Returned order rows: 99
+
+Top revenue region: South (4,114,912.45)
+Top revenue category: Electronics (8,462,679.35)
+Top profit category: Fashion (808,703.78)
+Top sales product: Laptop (5,282,653.95)
+Most used payment method: Upi
+
+Lowest-profit products (review these):
+        product   revenue   profit
+  Notebook Pack  23332.75  5502.35
+     Exam Guide  54928.30  7810.96
+          Novel  52727.85  8199.45
+    Study Table 392806.35 12148.65
+       Hair Oil  34150.35 12263.25
+   Office Chair 350299.95 17707.47
+      Face Wash  54388.10 21991.45
+      Bookshelf 362394.45 29648.41
+  Non-Stick Pan 170079.75 31208.76
+Pressure Cooker 332928.60 43320.30
+
+Monthly revenue:
+year_month    revenue
+   2025-01 1102133.00
+   2025-02  501813.45
+   2025-03 1214556.65
+   2025-04 1149793.10
+   2025-05 1130811.65
+   2025-06  651047.50
+   2025-07 1131557.65
+   2025-08  938608.40
+   2025-09 1216472.25
+   2025-10 1742525.50
+   2025-11 1816395.80
+   2025-12 1617611.95
